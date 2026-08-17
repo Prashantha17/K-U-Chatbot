@@ -1,0 +1,80 @@
+================================================================
+  KU MCA CHATBOT — SETUP & EXECUTION GUIDE
+  Kishkinda University | MCA Batch 2025-26
+================================================================
+
+STEP 1 — INSTALL PYTHON
+  • Download Python 3.11 from https://www.python.org/downloads/
+  • During install: CHECK "Add Python to PATH" ✓
+  • Verify: open CMD and type:  python --version
+
+STEP 2 — INSTALL DEPENDENCIES  (do this only once)
+  • Double-click:  install_dependencies.bat
+  • OR open CMD in this folder and run:
+      pip install flask requests
+
+STEP 3 — SET YOUR ANTHROPIC API KEY
+  • Get your key from: https://console.anthropic.com/
+  • It looks like: sk-ant-api03-xxxxxxxxxxxxxxxx
+  • Open start_ku_mca_bot.bat in Notepad
+  • Replace:  YOUR_ANTHROPIC_API_KEY_HERE
+  • With your actual key (no quotes needed)
+  • Save the file
+
+STEP 4 — START THE BOT
+  • Double-click:  start_ku_mca_bot.bat
+  • The browser will open automatically at http://localhost:5000
+
+STEP 5 — LOGIN
+  Student Login:
+    Username: MCA-001 to MCA-060
+    Password: ku2024@01  (replace 01 with your number)
+    Example:  MCA-005 / ku2024@05
+
+  Admin Login:
+    Username: admin
+    Password: KU_MCA@2025
+    Admin URL: http://localhost:5000/admin
+
+================================================================
+  TROUBLESHOOTING
+================================================================
+
+ERROR: "Cannot reach server"
+  → The bot server is not running.
+  → Double-click start_ku_mca_bot.bat and keep that window open.
+
+ERROR: UnicodeEncodeError or JSONDecodeError
+  → Run fix_history.bat to clear corrupt history files.
+  → Then restart start_ku_mca_bot.bat.
+
+ERROR: "API key not set" or API errors
+  → Make sure ANTHROPIC_API_KEY is set correctly in start_ku_mca_bot.bat
+  → Key must start with sk-ant-... (NOT a Google or OpenAI key)
+
+ERROR: "ModuleNotFoundError: No module named flask"
+  → Run install_dependencies.bat first.
+
+MULTIPLE USERS ON SAME NETWORK:
+  → Other devices can access the bot at:
+      http://<YOUR-IP-ADDRESS>:5000
+  → Your IP is shown in the CMD window when the bot starts.
+
+================================================================
+  FILE STRUCTURE
+================================================================
+
+  app.py                  — Main bot application
+  start_ku_mca_bot.bat    — START THE BOT (run this!)
+  install_dependencies.bat — Install required packages
+  fix_history.bat         — Fix corrupt history files
+  HOW_TO_RUN.txt          — This guide
+  bca_faq_dataset.txt     — BCA Q&A knowledge base
+  mca_faq_dataset.txt     — MCA Q&A knowledge base (Sem 1-4)
+  pdfs/                   — Pre-loaded syllabus PDFs
+  templates/              — HTML pages (chat, login, admin)
+  history/                — Student chat history (auto-created)
+  data/                   — PDF text cache (auto-created)
+  uploads/                — Admin-uploaded PDFs (auto-created)
+
+================================================================

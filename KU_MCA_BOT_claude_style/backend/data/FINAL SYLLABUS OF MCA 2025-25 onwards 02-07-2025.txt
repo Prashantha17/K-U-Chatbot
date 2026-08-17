@@ -1,0 +1,4846 @@
+ 
+ 
+KISHKINDA  UNIVERSITY  
+ 
+(A State  Private  University  Established  by the Karnataka  Act No. 20 of 2023)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Advancing  Knowledge  Transforming  Lives  
+ 
+ 
+ 
+ 
+ 
+THE  DEGREE  OF MASTER  OF COMPUTER  APPLICATION  (MCA)  
+Under  Outcome  Based  Education  (OBE)  & Choice -Based  Credit  System  (CBCS)  Scheme  
+Effective  from  the academic  year  2025  -26 
+ 
+2025  
+  
+
+ 
+ 
+ 
+VISION  
+-  To develop an ethical and a competent global workforce with an inquisitive 
+mind.  
+ 
+MISSION  
+- To equip the students with professional skills, ethical values and competency.  
+-  To offer state of the art programs by collaborating with industry, academia 
+and society.  
+-  To undertake collaborative & inter disciplin ary research for overall 
+development.  
+-  To develop leaders and entrepreneurs for the real and sustainable world  
+ 
+ 
+ 
+ 
+ 
+VALUES  
+ 
+ 
+EQUITY  
+The University will ensure the 
+education imparted will be fair 
+and impartial.   
+EMPATHY  
+The University will imbibe a 
+culture to understand and share 
+the feelings of another.   
+EXCELLENCE  
+The University in its true spirit 
+will deliver quality education 
+and chase perfection.  
+ 
+  
+ 
+EXPEDITIOUS  
+The University will carry out the day -to-day 
+work with speed and efficiency and adapt 
+quickly to the changes.   
+ETHICS  
+The University will govern and instill 
+stakeholders with moral principles.  
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+MASTER OF COMPUTER APPLICATION (MCA ) 
+ 
+ 
+“We aim to produce globally competent, innovative researchers, intellectual  
+professionals, and entrepreneurs in the field of computing, with the objective to prosper 
+and provide value to the knowledge -based economy and society”.  
+ 
+ 
+1. To provide excellent, morally -driven post -graduate and doctoral programs in 
+computer applications.  
+2. To use tasks that need hands -on, multidisciplinary, and experience with 
+technology - intensive knowledge.  
+3. To bridge gap between industry and academia by desi gning curriculum and 
+syllabi around the demands of industries and society as a whole.  
+ 
+ 
+PROGRAM EDUCATIONAL OUTCOMES (PEOs):  
+PEO1 : To effectively advance their careers in Software Industry, IT consulting, 
+government, technology -enabled services, research, education, and entrepreneurship.  
+PEO2 : To excel in diverse and inter -disciplinary organizations by embracing 
+professionalism and  ethics, both individually and as a team, and by communicating 
+adequately.  
+ 
+PROGRAM SPECIFIC OUTCOMES (PSOs):  
+PSO1 : Students will be competent to demonstrate proficiency in understanding and 
+implementing various AI/ML algorithms in solving complex real -world problems in 
+diverse domains such as health care, finance, natural language processing.  
+PSO2 : Students are expe cted to use data and integrate data science solutions into business 
+intelligence frameworks to support decision -making processes in organizations.  DEPARTMENT VISION  
+DEPARTMENT MISSION  
+ 
+ 
+PSO3 : Student will use DevOps to implement Continuous Integration and Continuous 
+Deployment (CI/CD) pipeline s to automate software development, testing, and 
+deployment processes.  
+PSO4 : Student are expected to demonstrate advanced problem -solving abilities using 
+Python, and R programming, Analyzing  difficult computer issues maintenance of 
+software solutions acro ss a variety of platforms.  
+Key ethics:  
+Creative thinking, Teamwork, Dedication, Truthfulness, and Excellence.  
+ 
+PROGRAM OUTCOMES (POs):  
+PO1 : Engineering Knowledge : Apply principles of mathematics, natural sciences, 
+computing, engineering fundamentals, and  specialized engineering knowledge to 
+develop solutions for complex engineering problems.  
+PO2:  Problem Analysis:   Identify, formulate, and analyse complex engineering problems 
+by reviewing research literature and drawing well -founded conclusions, while 
+considering sustainable development.  
+PO3:  Design/Development of Solutions:  Design innovative solutions for complex 
+engineering problems and develop systems, components, or processes that address 
+identified needs, considering public health and safety, whole -life cost, net -zero carbon 
+goals, culture, society, and environmental impact.  
+PO4 : Engineering Tool Usage:  Develop, select, and apply appropriate techniques, 
+resources, and modern engineering and IT tools, including prediction and modelling, 
+while recognizing their limitations in solvin g complex engineering problems.  
+PO5: Individual and Team Collaboration:  Work effectively both independently and as a 
+member or leader in diverse, multidisciplinary teams.  
+PO6: Project Management and Finance:  Apply engineering management principles and 
+economic decision -making to one’s work, effectively managing projects and cont ributing 
+as both a team member and leader in multidisciplinary environments.  
+PO7 : Ethics : Uphold ethical principles, demonstrate commitment to professional 
+integrity, respect human values, and promote diversity and inclusion while adhering to 
+national and international laws.  
+ 
+ 
+PO8 : Life-Long Learning:  Acknowledge the importance of continuous learning and 
+cultivate the skills necessary for:  
+i)   Independent and sustained self -improvement,  
+ii) Adaptability to evolving and emerging technologies, and  
+iii) Critical thinking in the broader landscape of technological advancements  
+ 
+ 
+Credit Definition:  
+1-hour Lecture (L) per week=1Credit.  
+2-hours Practical / Drawing (P) per week=1Credit.  
+ONE credit course requires students to engage in a minimum of 30 hours of learning 
+activities. Of these, 50% should be allocated to lecture hours and the remaining 50% to 
+self-learning, teamwork, and skill development activities  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SEMESTER  - I Pattern  of matrix  for two years  Master  of Computer  Application  (MCA)  
+Distribution  of Courses/Papers  for Master  of Computer  Application  (MCA)  I to IV Semester  as per Choice  Based  Credit  System  (CBCS)  
+ 
+Semester 
+No.  
+ 
+Category   
+ 
+Subject  code   
+ 
+Title  of the Paper  Marks  Teaching 
+hours/week  Credit  Duration 
+of exams 
+(Hrs.)  CIE SEE Total 
+Marks  L T P SL  
+T P 
+ 
+ 
+ 
+ 
+FIRST  BS 25MCA11 0 Mathematical  Foundation  for 
+Computer Applications  50 0 50 100 3 - - 3 3 3 
+IC 25MCA12 0 Data  Structures  & Applications 
+(IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA13 0 Python Programming (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA14 0 Web  Stack  Developments  
+through PHP  (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA15 0  Unix  & Shell Programmi ng    
+(IPCC)  50 25 50 125 3 - 2 3 4 3 
+PC 25MCA16 0   Programming in C  50 0 50 100 2 - 2 2 3 3 
+SEC 25ENG 170 Communicative English  50 0 50 100 1 - 2 1 2 1 
+Total  Marks  and Credits  for I Semester  350 100 350 800 18 - 12 18 24 - 
+Note : BS-Basic  Science,  PC: Professional  core,  IC/IPCC -Integrated  Professional  Core Courses,  SEC – Skill  Enhancement  Courses  
+ 
+Professional  Elective  Courses  (PE):   
+A professional elective (PE) course  is intended to enhance the depth and breadth of educational experience in the Engineering and Technology 
+curriculum. Multidisciplinary courses that are added supplement the latest trend and advanced technology in the selected stre am of engineering. 
+Each group will provide an option to select one course. The minimum number of students’ strengths for offering professional electiv es is 10. However, 
+this conditional shall not be applicable to cases where the admission to the program is less than 10.  
+ 
+ 
+ 
+ 
+ 
+SEMESTER  - II 
+ 
+Semester 
+No.  
+Category   
+Subject  code   
+Title  of the Paper  Marks  Teaching  
+hours/week  Credit  Duration 
+of exams 
+(Hrs.)  CIE SEE Total  
+Marks  L T P SL  
+T P 
+ 
+ 
+ 
+ 
+ 
+ 
+SECOND  IC 25MCA21 0 Database  Management  System 
+(IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA22 0 Object  Oriented  Programming  
+with  JAVA (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA23 0 Software  Engineering  & Project  
+Management  (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA24 0 R Programming  (IPCC)  50 25 50 125 3 - 2 3 4 3 
+PE 25MCA25X  Professional  Elective -1 50 0 50 100 3 - - 3 3 3 
+OE 25MBA  OPEN  ELECTIVE -1 50 0 50 100 3 - - 3 3 3 
+OL  Online Course(Swayam/Moocs)  0 50 50 100 - - 4  2 - 
+SEC 25PWS 260 Professional Writing Skills in 
+English  50 0 50 100 1 - 2 1 2 2 
+Total  Marks  and Credits  for II Semester  350 150 400 900 19 - 14 19 26 - 
+Note : PC: Professional  core,  PE-Professional  Electives,  OE-Open  Elective,  I C / IPCC -Integrated  Professional  Core  Courses,  & SEC – Skill  
+Enhancement  Course.  
+ 
+Open Elective (OE)  
+Students may choose open electives offered by other departments. They are also allowed to take open electives offered by thei r own  
+department, subject to eligibility. If a student opts to take an equivalent credit course from another department, they must forgo a  
+corresponding course from their parent department. Any course selected as an open elective must not duplicate a course the  student  
+has already completed or is currently enrolled in.  Pattern  of matrix  for two years  Master  of Computer  Application  (MCA)  
+Distribution  of Courses/Papers  for Master  of Computer  Application  (MCA)  I to IV Semester  as per Choice  Based  Credit  System  (CBCS)  
+ 
+ 
+ 
+  
+PROFESSIONAL  ELECTIVES -1 OPEN  ELECTIVE  
+Course  Code  Course  Title  Course  Code  Course  Title  
+25MCA251  Data Communication  25MBA  Financial  Management  & Investment  
+25MCA252  Foundation of Data Science    25MBA  Supply  Chain  Management  
+25MCA253  Cyber Security    25MBA  Entrepreneurship  Development  
+ 
+ 
+Credit Transfer Certification Courses: The Credit Transfer Certification Course is a UGC initiative offered through the SWAYAM         
+platform, providing online credit -eligible courses across various engineering domains. Studen ts must enroll in an equivalent two-credit  
+course, as decided by the department, and ensure it is a subject not studied in previous semesters.  
+ 
+Universities must register with SWAYAM or establish a local chapter to enable participation. SWAYAM provides all learning mat erials    
+and evaluates assignments, which carry 30 marks as part of the Continuous Internal Evaluation (CIE). The Semester End Exa mination         
+(SEE) is conducted by the university under the Controller of Examinations for 70 marks.  
+ 
+Mini -project work:  
+Mini Project is a laboratory -oriented/hands on course that will provide a platform to students to enhance their practical knowledg e and  
+skills by the development of small systems/applications etc. Based on the ability/abilities of the student/s and recommendati ons of the  
+mentor, a single discipline or a multidisciplinary Mini - project can be assigned to an individual student or to a group having not more  
+than 4 students.  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+SEMESTER  - III 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CIE procedure  for Mini -project:  
+(i) Single discipline: The CIE marks shall be awarded by a committee consisting of the Head of the concerned Department and two  
+faculty members of the Department,  one of them being the Guide. The CIE marks awarded for the Mini -project work shall be based  
+on the evaluation of the project report, project presentation skill, and  question  and answer  session  in the ratio  of 50:25:25.  The  
+marks  awarded  for the  project  report shall  be the  same  for all the  batches  mates.  
+ 
+No SEE component  for Mini -Project  Pattern  of matrix  for two years  Master  of Computer  Application  (MCA)  
+Distribution  of Courses/Papers  for Master  of Computer  Application  (MCA)  I to IV Semester  as per Choice  Based  Credit  System  (CBCS)  
+ 
+ 
+CIE 
+  
+Category   
+Subject  code   
+Title  of the Paper  Marks  Teaching  
+hours/week  Credit   
+Duration  of 
+exams  
+(Hrs.)  CIE SEE Total  
+Marks  L T P SL  
+T P 
+ 
+ 
+ 
+ 
+ 
+THIRD  IC 25MCA31 0 Design  and Analysis  of 
+Algorithm (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA32 0 Machine  Learning (IPCC)  50 25 50 125 3 - 2 3 4 3 
+IC 25MCA33 0 Data  Mining (IPCC)  50 25 50 125 3 - 2 3 4 3 
+PC 25MCA34 0 Research  Methodology  50 0 50 100 3 - - 3 3 3 
+PE 25MCA35X  Professional  Elective -2 50 0 50 100 3 - - 3 3 3 
+PE 25MCA36X  Professional  Elective -3 50 0 50 100 3 - - 3 3 3 
+INT 25MCA37 0 INTERNSHIP /MINI PROJECT  50 0 50 100 - - 6 - 3 3 
+OL  Online Course(Swayam/Moocs)  50 0 50 100 - - - - 2 1 
+Total  Marks  and Credits  for III Semester  400 75 400 875 18 - 12   18 26 - 
+Note : PC: Professional  core,  PE-Professional  Electives,  IC/IPCC -Integrated  Professional  Core  Courses,  and SEC – Skill  Enhancement  Course.  
+INT:  Internship , OL- Online Course  
+ 
+ 
+ 
+ 
+ 
+PROFESSIONAL  ELECTIVES -2 PROFESSIONAL  ELECTIVES -3 
+Course  Code  Course  Title  Course  Code  Course  Title  
+25MCA351  Artificial  Intelligence  25MCA361  Distributed  Computing  System  
+25MCA352  Cloud Computing  25MCA362  Big Data  
+25MCA353  Data Visualization using Python  25MCA363  IoT (Internet  of Things)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+‘ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      
+SEMESTER  – IV 
+ 
+Semester No.  
+Category   
+Subject  code   
+Title  of the Paper  Marks  Teaching 
+hours/week  Credit  Duration 
+of exams 
+(Hrs.)  CIE SEE Total  
+Marks  L T P SL  
+T P 
+FOURTH 
+FOURTH  PE 25MCA41X  Professional  Elective -4 50 0 50 100 3 - 2 3 3 3 
+PE 25MCA42X  Professional  Elective -5 50 0 50 100 3 - 2 3 3 3 
+PW 25MCA430  PROJECT  WORK  100 0 100 200 - - 32 - 16 3 
+ 
+OL  Online Course (Swayam / 
+Moocs)  50 0 50 100 - - - - 2 1 
+Total  Marks  and Credits  for IV Semester  250 0 250 500 6 2 36 6 24 - 
+Note : PE – Professional  Elective,  PW – Project  Work.  
+ 
+Credit Transfer Certification Courses: The Credit Transfer Certification Course is a UGC initiative offered through the SWAYAM          
+platform, providing online credit -eligible courses across various engineering domains. Students must enroll in an equivalent                            
+two-credit course, as decided by the department, and ensure it is a subject not studied in previous semesters.  
+ 
+Universities must register with SWAYAM or establish a local chapter to enable participation. SWAYAM provides all learning mat erials           
+and evalu ates assignments, which carry 30 marks as part of the Continuous Internal Evaluation (CIE). The Semester End Examination           
+(SEE) is conducted by the university under the Controller of Examinations for 70 marks.  
+ 
+ 
+ 
+ Pattern  of matrix  for two years  Master  of Computer  Application  (MCA)  
+Distribution  of Courses/Papers  for Master  of Computer  Application  (MCA)  I to IV Semester  as per Choice  Based  Credit  System  (CBCS)  
+ 
+ 
+ 
+ 
+PROFESSIONAL  ELECTIVES -4 PROFESSIONAL  ELECTIVES -5 
+Course  Code  Course  Title  Course  Code  Course  Title  
+  25MCA411  Deep  Learning    25MCA421  Natural  Language  Processing  
+  25MCA412  Computer Vision  25MCA422  Generative AI  
+  25MCA413  DevOps  25MCA423  Block  Chain  Technology  
+      INTERNSHIP:  
+The students enrolled for MCA course have to undergo an Industrial Training/Internship for a minimum of 06 weeks duration in Software 
+Industry and/or R&D Sector.  
+ 
+Overview:  
+ Duration: 6 weeks  
+ Timing: During the vacation of II and I II semesters  
+ Evaluation: University examination during IV semester  
+ 
+Requirements:  
+ Mandatory Participation: All students must undergo the internship.  
+ Credit Allocation: The internship is credit -bearing and will be counted towards the IV semester.  
+ Head of Passing: Internship is a compulsory component for passing and the award of the degree.  
+ 
+Failure to Complete:  
+ Consequences: Students who do not complete the internship will be declared as failed in the internship course.  
+ Re-examination: Those who fail must complete the internship requirements before the next university examination to be eligible f or 
+passing.  
+ 
+Notes:  
+ Students must satisfy all internship requirements to be eligible for evaluation.  
+ The completion of t he internship is crucial for progressing in the degree program and ultimately for the award of the degree.  
+ 
+ 
+ 
+ 
+ 
+Project  Phase -I: Students  have to discuss  with the  mentor  /guide and  with  their  help he/she  has to complete the  literature survey   
+and prepare  the report  and finally define  the problem statement  for the project  work shall  be based  on the evaluation  of project   
+work  Report,  project  presentation  skill,  and question  and answer  session  in the ratio  50:25:25.  
+ 
+PROJECT : The objective  of the Project  work is 
+(i) To encourage  independent  learning  and the innovative  attitude  of the students.  
+(ii) To develop  interactive  attitude,  communication  skills,  organization,  time  management,  and presentation  skills.  
+(iii) To impart  flexibility  and adaptability.  
+(iv) To inspire  team  working.  
+(v) To expand  intellectual  capacity,  credibility,  judgment  and intuition.  
+(vi) To adhere  to punctuality,  setting  and meeting  deadlines.  
+(vii) To install  responsibilities  to oneself  and others.  
+(viii) To train  students  to present  the topic  of project  work  in a seminar  without  any fear,  face the audience  confidently,   
+enhance  communication  skills,  involve  in group  discussion  to present and  exchange  ideas.  
+ 
+CIE procedure  for Project  Work:  
+ 
+(1) Single discipline: The CIE marks shall be awarded by a committee consisting of the Head of the concerned Department and  
+two senior faculty members of the  Department,  one of whom  shall  be the  Guide. The CIE marks awarded for the project work, shall  
+be based on the evaluation of the project work Report, project presentation skill, and question and answer session in  the ratio   
+50:25:25.  The marks  awarded for  the project  report  shall be  the same  for all  the batch  mates.  
+(2) Interdisciplinary: Continuous Internal Evaluation shall be group -wise at the college level with the participation of all guides  
+of the college. Participation of external  guide/s, if any, is desirable. The CIE marks awarded for the project work, shall be based  
+on the evalua tion of project work Report, project presentation skill, and question  and answer session  in the  ratio  50:25:25.   
+The marks  awarded  for the  project  report shall  be the  same  for all the batch mates.  
+  
+SEE procedure  for Project  Work:  SEE for project  work will  be conducted  by the two examiners  appointed  by the University.   
+The SEE marks  awarded  for the project  work  
+14 
+ 
+ 
+Continuous Internal Evaluation (CIE):  
+ 
+For an integrated course with an L -T-P-SL marks distribution, the total marks 
+are 125. These are distributed as follows: 50 marks for Internal Assessment, 25 marks 
+for Practical (Internal), and 50 marks for the External Examination (SEE). Two Internal 
+Asse ssment (IA) tests may be conducted —one during the mid -semester and the other 
+at the end of the semester. Each test will carry 25 marks, and the average of the two 
+tests will be considered. The remaining 25 marks under Internal Assessment will be 
+allocated based on additional evaluations. A minimum of THREE assessments must 
+be chosen from the options provided.  
+ 
+Marks  External 
+(SEE)  CIE Theory (50)  CIE Practical (25)  Total  
+ IA Exam 
+(Average 
+of 2)  AAT1  AAT
+2 AAT3  Regu
+larity  Record  Lab Exam 
+(Internal)  Viva   
+50 25 10 10 5 5 5 5 10 125 
+Passing  17.5 
+(35%)  20 (40%)  12.5 (50%)  50 
+Note: Student required to score minimum of 20 marks in CIE theory and 12.5 marks in CIE 
+practical to be eligible to write the SEE.  
+ 
+ 
+ASSESSMENT TOOLS:  
+1) Assignments (Individual and/or  Group)  
+2) Seminars  
+3) Oral/Online Quizzes  
+4) Group Discussions  
+5) Case studies/Case lets  
+6) Practical orientation on Design Thinking, Creativity & Innovation  
+7) Participatory & Industry -integrated learning.  
+8) Practical activities / problem solving exercises  
+9) Class presentations  
+10) Analysis of Industry/Technical/Business Reports  
+11) Reports on Guest Lectures / Webinars / Industrial Visits  
+12) Industrial / Social / Rural projects  
+13) Participation in Seminars.  
+ 
+ 
+ 
+15 
+ 
+ 
+Course  Name:  Mathematical Foundation for Computer 
+Applications   
+Course  Code  25MCA11 0 CIE Marks     50 
+Teaching  Hours/Week  (L:T:P:SL)  3:0:0:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  90 
+(45:0:0:45) Total  Marks  100 
+Credits  03 Exam  Hours  03 
+Pre-requisites:  
+1. Matrices  
+2. Basics of statistics  
+3. Differentiation and Integration  
+Course  objectives: Enable the students to  
+1. Solve system of linear equations  
+2. Construct formal language using logic  
+3. Apply probability distribution in problems arising in different disciplines  
+4. Understand the basic concepts of graphs  
+5. Determine optimal prefix code  
+Module -1 
+ Page No.  From : 134 to 160 (Engineering Mathematics by 
+Dr. K. S. C. Sudha Publications)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 0 9 18 
+ 
+Topic :   
+  Linear Algebra  
+ Linear Algebra:  
+Elementary row transformation of a matrix, Rank of a matrix, 
+Consistency and solution of system of linear equations, Gauss 
+elimination method, Gauss -Jordan method and approximate 
+solution by Gauss -Seidel method, Rayleigh's  power method to 
+find the dominant eigen value and the corresponding eigen 
+vector, problems.  
+Team work and 
+self -learning  Assignment  1. Construct the real life problem into 
+system of linear equations  
+2. Identify the nature of solution (unique, 
+infinite or none)  
+3. Solve the equations  
+Seminar  1. Procedure of solving the system of linear 
+equations  
+Self-learning  Cayley Hamilton theorem.  
+Module -2 
+ Page No.  From: 183 to 238 (Complex Analysis, Probability 
+& Statistics by Dr. K. S. C., Sudha Publications)  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Curve Fitting, 
+Correlation and 
+Regression  Curve Fitting, Correlation and Regression:  
+Principles of least squares, Curve fitting by the method of least 
+squares: fitting a straight line in the form y=ax+b, fitting a parabola 
+in the form y=ax2+bx+c, and fitting a geometrical curve in the form 
+of y=axb. Correlation, Co -efficient of correlation, lines of regression. 
+Angle between regressions lines, rank correlation.  
+ 
+Team work 
+and self -
+learning  Assignment  1. Explain the importance of curve fitting in 
+Artificial Intelligence and Machine 
+Learning.  
+2. Differentiate between correlation and 
+regression.  
+Seminar  1.Importance of correlation and regression in 
+16 
+ 
+ 
+Software Engineering.  
+Self-learning  1. Fitting of curve in the form y=aebxand 
+y=abx . 
+Module -3 
+ Page No.  From: 111 to 182 (Complex Analysis, Probability 
+& Statistics by Dr. K. S. C., Sudha Publications)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 0 9 18 
+Topic:  
+Random 
+Variables and 
+Probability  
+Distribution  
+ Random Variables and Probability Distribution  
+Concept of random variable, Discrete and continuous 
+probability distributions, Binomial distribution, Poisson’s 
+distribution, Mean and variance with proof, Normal 
+distribution, Mean and Variance without proof, problems.  
+Practical   Program to apply interpolation technique.  
+ Program to apply numerical integration techniques  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Conduct a small survey and write 
+random variable values with frequencies  
+2. Calculate mean, variance and standard 
+deviation  
+3. Write any 2 real -world examples each of 
+discrete and continuous variables and 
+justify why.  
+ 
+Seminar  1. Procedure to calculate mean and 
+variance using Binomial and Poisson 
+distribution.  
+ 
+Self learning  1. Joint Probability  Distribution  
+Module -4 
+ Page No.  From: 262 to 299 (Complex Analysis, Probability 
+& Statistics by Dr. K. S. C., Sudha Publications)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 0 9 18 
+Topic:  
+Sampling 
+Theory  
+ Sampling Theory: Introduction to sampling Theory, type -1, type -
+II errors, Test of hypothesis - Student’s t -distribution and Chi -
+square distribution as a test of goodness of fit.  
+Practical  Program to find the Laplace transform of standard functions.  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Identify the real world problems of 
+hypothesis testing.  
+2. Apply the suitable method in the 
+problem.  
+3. Justify the conclusion  
+Seminar  1. Explain the steps involved in hypothesis 
+testing.  
+Self learning  Point estimation and interval estimation  
+Module -5 
+ Page No.  From: 415 to 459 (Discrete Mathematical 
+Structures by Dr. D. S. C. Prism Books Pvt. Ltd.)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 0 9 18 
+Topic:  Trees: Definition of a tree, Properties of trees, minimally 
+17 
+ 
+ 
+Sampling 
+Theory  
+ 
+ connected graphs. Theorems on Trees (with proof) such as. “A 
+tree with n vertices has (n -1) edges”. “Any connected graph with 
+n vertices and (n -1) edges is a tree”. “A connected graph is a tree 
+if and on ly if it is minimally connected”. and Examples, Routed 
+trees, Weighted Trees and Prefix Codes.  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Understand the properties of trees  
+2. Write proofs of theorems  
+3. Construct Huffman tree step by step  
+ 
+Seminar  Procedure of  finding an optimal prefix code  
+Self-learning  Sorting technique  
+Course Outcomes:  At the end of the course, student will be able to  
+CO-1:Apply matrix theory for solving system of linear equations and compute eigen 
+values and eigen vectors.  
+CO-2:Apply cu rve fitting, correlation and regression to build predictive models 
+across various engineering and scientific fields.  
+CO-3:Apply  binomial, poisons and normal distributions in problems arising in 
+different disciplines.  
+CO-4: Apply sampling methods, to formulate hypotheses, and perform appropriate 
+statistical tests to support data -driven decision -making  
+CO-5: Apply prefix codes and determine optimal prefix code.  
+Text Books :  
+1. Keneth H Rosen, Discrete Mathematics and its Applications, Tata Mcgraw -Hill, 7th 
+edition, 2012.  
+References:   
+1. Narsingh Deo, Graph Theory: With Application to Engineering and Computer 
+Science, Prentice Hall of India, 16th, Edition.2003.  
+2. B S Grewal, Higher Engineering Mathematics, Khanna Publications, 44th edition, 
+2021.  
+3. Dr. D.S.Chandrasekharaiah, Discrete Mathematical structures and Graph 
+theory, Prism Books Pvt Ltd, 6th Edition , 2019.  
+4. Dr. K. S.Chandrasekharaiah, Engineering Mathematics Sudha Publications.  
+E-References:  
+https://nptel.ac .in/ 
+https://epgp.inflibnet.ac.in/  
+https://www.coursera.org/  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+18 
+ 
+ 
+Course  Name:  Data Structures & Application  
+Course  Code  25MCA12 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:2:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45 ) Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Proficiency in C programming  
+2. Understanding of functions, arrays, pointers, and basic problem -solving techniques  
+Course  objectives:  
+1. Understand the fundamentals of data structures and their abstract models.  
+2. Apply algorithmic techniques for time and space -efficient problem -solving.  
+3. Analyze the performance of different data structures and algorithms.  
+4. Design programs using linear and non -linear data structures such as stacks, 
+queues, lists, trees, and graphs.  
+5. Apply appropriate data structures for developing efficient solutions to real -world 
+applications.  
+Module -1 
+ Page No.  From: 1 to 77  
+Number of 
+hours of  
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+Basic 
+Concepts  Algorithm Specification, Recursive Algorithms. Data Abstraction & ADTs. 
+Performance Analysis (Time and Space Complexity). Arrays and Structures 
+(Abstract Data Types, Sparse Matrix)  
+Practical  1. Implement selection and binary search.  
+2. Recursive algorithms for factorial, Fibonacci, sparse matrix.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Write and compare iterative and recursive 
+implementations of algorithms  
+2. Implement array -based matrix operations.  
+Seminar  1. "Recursive Thinking in Problem Solving" – Applications 
+in mathematics, AI, and programming.  
+2. "Abstract Data Types and their Role in Modular 
+Programming"  
+Self-
+reading  1. Solve basic algorithmic problems on platforms such as 
+GeeksforGeeks or Programiz.  
+2. Explore real -world applications of algorithms in areas 
+like search engines and e -commerce.  
+3.https://www.tutorialspoint.com/data_structures_algor
+ithms/abstract_data_types.htm  
+4. https://www.geeksforgeeks.org /data -abstraction -and-
+abstract -data-type/  
+ 
+Module -2 
+ Page No.  From: 101 to 132  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+19 
+ 
+ 
+Topic:  
+Stack and 
+Queue  Stack and Queue ADTs. Infix, Postfix & Prefix conversions and evaluations. 
+Maze problems  using stacks Multiple Stacks and Queues.  
+Practical  1. Implementation of stack and queue using arrays.  
+2. Evaluate postfix/infix expressions using stack.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write C programs to convert infix to postfix and evaluate 
+it 
+2. Implement multiple stacks using a single array  
+Seminar  1. “Stack -based applications in compilers and interpreters”  
+2. "Queue -Based Scheduling in Operating Systems and 
+Networking"  
+Self-
+reading  1. Research real -world uses of stacks and queues, such as 
+in browser history and task scheduling.  
+2. Use online tools to visualize stack and queue operations.  
+3. https://www.geeksforgeeks.org/differen ce-between -
+stack -and-queue -data-structures/  
+4. https://www.codeproject.com/Articles/12453/Maze -
+Solving -using -the-Stack -class  
+Module -3 
+ Page No.  From: 135 to 165  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Linked 
+List Limitations of array implementation, Memory Management: Static Dynamic 
+memory allocation. Singly, Doubly, and Circular Linked Lists.  
+Linked representation of polynomials.  
+Practical  1. Implement operations on different types of linked lists  
+2. Polynomial manipulation using lists.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write programs to create, traverse, insert, and delete 
+from linked lists  
+2. Represent sparse matrices  using linked list  
+Seminar  1. "Memory -Efficient Data Management Using Linked 
+Lists"  
+2. "Linked Lists in Real Applications: Music Players, 
+Editors, and More"  
+Self-
+reading  1. Compare arrays and linked lists in terms of memory 
+usage and performance.  
+2. Use debugging tools to observe pointer changes during 
+list operations.  
+3. https://www.geeksforgeeks.org/dynamic -memory -
+allocation -in-c-using -malloc -calloc -free-and-realloc/  
+4. https://www.javatpoint.com/data -structure -linked -list 
+ 
+Module -4 
+ Page No.  From: 186 to 231  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Trees  Binary Trees, Tree Representations, Traversals. Threaded Binary Trees, 
+Binary Search Trees. Heaps, Priority Queues, Abstract Tree Operations  
+Practical  1. Build and traverse binary trees.  
+20 
+ 
+ 
+2. Implement BST insert, delete, and search operations.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Construct a binary search tree and implement insertion, 
+deletion.  
+2. Simulate a heap -based priority queue.  
+Seminar  1. "Tree Traversal Techniques and Their Practical 
+Relevance"  
+2. "Priority Queues and Heaps in CPU Scheduling and 
+Gaming"  
+Self-
+reading  1. Utilize online visualizers to understand tree structures 
+and traversals.  
+2. Implement min -heaps and max -heaps to understand 
+priority queues.  
+3. https://www.geeksforgeeks.org/binary -tree-array -
+representation/  
+4. https://www.codesdope.com/blog/article/heap -in-c/ 
+ 
+Module -5 
+ Page No.  From: 257 to 295  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Graphs  
+ Graph ADT, Representation of graphs. BFS, DFS, Spanning Trees. Shortest 
+Path Algorithms  
+Practical  1. Implement BFS and DFS.  
+2. Use adjacency matrix to solve real -world problems.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write C programs for BFS and DFS  
+2. Apply shortest path algorithm to a sample graph  
+Seminar  1. "Graphs in Social Media and Network Analysis"  
+2. "Shortest Path Algorithms in GPS and Logistics"  
+Self-
+reading  1. Practice solving graph -related problems on platforms 
+like GeeksforGeeks and HackerRank.  
+2. Use online tools like VisuAlgo to visualize graph 
+traversal and shortest path algorithms.  
+3. https://www.sanfoundry.com/c -program -represent -
+graph -adjacency -matrix   
+4. https://towardsdatascience.com/network -graphs -in-
+python -a-complete -guide -8b6d9d59c2a0   
+Course Outcomes:  
+CO-1: Analyze the efficiency of algorithms and apply appropriate data structures for 
+problem -solving.  
+CO-2: Implement linear data structures such as stacks, queues, and arrays.  
+CO-3: Design programs using linked list -based structures for various applications.  
+CO-4: Construct and traverse different types of trees and apply tree -based data 
+structures.  
+CO-5: Model and solve real -world problems using graph algorithms.  
+Text Books : 
+1. Ellis Horowitz, Sartaj Sahni , Susan Anderson -Freed , Fundamentals of Data 
+Structures in  C, University Press.  
+References:  
+1. Gilberg, F Richard & Forouzan, A Behrouz , Data Structures A Pseudocode approach 
+with C , 2nd Edition, Cengage . 
+21 
+ 
+ 
+E-References:  
+1. http://www.geeksforgeeks.org/data -structures/   -GeeksforGeeks – Data 
+Structures  
+2. https://www.programiz.com/dsa    -Programiz – Data Structures and Algorithms  
+3. https://www.tutorialspoint.com/data_structures_algorithms/index.htm   -
+TutorialsPoint – Data Structures and Algorithms  
+4. https://www.co ursera.org/specializations/data -structures -algorithms    -Coursera 
+– Data Structures and Algorithms Specialization (by UC San Diego & National 
+Research University)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+22 
+ 
+ 
+Course  Name:  Python Programming  
+Course  Code  25MCA13 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic knowledge of programming concepts and logic development  
+2. Familiarity with Any Programming Language  
+3. Understanding of programming fundamentals  
+Course  objectives:  
+1. Students will gain foundational knowledge of Python programming language and its 
+core principles.  
+2. Students will develop hands -on experience with Python syntax, semantics, and built -in 
+functions and libraries.  
+3. Students will learn to write modular, efficient, and readable code using functions, 
+modules, and packages.  
+4. Students will apply OOP concepts in Python and explore advanced feat ures like regular 
+expressions, lambdas, list comprehensions, and decorators.  
+5. Students will build real -world applications using Python libraries and frameworks for 
+GUI development, data analysis, or web development  
+Module -1 
+ Page No.  From: 1 to 30  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+Introductio
+n python  The way of program: The first program, Arithmetic operators, values and types.  
+Variables, expressions and statements:  Assignment statements,  Variable 
+names, Expressions and statements,  Script mode, Order of operations,  String 
+operations,  Comments.   
+Functions:  Function calls,  Math functions,  Composition,  Adding new 
+functions,  Definitions and uses,  Flow of execution, Parameters and arguments, 
+Variables and param eters are local,  Stack diagrams,  Fruitful functions and void 
+functions, Why functions?.  
+Practical  • Write simple Python programs using arithmetic operators, variables, and 
+expressions to perform basic calculations and demonstrate type usage.  
+• Demonstrate assignment statements, string operations, and order of 
+operations using expressions and comments in both script mode and 
+interactive mode.  
+• Implement programs using function definitions to perform mathematical 
+operations (e.g., square, area, power) and expl ore parameter passing and 
+local variables.  
+• Use standard math functions and demonstrate function composition by 
+calling one function inside another.  
+ Create fruitful and void functions to show the difference in return behavior, 
+and illustrate the flow of exe cution with stack diagrams (via print statements 
+or visualization tools).  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ • Develop a Python program with user -defined functions using 
+parameters and return values (e.g., factorial, Fibonacci 
+series).  
+• Write a program to demonstrate the use of variables, 
+expressions, and comments.  
+• Create a comparison chart between Script Mode and 
+Interactive Mode in Python.  
+Seminar  • Introduction to Python: History, Features, and Applications  
+• Role of Functions in Python Programming  
+23 
+ 
+ 
+• Fruitful vs Void Functions: Concepts and Use Cases  
+Self-
+reading  • Study Python syntax rules for variables, data types, and 
+operators (from official Python documentation or “Think 
+Python”).  
+• Explore the concept of function scope and parameter passing 
+in Python.  
+• Read about different types of functions (fruitful vs void) and 
+their use cases.  
+• https://www.youtube.com/watch?v=6i3EGqOBRiU&list=PL
+do5W4N hv31bZSiqiOL5ta39vSnBxpOPT  
+• https://www.youtube.com/watch?v=lygaoUnJKF4&list=PLd
+o5W4Nhv31bZSiqiOL5ta39vSnBxpOPT&index=5  
+• https://www.youtube.com/watch?v=lygaoUnJKF4&list=PLd
+o5W4Nhv31bZSiqiOL5ta39vSnBxpOPT&index=5  
+• https://www.geeksforgeeks.org/python -variables/  
+• https://www.geeksforgeeks.org/python -variables/  
+Module -2 
+ Page No.  From: 47 to 81   
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Conditiona
+ls, 
+Recursion 
+and 
+Iteration  
+ Conditionals and recursion : Floor division and modulus, Boolean expressions, 
+Logical operators, Conditional execution, Alternative execution, Chained 
+conditionals, Nested conditionals, Recursion, Stack diagrams for recursive 
+functions, Infinite recursion, Keyboard input.  
+Fruitful functions : Return values, Incremental development, Composition, 
+Boolean functions, Leap of faith, checking types.  
+Iteration: Reassignment, Updating variables, the while statement, break, 
+Square roots, Algorithms.  
+Practical  • Use conditional statements  like if, elif, and else to make decisions in a 
+program (e.g., check if a number is positive, negative, or zero).  
+• Write programs using Boolean logic and loops  (like while ) to repeat tasks 
+until a condition is met.  
+• Create functions that return values  (fruit ful functions), and use them to 
+solve problems like checking even/odd or leap year.  
+• Practice recursion  by writing simple programs like calculating factorial or 
+Fibonacci numbers.  
+Use loops with break  and update variables  to build small algorithms like 
+finding the square root of a number.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ • Create a menu -driven program to find the largest of three 
+numbers, check even/odd using a Boolean function, and 
+compute Fibonacci using recursion.  
+• Write a program to find square root iteratively and show 
+variable updates using loops.  
+• Demonstrate infinite recursion with an example and 
+correct it using a base case.  
+Seminar  • Understanding Conditional Statements in Python  
+• Boolean Logic and its Role in Decision Making  
+Iteration in Pyt hon: While Loops, Break Statement, and 
+Algorithms  
+Self-
+reading  • Study Python conditionals, logical operators, recursion 
+(factorial, Fibonacci), and function design using return 
+values and Boolean logic.  
+• Explore Newton’s method for square roots, iterative 
+algorithms, infinite recursion handling, and type -checking 
+using type() and isinstance().  
+24 
+ 
+ 
+• https://www.youtube.com/watch?v=MMzXz7EDTZM  
+• https://www.youtube.com/watch?v=2gq7L3HA8gQ  
+Module -3 
+ Page No.  From: 85 to 171  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Strings, 
+Lists, 
+Tuples, and 
+Dictionaries  
+ Strings : A string is a sequence, len, traversal with a for loop, string slices, 
+strings are immutable, searching, looping and counting, string methods, the in 
+operator, string comparison.  
+Lists : A list is a sequence, lists are mutable, traversing a list, list op erations, 
+list slices, list methods, map, filter and reduce, deleting elements, lists and 
+strings, objects and values, aliasing, list arguments.  
+Dictionaries : A dictionary is a mapping, dictionary as a collection of counters, 
+looping and dictionaries, rev erse lookup, dictionaries and lists, memos, global 
+variables.  
+Tuples : Tuples are immutable, tuple assignment, tuples as return values, 
+variable -length argument tuples, lists and tuples, dictionaries and tuples, 
+sequences of sequences.  
+Practical  • Work with  strings : Use slicing, looping, and string methods to analyze and 
+modify text.  
+• Practice list operations : Add, remove, slice, and filter elements using 
+functions like map() , filter() , and loops.  
+• Use dictionaries : Create key -value pairs, count items like word frequency, 
+and perform reverse lookups.  
+• Understand tuples : Implement tuple packing/unpacking, use tuples as 
+return values from functions.  
+• Combine data types : Write programs using lists inside dictionaries, tuples 
+inside lists, and explore their behavi or and mutability.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ • Understanding Immutability in Strings and Tuples: Key 
+Differences and Use Cases  
+• Advanced List Operations in Python: List Slicing, Map, Filter, 
+and Reduce  
+• Exploring Dictionaries in Python: Key-Value Pairs, Reverse 
+Lookup, and Dictionary -List Interactions  
+Seminar  • Strings in Python: Immutability, Slicing, and Useful 
+Methods  
+• List vs Tuple: Mutability, Use Cases, and Performance  
+• Exploring Python Dictionaries: Key -Value Mapping and 
+Applications  
+Self-
+reading  • Read Python documentation on strings, lists, and their 
+common methods and operations.  
+• Study dictionary operations: creation, updating, nested 
+dictionaries, reverse lookup, and common pitfalls.  
+• Understand how tuples and lists behave in functions, 
+focusing on tuple immutability, packing/unpacking, and list 
+mutability, aliasing, and argument passing.  
+• https://www.youtube.com/watch?v=iYCiWadRZ 8I&list=
+PLBlnK6fEyqRiEs0J_0q5EFzk_hzpPQ0tU  
+• https://www.youtube.com/watch?v=f2RATcdPcrE  
+• https://www.youtube.com/watch?v=LlKzq__kQeE  
+Modu le-4 
+ Page No.  From: 177 to 203  
+Number of 
+hours of 
+engagemenL T P SL  Total  
+9 0 6 9 24 
+25 
+ 
+ 
+t 
+Topic:  
+Classes, 
+Methods, 
+and 
+Functions 
+in Python  Classes and Objects : Programmer -defined types, attributes, rectangles, 
+instances as return values, objects are mutable, copying. Classes and 
+Functions: Time, pure functions, modifiers, prototyping versus planning. 
+Classes and Methods : Object -oriented features, printing objec ts, another 
+example, a more complicated example, the init method, the str method, 
+operator overloading, type -based dispatch, polymorphism,  Interface and 
+Implementation  
+Practical  1. Create and use classes : Make your own types (like a rectangle), set 
+attributes (like width and height), and create objects from the class. 
+Return objects from functions.  
+2. Work with methods : Learn how to use special methods like __init__()  
+to set up objects and __str__()  to print objects as readable strings.  
+3. Mutable objects and copying : Understand how objects can change 
+(they’re mutable), and how to make copies of objects.  
+4. Polymorphism : Write code where different objects of related types can 
+use the same method but behave differently (method overriding).  
+5. Functions in classes : Learn how to write clean, simple functions 
+inside classes. Explore the difference between quick testing 
+(prototyping) and long -term design (planning).  
+Team work 
+and self -
+learning   
+Assignment  
+ • Design a class to represent a Rectangle with attributes and 
+methods to compute area and perimeter.  
+• Implement a class for Time with pure functions and 
+modifiers to add and compare times.  
+• Create a class demonstrating operator overloading (e.g., 
+__add__, __eq__) and polymorphism using different shapes.  
+Seminar  • Under standing Object -Oriented Programming in Python: 
+From Classes to Methods  
+• Operator Overloading and Polymorphism: Making Python 
+Classes More Powerful  
+Class Design Strategies: Using __init__(), __str__(), and Method 
+Types  
+Self-
+reading  • Read Python documentation on classes, __init__(), and 
+special methods like __str__() and __add__()  
+• Study real -world examples of polymorphism and inheritance 
+in Python  
+• Explore the concept of mutability and how objects behave 
+when passed to functions  
+• https://www.youtube.com/watch?v=Gvm2Sg1rZek  
+• https://www.youtube.com/watch?v=UPT4Q_sTOpY  
+Module -5 
+ Page No.  From: 165 to 172, 207 to 230  
+Number of 
+hours of 
+engagemen
+t L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Files, 
+Advanced 
+Class 
+Concepts, 
+and Python 
+Enhanceme
+nts 
+  Files cover: Persistence , Reading and writing, Format operator, Filenames 
+and paths, Catching exceptions, Databases, Pickling, Pipes, Writing modules.  
+Inheritance: Card objects, Class attributes, Comparing cards, Decks, Printing 
+the deck, Add, remove, shuffle and sort, Inheritance, Class diagrams.  
+The Goodies cover: Conditional expressions, List comprehensions, Generator 
+expressio ns, any and all, Sets, Counters, defaultdict, Named tuples.  
+26 
+ 
+ 
+Practical  • File Handling : Practice reading from and writing to files. Learn how to work 
+with file paths, catch errors, and save data (pickling) for later use.  
+• Working with Inheritance : Create and compare classes (like Card objects) 
+and use inheritance to build a deck of cards. Practice methods like add, 
+remove, shuffle, and sort.  
+• Exception Handling : Learn to catch and manage errors in your programs to 
+prevent crashes and ensure smooth file operations.  
+• Advanced Features (The Goodies) : Use Python’s built -in tools like list 
+comprehensions, generator expressions, and conditional expressions to 
+simplify code.  
+• Working with Sets, Counters, and Named Tuples : Learn how to use sets 
+(unique collections ), counters (count elements), defaultdict (default value 
+for keys), and named tuples (better structured data).  
+Team work 
+and self -
+learning   
+Assignment  
+ • Build a Python module to serialize and deserialize objects 
+using Pickle and store them in a file.  
+• Design a class hierarchy using inheritance for a deck of 
+cards, implementing methods to shuffle, draw, and sort 
+cards.  
+Write a program demonstrating list comprehensions, 
+generator expressions, and usage of any() and all() with 
+custom conditions.  
+Seminar  • Build a Python module to serialize and deserialize objects 
+using Pickle and store them in a file.  
+• Design a class hierarchy using inheritance for a deck of 
+cards, implementing methods to shuffle, draw, and sort 
+cards.  
+• Write a program demonstrating list comp rehensions, 
+generator expressions, and usage of any() and all() with 
+custom conditions.  
+Self-
+reading  • Explore Python documentation on file handling, exception 
+handling, and working with file paths using the os module.  
+• Study Python’s pickle and shelve modules for data 
+persistence and object serialization.  
+• Read about Python goodies: list comprehensions, generator 
+expressions, sets, Counter, and named tuples from the 
+collections module.  
+• https://w ww.youtube.com/watch?v=Sx1Hjr67xO0  
+• https://www.youtube.com/watch?v=4SO3sScshvA  
+Course Outcomes:  
+CO-1: Understand Python syntax and apply basic programming constructs like variables, data 
+types, and control structures.  
+CO-2: Write functions and use recursion, conditionals, and loops to solve problems.  
+CO-3: Work with data structures such as strings, lists,  dictionaries, and tuples using built -in 
+methods.  
+CO-4: Implement object -oriented programs using classes, objects, and inheritance.  
+CO-5: Perform file operations, handle exceptions, and use advanced features like list 
+comprehensions, sets, and modules.  
+Text Books and  
+1. “Think Python ” ,Allen B. Downey , second edition  
+References:  
+1. Python Programming: An Introduction to Computer Science” Author:  John Zelle  
+2. Automate the Boring Stuff with Python” Author:  Al Sweigart  
+E-References:  
+1. https://www.w3schools.com/python  
+2. https://www.geeksforgeeks.org/python -programming -language -tutorial/  
+3. https://www.tutorialspoint.com/python/index.htm  
+27 
+ 
+ 
+Course  Name:  Web Stack Development through PHP  
+Course  Code  25MCA14 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:2 :3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45) Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic knowledge of programming logic and syntax.  
+2. Familiarity with HTML and web technologies.  
+3. Understanding of database concepts  (MySQL ) and client -server interaction.  
+Course  objectives:  
+1. Student will be able to describe the evolution, syntax, and features of PHP.  
+2. Student will develop competency in writing structured and functional PHP scripts.  
+3. Student will learn object -oriented principles and implement them in PHP.  
+4. Stude nt will build secure and efficient web applications with PHP and MySQL.  
+5. Student will explore integration of PHP with modern web technologies and 
+frameworks.  
+Module -1 
+ Page No.  From: 1 to 48  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic : 
+Introducti
+on to PHP  Introduction to PHP & its evolution , PHP syntax & basic constructs , 
+Variables, constants & data types , Control structures & loops , PHP 
+environment setup & configuration , PHP best practices.  
+Practical  1. Install XAMPP and set up your PHP development environment.  
+ Verify the setup by running the script in your browser.  
+ Create a simple PHP script hello.php  that prints “Hello, PHP 
+World!”  
+2. Create a PHP script that:  
+ Declares and displays variables of different data types (string, int, 
+float, boolean).  
+ Defines a constant SITE_NAME  and displays it.  
+ Use var_dump()  to display type and value of each variable.  
+3. Write a PHP script to check whether a number is positive , negative , or 
+zero using if -else statements.  
+Also, check whether the number is  even or odd  using the ternary 
+operator.  
+4. Write two PHP scripts:  
+ To find the sum of all numbers from 1 to 100  using for loop. 
+ To find the factorial of a number  using a while  loop. 
+5. Create a PHP script for a simple temperature converter (Celsius to 
+Fahrenheit).  
+ Use meaningful variable names.  
+ Use single -line and multi -line comments to describe the code.  
+ Follow proper indentation and formatting.  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Case study on PHP applications  
+2. Hands -on PHP coding exercises  
+Seminar  Evolution of PHP and its role in modern web development  
+Self-reading  1. Read PHP official documentation  
+28 
+ 
+ 
+2. Explore popular PHP frameworks like Laravel & 
+CodeIgniter  
+3. https://www.youtube.com/watch?v=45O1D4xXScU&li
+st=PLp_RsiLZjwQS32AlTkxR5zdcexORi5X1Y&index=1  
+4. https://www.youtube.com/watch?v=OlvCP8kHjvs&list
+=PL0eyrZgxdwhwwQQZA79OzYwl5ewA7HQih&index=8  
+5. https://www.youtube.com/watch?v=FLs6rAVQWs0&li
+st=PL0eyrZgxdwhwwQQZA79OzYwl5ewA7HQih&index
+=4 
+Module -2 
+ Page No.  From: 49 to 88  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Functions 
+& Arrays  PHP functions & scope, Passing arguments & return values, Built -in 
+functions in PHP, Arrays: Types & operations, Super global arrays & usage.  
+Practical  1. Write a PHP script that defines a function calculateArea($radius)  to 
+calculate the area of a circle.  
+ Demonstrate the use of local and global variables . 
+ Call the function with different arguments and print the result.  
+2. Create a PHP script with two functions:  
+1. One function that swaps two numbers by value  
+2. Another function th at swaps two numbers by reference  
+Display the values before and after function calls to show the 
+difference.  
+3. Write a script that:  
+ Takes a string "Hello PHP World"  and converts it to uppercase, 
+lowercase, and reversed using built -in functions.  
+ Also calculat e the square root and power of numbers using math 
+functions.  
+4. Write a PHP script that:  
+ Creates an indexed array  of 5 student names and displays them.  
+ Creates an associative array  for a student with keys: name , age, 
+marks  and displays each value.  
+ Create a multidimensional array  for 3 students and display all info 
+using nested loops.  
+5. Create an HTML form that accepts a user's name and age, and submit 
+it using the POST method to a PHP script.  
+ Use $_POST  to display the submitted data.  
+ Use $_SERVER['PHP_SELF']  to handle form submission on the same 
+page.  
+ Display the name of the current script using $_SERVER . 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Discussion on PHP function best practices  
+2. Hands -on exercises on array manipulations  
+Seminar  Best practices in PHP functions and array handling  
+Self-reading  1. Watch PHP function tutorials  
+2. Read case studies on PHP application design  
+3. https://www.youtube.com/watch?v=D7mqV -
+p1kEc&list=PL0eyrZgxdwhwwQQZA79OzYwl5ewA7HQi
+h&index=10  
+4. https://www.youtube.com/watch?v=jiTI33oeKzU&list=
+PL0ey rZgxdwhwwQQZA79OzYwl5ewA7HQih&index=12  
+29 
+ 
+ 
+5. https://www.youtube.com/watch?v=YIM6OLBMyY8&li
+st=PL0eyrZgxdwhwwQQZA79OzYwl5ewA7HQih&index
+=13 
+Module -3 
+ Page No.  From: 89 to 120  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+Object -
+Oriented 
+PHP Introduction to Classes and Objects: Classes & objects in PHP, Inheritance 
+in PHP & polymorphism, Encapsulation & abstraction, Interfaces &  traits.  
+ 
+Practical  1. Create a class Car with the following properties: brand , model , year. 
+ Include a constructor to initialize these values.  
+ Create a method displayDetails()  that prints all properties.  
+ Create two objects of the class and call the method.  
+2. Create a base class Animal  with a method makeSound() . 
+ Create two child classes Dog and Cat that override the 
+makeSound()  method.  
+ Create objects of each class and call makeSound()  to demonstrate 
+polymorphism.  
+3. Create a class BankAccount  with private properti es accountNumber  
+and balance . 
+ Use getter and setter methods to access and modify the private 
+properties.  
+ Demonstrate encapsulation by setting and getting values using 
+these methods.  
+4. Create an abstract class Shape  with an abstract method 
+calculateArea() . 
+ Create two derived classes Rectangle  and Circle  that implement 
+calculateArea()  with appropriate formulas.  
+ Demonstrate calling the method using objects of both classes.  
+5. Create an interface Logger  with a method log($message)  and implement 
+it in a class FileLogger . 
+6. Create a trait Timestamp  with a method currentTimestamp()  that 
+returns the current date and time.  
+7. Use both in a class SystemLogger  and demonstrate calling both 
+methods.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Design an OOP -based PHP system  
+2. Practical implementation of encapsulation & 
+abstraction  
+Seminar  Real-world examples of OOP in PHP  
+Self-reading  Analyze popular PHP frameworks using OOP concepts  
+1. https://www.youtube.com/watch?v=Anz0ArcQ5kI&lis
+t=PL0eyrZgxdwhypQiZnYXM7z7 -OTkcMgGPh  
+2. https://www.yo utube.com/watch?v=mRMFQP_98oo  
+3. https://www.youtube.com/watch?v=lnK2szabff8  
+4. https://www.youtube.com/watch?v=Eu7l8utquGY&t=
+25s 
+Modul e-4 
+ Page No.  From: 121 to 150  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+Database MySQL database connection in PHP, CRUD operations using PHP &  
+MySQL, Using PDO for database interactions, Security best practices in 
+30 
+ 
+ 
+Interactio
+n with 
+PHP database handling, Error handling in database operations.  
+Practical  5. Write a PHP script to connect to a MySQL database named college_db  
+using MySQLi . 
+ Display a success message if the connection is successful, 
+otherwise show an error.  
+ Use mysqli_connect()  and include basic error handling using die(). 
+6. Create a database table students(id, name, email, course) . 
+ Write a PHP script to perform Create , Read , Update , and Delete  
+operations on th is table.  
+ Use HTML forms to collect input for each operation.  
+Concepts Tested:  CRUD logic, SQL queries, user form handling, 
+MySQL integration.  
+7. Use PHP Data Objects (PDO)  to connect to a database and insert data 
+into a contacts(name, phone)  table.  
+ Use prepa red statements  with bindParam()  to insert values 
+securely.  
+ Display a message on successful insertion.  
+8. Create a login form that checks user credentials from a database.  
+ Use prepared statements  to prevent SQL injection.  
+ Hash the password using password_hash()  and verify using 
+password_verify()  before login.  
+9. Create a PHP script using PDO to insert data into a database.  
+ Intentionally trigger an error (e.g., insert duplicate entry).  
+ Use try-catch  blocks to handle exceptions and display a custom 
+error message.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ Design a database -driven address book in PHP  
+Compare mysqli and PDO approaches  
+Seminar  Preventing SQL injection in PHP applications  
+Self-reading  1. Study database design and normalization  
+2. Read documentation for PDO and mysqli functions  
+Module -5 
+ Page No.  From: 151 to 180  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+Web 
+Technolog
+ies 
+Integratio
+n and File 
+Handling  Handling HTML forms with PHP, File uploads and validation, Sessions and 
+cookies, HTTP headers and status codes, Sending emails with PHP (mail()), 
+Working with file system: read/write files, file permissions.  
+Practical  1. Create an HTML form to collect user details: name , email , and age. 
+ Use POST  method to submit data.  
+ In the PHP script, validate if all fields are filled and display the data 
+back to the user.  
+ Sanitize inputs using htmlspecialchars()  and trim() . 
+2. Create a form that allows users to upload an image file.  
+ Valida te that the file is an image ( jpg, png, gif) and not more than 
+2MB.  
+ Move the uploaded file to a directory called uploads/  and display its 
+name and size.  
+31 
+ 
+ 
+3. Create a login form that stores a user's name in a session  after 
+submission.  
+Set a cookie  that stores the user's last login time.  
+Display a personalized welcome message using the session and 
+cookie.  
+4. Create a PHP script that checks if a user is logged in using a session.  
+ If not, redirect the user to a login page using header("Location: 
+login.ph p"); 
+ After login, redirect back and show "Welcome, User".  
+5. Write a PHP script that sends a welcome email to a user using mail()  
+after form submission.  
+Also write the user's email and name into a file users.txt . 
+Ensure the file is created with correct permis sions and append 
+mode.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Build a session -based login/logout module  
+2. Create a file upload/download system  
+Seminar  Role of sessions vs cookies in user tracking  
+Self-reading  1. Research MIME types and HTTP headers in PHP 
+2. Read about mail server configuration  
+3. https://www.youtube.com/watch?v=dSMmoDEUt_w&
+list=PLbhHxQMrsDNjgwkb51IKA_BXoy4u5H3RH  
+4. https://www.youtube.com/watch?v=x7XrEinu540  
+Course Outcomes:  
+CO-1: Explain the fundamentals of PHP scripting and server -side programming . 
+CO-2: Develop dynamic web applications using control structures, functions, and form 
+handling  
+CO-3: Apply object -oriented concepts and manage state using sessions and cookies  
+CO-4: Interface with MySQL databases using both mysqli and PDO, and build database -
+driven applications  
+CO-5: Implement secure web appl ications, file handling, and email functionalities using 
+PHP 
+Text Books:   
+1. Kevin Tatroe, Peter MacIntyre , Programming PHP , O’Reilly Media, 4th Edition, 
+2020  
+References:  
+2. Luke Welling, Laura Thomson , PHP and MySQL Web Development , Addison -Wesley, 
+5th Edition, 2016.  
+3. Robin Nixon , Learning PHP, MySQL & JavaScript: With jQuery, CSS & HTML5 , O’Reilly 
+Media, 5th Edition, 2018.  
+E-References:  
+ https://www.oreilly.com/library/view/programming -php-4th/9781492032575/  
+ https://www.pearson.com/en -us/subject -catalog/p/php -and-mysql -web-
+developmen t/P200000006504  
+ https://www.oreilly.com/library/view/learning -php-mysql/9781491994922/   
+ 
+ 
+ 
+ 
+ 
+ 
+32 
+ 
+ 
+Course  Name:  Unix & Shell Programming  
+Course  Code  25MCA150  CIE Marks  50T+25P  
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic Knowledge of Operating Systems  
+2. Familiarity with Programming  
+3. Fundamentals Exposure to Command -Line Interface . 
+Course  objectives:  
+1. To familiarize students with the UNIX operating system, file system, and essential 
+commands.  
+2. To introduce various UNIX shells and their scripting capabilities for automation and 
+system tasks.  
+3. To devel op proficiency in using text editors and communication tools in UNIX 
+environments.  
+4. To enable students to manage user sessions, remote logins, file transfers, and ensure 
+secure system operations.  
+5. To build programming skills in C, C++, and Java within the UN IX environment and 
+promote integration with shell scripting.  
+Module -1 
+ Page No.  From: 4 to 19, 55 to 74  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+Basic 
+Concepts  Necessity of an Operating System, Operating System Structure, Evolution 
+of Operating System (Multiprogramming Systems, Batch Systems, Time 
+Sharing System, Distributed Systems, and Real Time System), Operating 
+System Components and Services, System Calls, S ystem Programs, Virtual 
+Machines.   
+Practical  1. Write a C program using fork() and exec() system calls to demonstrate 
+process creation and program execution.  
+2. Write a program to simulate a basic virtual machine behavior with user -
+level instructions interpreted by a kernel -like supervisor program.  
+ 
+Team 
+work and 
+self -
+learning   
+Assignment  
+ 1. Compare the evolution of batch, time -sharing, 
+distributed, and real -time operating systems.  
+2. Describe the structure of modern operating 
+systems with an emphasis on kernel, system calls, 
+and user mode.  
+3. List and explain five services provided by an 
+operating system.   
+Seminar  The Evolution of Virtual Machines and Their Role in 
+Modern Cloud Environments  
+Self-reading  1. System Calls and Their Types (e.g., open() , read() , 
+write() ) 
+2. Differences between Monolithic, Microkernel, and 
+Layered OS structure s 
+3. https://www.youtube.com/watch?app=desktop&v=
+dOiA2nNJpc0&t=1s  
+4. https://www.geeksforgeeks.org/bankers -
+algorithm -in-operating -system -2/ 
+Module -2 
+33 
+ 
+ 
+ Page No.  From: 203 to 223, 261 to 300, 315 to 337  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Process 
+Managem
+ent, 
+Process 
+Synchroni
+zation 
+and 
+Deadlock  Process Concept, Process Scheduling, Cooperating processes, Threads, 
+Inter-Process communication, CPU Scheduling Criteria, Scheduling 
+Algorithms, Multiple -Processor Scheduling, Real Time Scheduling and 
+Algorithm Evaluation. The Critical Section Pr oblem, Synchronization 
+hardware semaphores, Classical Problems of Synchronization, Critical 
+Regions, Monitors, Deadlocks -systems model, Characterization, Deadlock 
+Prevention, Avoidance and Detection, Recovery from Deadlock, Combined 
+approach to deadlock Ha ndling.  
+Practical  1. Simulate CPU Scheduling Algorithms (FCFS, SJF, RR, Priority) using C.  
+2. Write a C program using semaphores to solve the Producer -Consumer 
+problem.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Explain the process lifecycle and states with 
+diagrams.  
+2. Compare deadlock prevention, avoidance, 
+detection, and recovery methods.  
+3. Solve classical synchronization problems using 
+monitor constructs .  
+Seminar  Multithreading and Synchronization Challenges in Real -
+Time Operating Systems  
+Self-reading  1. Banker's Algorithm for Deadlock Avoidance . 
+2. Comparison of Preemptive and Non -preemptive 
+Scheduling . 
+3. https://www.geeksforgeeks.org/preemptive -and-
+non-preemptive -scheduling/  
+Module -3 
+ Page No.  From: 3 to 25, 69 to 103  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Introduct
+ion to 
+UNIX  Unix, your Unix account, getting started with Unix, the Unix file system, 
+working with files, working with directories, using file manager.  
+Practical  1. Write a shell script to recursively descend a directory and find the 
+maximum file length.  
+2. Write a shell script to create nested directories from a given path.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Describe the structure and important commands of the 
+UNIX file system.  
+2. Explain the file and directory management in UNIX 
+with appropriate commands.   
+3. Compare command -line interfaces (CLI) and graphical 
+file managers in UNIX . 
+Seminar  File System Hierarchies in UNIX and Linux  
+Self-reading  1. Basic UNIX commands ( ls, cp, mv, rm, chmod , etc.)   
+2. Understanding the .bashrc  and .profile  startup files  
+3. https://web.stanford.edu/class/physics91SI/handout
+s/04_UNIX_Commands.pdf  
+4. https://www.tutorialspoint.com/unix/unix -file-
+management.htm  
+Module -4 
+34 
+ 
+ 
+ Page No.  From: 115 to 141, 155 to 205  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+UNIX 
+Shells   Unix Shells, working with  shell, using additional features, text editors, 
+editing with Vi, editing with emacs, editing with pico, editing with Text 
+editor.  
+Practical  1. Write a shell script that accepts two files and compares their 
+permissions.  
+2. Write a terminal locking shell script with password confirmation.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Compare sh, bash, and csh shells with examples.  
+2. Demonstrate file and text editing using vi, nano , 
+and emacs . 
+3. Create a custom shell prompt that includes date, 
+time, and username.  
+Seminar  The Evolution of UNIX Shells and Their Features  
+Self-reading  1. Shell metacharacters, pipes, redirection, and 
+quoting mechanisms . 
+2. Differences between interactive and non -interactive 
+shells. 
+3. https://www.geeksforgeeks.org/quoting -
+mechanisms -in-linux/  
+4. https://un ix.stackexchange.com/questions/38175
+/difference -between -login-shell-and-non-login-
+shell 
+Module -5 
+ Page No.  From: 337 to 369, 383 to 443  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Startup 
+Files & 
+Scripting 
+Language
+s Startup files, using sh & ksh startup files, using csh, tcsh startup files, 
+using bash startup files. Shell scripting, scripting with awk, scripting with 
+Perl. 
+Practical  1. Write a shell script to find and display links to a given file.  
+2. Write an awk script that converts a date from dd-mm-yy to Month 
+Day, Year . 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Explain the purpose of different shell startup files 
+(.bashrc , .profile , etc.)  
+2. Write scripts using awk and perl for data processing 
+tasks.   
+3. Compare scripting in bash, awk, and perl with syntax 
+examples.  
+Seminar  Scripting Automation in System Administration: Bash, 
+Awk, and Perl  
+Self-reading  1. Overview of Regular Expressions and Pattern 
+Matching . 
+2. Writing Basic Scripts for Log Monitoring and Backup . 
+3. https://coderpad.io/blog/development/the -
+complete -guide -to-regular -expressions -regex/  
+4. https://dev.to/techwithhari/automating -system -log-
+backups -with-a-simple -bash -script -4ekb  
+Course Outcomes:  
+CO-1:Analyse the basic Operating System Struct ure and concept of Process Management  
+35 
+ 
+ 
+CO-2:Analyse the given Synchronization/ Deadlock problem to solve and arrive at valid 
+conclusions.  
+CO-3:Understand the Unix basics, file system management, and practical skills in working 
+with directories and file mana gers..  
+CO-4:Develop proficiency in Unix shells, mastering their features for efficient command -
+line operations and becoming adept at using various text editors  
+CO-5:Understand and configure startup files for different Unix shells, and acquire practical 
+skills in shell scripting using awk and Perl for text processing and automation.  
+Text books  
+1. Paul K. Andersen Just Enough UNIX 5th Edition McGraw Hill  Kenneth Roson et al  
+2. Abraham  Silberschatz,  Peter  Baer Galvin,  Greg Gagne , Operating Systems  Principles , 
+8th Edition , Wiley  – India  
+References.  
+1. UNIX: The Complete Reference 2000 Osborne/McGraw Hill  
+ 
+E-References:  
+1. TutorialsPoint - Unix 
+2. GeeksforGeeks - Unix Commands  
+3. GeeksforGeeks - Shell Scripting  
+4. LinuxCommand.org  
+5. The Geek Stuff - 50 Shell Script Examples  
+6. Advanced Bash -Scripting Guide (by The Linux Documentation Project)  
+7. GNU Bash Manual  
+8. ProgrammingKnowledge - Bash Shell Scripting Full Course  
+9.  Simplilearn - UNIX/Linux Tutorial for Beginners    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+36 
+ 
+ 
+Course  Name:  Programming in C  
+Course  Code  25MCA160  CIE Marks  50 
+Teaching  
+Hours/Week  
+(L:T:P:SL)  2:0:2:2 SEE Marks  50 
+Total  Hours  of 
+Pedagogy  
+(L:T:P:SL)  90 
+(45:0:0:45) Total  Marks  100 
+Credits  03 Exam  Hours  03 
+Pre-requisites:  
+1. Students should have a fundamental understanding of programming concepts such 
+as variables, loops, conditionals, and functions.  
+2. A basic understanding of mathematics, particularly logic, algorithms, and problem -
+solving techniques, is essential for designing and implementing efficient C 
+programs.  
+3. Knowledge of how computers handle memory, data types, and basic hardware 
+operations is helpful f or understanding pointers and memory management in C 
+programming.  
+Course  objectives:  
+1. Understand the basic syntax, data types, and control structures in C to write simple 
+programs.  
+2. Understand the basic syntax, data types, and control structures in C to wri te simple 
+programs.  
+3. Learn about pointers, file handling, and structures to handle more complex 
+programming tasks.  
+4. Learn techniques for debugging, error handling, and optimizing C programs for 
+efficiency.  
+5. Use C programming to solve real -world problems and c reate efficient and 
+maintainable code.  
+Module -1 
+ Page No.  From: 1 to 76  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+ 
+Topic :  
+Getting 
+Started  Getting Started: What is C, Getting Started with C, The First C Program, 
+Compilation & Execution, Receiving Input, C instructions, Control 
+Instructions in C, The Decision Control Structure: Decisions, If statement, 
+if-else statement, Use of Logical Operators, A word of Caution, The 
+Conditional Operators  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Write and execute C programs using input/output 
+functions, arithmetic operations, and simple logic.  
+2. Develop programs using if, if-else, and conditional 
+operators for decision -making scenarios.  
+Seminar  1. Compilation and execution process of a C program.  
+2. Logical operators and their importance in decision -
+making structures.  
+Self-reading  1. Syntax and semantics of control instructions and 
+decision -making in C.  
+2. Comparison between different decision -making 
+statements ( if, if-else, conditional operator) . 
+3. https://www.youtube.com/watch?v=rLf3jnHxS
+mU&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZt
+ARR&index=1  
+4. https://www.youtube.com/watch?v=QncEuobXj
+vw&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZt
+ARR&index=8  
+37 
+ 
+ 
+5. https://www.youtube.com/watch?v=Led5aHdLo
+T4&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZt
+ARR&index=37  
+6. https://www.youtube.com/watch?v=rULDbIbrX
+is&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtA
+RR&index=31  
+Module -2 
+ Page No.  From: 97 to 147  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+The Loop 
+Control 
+Structure  Loops, while loop, for loop, odd loop, the break statement, continue 
+statement, do -while loop, The Case Control Structure: Decisions using 
+switch, switch versus if -else ladder, the goto keyword  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write C programs using while, for, and do -while loops 
+to solve repetitive tasks.  
+2. Create programs that demonstrate switch, break, 
+continue, and goto statements.  
+Seminar  1. Comparison between switch and if -else ladder in 
+decision -making.  
+2. Practical use cases of loops and control flow statements 
+in C programming.  
+Self-reading  1. Syntax and behavior of different looping constructs 
+(for, while, do -while).  
+2. Rules and best practices for using break, continue, 
+and goto statements.  
+3. https://www.youtube.com/watch?v=qUPXsPtWGoY&li
+st=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=
+39 
+4. https://www.youtube.com/watch?v=TjkJQly2YCw&lis
+t=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=
+40 
+5. https://www.youtube.com/watch?v=obJcPlAtGVM&li
+st=PLBln K6fEyqRggZZgYpPMUxdY1CYkZtARR&index=
+41 
+6. https://www.youtube.com/watch?v= -
+JMSaLRqsgo&list=PLBlnK6fEyqRggZZgYpPMUxdY1CY
+kZtARR&index=38  
+Module -3 
+ Page No.  From: 119 to 204  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Functions 
+& 
+Pointers  What is a Function, Passing values between Functions, Calling Convention, 
+One Dicey Issue, Advanced features of Functions, Adding Functions  to the 
+library, Datatypes Revised: Integeres, long & short, Integers, signed & 
+unsigned, Chars, signed & unsigned, Floats & Doubles, Storage classes in 
+C 
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write C programs to demonstrate function definitions, 
+parameter passing, and return values.  
+2. Implement programs using various data types and 
+storage classes to show their scope and lifetime.  
+Seminar  1. Explanation of calling conventions and advanced 
+function features like recursion or function pointers.  
+2. Overview of data types in C including signed/unsigned 
+38 
+ 
+ 
+and storage classes (auto, static, extern, register).  
+Self-reading  1. Understanding how data flows between functions and 
+how storage classes affect variable behavior.  
+2. Differences between various integer,  float, and 
+character data types, and when to use them.  
+3. https://www.youtube.com/watch?v=3lqgdqoY83o&list=
+PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=6 0 
+4. https://www.youtube.com/watch?v=gF7wjwM9Jjs&list
+=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=62  
+5. https://www.youtube.com/watch?v=HEiPxjVR8CU&list
+=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=63  
+6. https://www.youtube.com/watch?v=_9bAlgRzlkc&list=
+PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=5  
+Module -4 
+ Page No.  From: 219 to 288 & 450 to 506  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+The C 
+Preproces
+sor Features of C Preprocessor, Macro Expansion, File Inclusion, 
+Conditional compilation, #if & #elif Directives, Miscellaneous 
+directives, Arrays: What are Arrays, More on Arrays, Pointers & Arrays, 
+2D Arrays, Array of Pointers, 3D  Array, Puppetting on Strings: What 
+are Strings, More about Strings, Pointers & Strings, Standard Library 
+String Functions, 2D Array of Characters, Array of Pointers to Strings 
+& its limitations  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write programs demonstrating macro expansion, file 
+inclusion, and conditional compilation using #if, #elif, 
+and other directives.  
+2. Develop programs that manipulate arrays (1D, 2D, 
+3D), strings using pointers, and utilize standard string 
+library functions.  
+Seminar  1. Discussion on the role of the C Preprocessor and its 
+importance in modular programming.  
+2. Explanation of complex data handling using arrays of 
+pointers, 2D character arrays, and string limitations in 
+C. 
+Self-reading  1. Study the workings of preprocessor direc tives and their 
+effect on compilation and debugging.  
+2. Explore how pointers enhance the handling of arrays 
+and strings and the trade -offs involved.  
+3. https://www.youtube.com/watch?v=55l -
+aZ7_F24&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZt
+ARR&index=85  
+4. https://www.youtube.com/watch?v=36z4qgN3GWw& l
+ist=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index
+=93 
+5. https://www.youtube.com/watch?v=J1aQ9JN4vZY&li
+st=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=
+94 
+6. https://www.youtube.com/watch?v=IlqiTmcK1Eg&list
+=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&index=1
+27 
+Module -5 
+ Page No.  From: 646 to 759  
+Number of L T P SL  Total  
+39 
+ 
+ 
+hours of 
+engagement  9 0 0 9 18 
+Topic:  
+Structure
+s 
+ Why use Structures, Array of Structures, Additional features of Structures, 
+Uses of structures, Console Input/Output: Types of I/O, Console I/O 
+functions, File Input/Output: Data Organization,  File Operations, 
+Counting Characters, Tabs, Spaces, A File -Copy Program, File Opening 
+Modes, String (line) I/O in files, Record I/O in files, Text files & Binary 
+files, Database Management, Low level Disk I/O, I/O under Windows  
+  Team 
+work and 
+self-
+learn ing  
+Assignment  
+ 1. Write programs using structures, including arrays of 
+structures and nested structures, to manage simple 
+databases.  
+2. Implement file operations such as reading/writing text 
+and binary files, including record -based file handling.  
+Seminar  1. Presentation on the practical applications of structures 
+in real -world programming scenarios like inventory or 
+student record systems.  
+2. Overview of file handling in C – differences between 
+text and binary files, and common use -cases.  
+Self-reading  1. Explore advanced features of structures, including 
+structure padding and passing structures to functions.  
+2. Study file I/O operations such as different modes of 
+file opening and their implications in data handling 
+and storage.  
+3. https://www.youtube.com/watch?v=zmRxC7gYw -
+g&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&i
+ndex=149  
+4. https://www.youtube.com/watch?v=oySsPUDr35U
+&list=PLBlnK6fEyqRggZZgYpPMUxdY1CYkZtARR&i
+ndex=162  
+5. https://www.youtube.com/watch?v=ZIe_j8xAkU4  
+Course Outcomes:  
+CO-1: Apply Basic C Concepts like variables, operators, control structures, and 
+functions to solve basic C programming problems.  
+CO-2: Work with Data Structures and implement arrays, strings, structures, and manage 
+memory with pointers and dynamic allocation in  C. 
+CO-3: Design and implement algorithms using proper data types and control structures 
+in C, along with testing and debugging.  
+CO-4: Use Advanced Features like arrays of pointers, structures, and perform file 
+operations efficiently in C.  
+CO-5: Develop Re al-World Applications by applying C programming principles, 
+manipulating data, and optimizing performance.  
+Text Books  
+1. Yeshavant P. Kanetkar , Let us C , 5th Edition, BPB Publications, 2004.  
+References:  
+1. Brian W. Kernighan and Dennis M. Ritchie , The C Programming Language , 2nd 
+Edition, Prentice Hall, 1988.  
+2. Stephen G. Kochan,  Programming in C , 4th Edition, Pearson, 2014.  
+E-References:  
+1. https://www.learn -c.org/ - Hands -on interactive exercises for basic C programming: 
+compiling, variables, if statements, and arithmetic.  
+2. http://programiz.com/c -programming/c -for-loop - Provides detailed tutorials and 
+examples on all types of loops: for, while, do -while, and the use of break and 
+continue.  
+3. https://www.tutorialspoint.com/cprogramming/c_functions.htm - Explains 
+function declaration, definition, calling, scope of variables, and passing parameters.  
+40 
+ 
+ 
+4. https://www.geeksforgeeks.org/cc -preprocessors/  - Explains macros, file 
+inclusion, conditional compilation using #if, #elif, and other directives.  
+5. https://www.tutorialspo int.com/cprogramming/c_file_io.htm - Covers reading and 
+writing to files, file opening modes, character and string I/O, and binary file 
+handling.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+41 
+ 
+ 
+Course  Name:  Communicative English  
+Course  Code  25ENG17 0 CIE Marks  50 
+Teaching  Hours/Week  (L:T:P:SL)  1:0:2:1  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  60 
+(15:0:30:15) Total  Marks  100 
+Credits  02 Exam  Hours  01 
+Pre-requisites:  
+   Basic understanding of English grammar.  
+   Familiarity with sentence construction and vocabulary.  
+   Ability to comprehend simple English texts and communicate ideas in basic 
+English.  
+Course  objectives:  
+1. To develop effective communication skills in English for academic and 
+professional     use.  
+2. To improve fluency and accuracy in spoken and written Engli sh. 
+3. To develop an understanding of grammatical structures and vocabulary for 
+everyday communication.  
+4. To enhance listening, speaking, reading, and writing (LSRW) skills through 
+interactive and experiential learning.  
+5. To prepare students for interviews, prese ntations, and workplace 
+communication  
+Module -1 
+ Page No.  From: 1 to 17  
+Number of 
+hours of 
+engagement  L T P SL Total  
+03 0 06 03 12 
+ 
+Topic :  
+Introduction to 
+Communication 
+and Grammar.  
+ Basics of Communication and Grammar Refresh  
+Importance and elements of communication  
+Types of communication: verbal, non -verbal, written, and visual  
+Barriers to communication  
+Grammar essentials: tenses, sentence formation, subject -verb 
+agreement, articles, prepositions  
+Practical  Lab: Wordsworth Lab  
+Prep - 1 Beginners, Sessions 36  
+Activity:  Ice-breaking group tasks  
+Grammar games and quizzes  
+Role-play on communication breakdown scenarios  
+ 
+Team work and 
+self -learning   
+Assignment  
+ Prepare a written report (300 –400 words)  
+"Common Barriers to Effective Communication 
+in  
+Tech Workplace". Include examples and suggest  
+possible solutions.  
+Seminar  "The Role of Non -Verbal Communication in the 
+Digital Age" – Discuss how body language, facial 
+expressions, and gestures are still relevant 
+despite virtual interactions.  
+Self-reading  Prepare a presentation on "Barriers in 
+Communication"  
+Peer feedback on grammar correction tasks  
+Module -2 
+ Page No.  From: 68 TO 93  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+03 0 06 03 12 
+Topic:   
+42 
+ 
+ 
+Phonetics  Introduction to phonetics: Phonetics Symbols  
+Pronunciation Guidelines to Vowels: Monophthongs and 
+Diphthongs  
+Pronunciation Guidelines: Consonants Sounds  
+Syllables: Structure and Phonetic Transcription.  
+Pronunciation of Letters: Silent and Non -Silent Letters  
+Word Stress and Word Accent, Stress Shift  
+Practical  Lab: Wordsworth  
+Prep -2 Intermediate, Sessions 30  
+Activity:  Phonetics related videos and Practicing vowel and 
+consonants sounds in class.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Identify and classify 20 English words based on 
+their vowel and consonant sounds (IPA symbols).  
+Seminar  The Importance of Phonetics in Spoken English”  
+“Mother Tongue Influence (MTI) and  
+How Phonetics Can Help Reduce It.  
+Self-reading  Practice with online phonetic transcription tools 
+Watch videos/tutorials on place and manner of 
+articulation.  
+Module -3 
+ Page No.  From: 95 TO 133  
+Number of 
+hours of 
+engagement  L T P SL Total  
+03 0 06 03 12 
+Topic:  
+Grammar for 
+Communication  Why Grammar?  
+Parts of Speech: Noun, Pronoun, Verb, Adjective, Adverb, 
+Preposition, Conjunction and Interjection.  
+Determiners and Articles  
+Question Tags:  Rules for Question Tags  
+Modals:  Modals and its types  
+Transformation of sentences: Reported Speech, Active & Passive 
+Voice  
+Using Tenses : Present, Past and Future Tense  
+Practical  Lab: Wordsworth  
+Prep 5 – Grammar, Sessions – 6  
+Activity:  Sentence Relay Game: Teams transform given 
+sentences  
+quickly and accurately.  
+Transformation Challenge: Turn a story from active to passive 
+voice.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Rewrite 15 sentences by changing their voice, 
+form (assertive to interrogative, etc.), and 
+degree  
+of comparison.  
+Correct and transform reported speech in a 
+short paragraph  
+Seminar  “Mastering Sentence Transformation: A Key to 
+Clear Communication”  
+“Voice and Tense: How Sentence Structure 
+Affects Meaning”  
+Self-reading  Solve worksheets on all types of 
+transformations (voice, speech, degree, type).  
+Create your own mini quiz on sentence  
+transformation and test peers.  
+Module -4 
+43 
+ 
+ 
+ Page No.  L - From: 255 To 259, S – From 269 To 273  
+R – From 361 To 373, W - From 381 To 409  
+Number of 
+hours of 
+engagement  L T P SL Total  
+03 0 06 03 12 
+Topic:  
+Mastering 
+Communication 
+Skills  
+ Listening: Dialogues & Conversations, Debate and Discussions & 
+TED Talks  
+Speaking: Self – Introduction, Role plays, Speaking about 
+Friends/Hobbies/Current Affairs, MTI (Mother Tongue Influence)  
+Reading: Comprehension, making inference on reading passage, 
+Article, Magazine, Newspaper.  
+Writing:  Free writing, Types of Paragraph Writing, Essay Writing, 
+Formal & Informal Letters and E -mail writing, Show Cause and 
+Blog Writing  
+Vocabulary for Competitive Exams  
+Practical  Lab: Wordsworth  
+Prep – 4, Language Enrichers, Sessions - 10 
+Activity:  Reading news articles and summarizing.  
+Vocabulary games like word ladders, crossword puzzles.  
+Book club: read and discuss a short story.  
+Team work 
+and self -
+learning   
+Assignment  
+ Choose a tech article or short story and write a 
+detailed summary, including at least 15 new 
+vocabulary words with meanings and usage in 
+your own sentences.  
+ 
+Seminar  "Reading Habits of Successful Tech 
+Professionals" – Explore how continuous 
+reading contributes to communication and 
+innovation in the tech world.  
+Self-reading  Word of the day (team -based dictionary wall).  
+Create vocabulary flashcards (physical or 
+digital).  
+Module -5 
+ Page No.  From: 328 To 304  
+Number of 
+hours of 
+engagement  L T P SL Total  
+03 0 06 03 12 
+Topic:  
+Presentations 
+& Soft Skills 
+Development:  
+ Public speaking and confidence building.  
+Presentation tools and techniques (PowerPoint, Canva, etc.)  
+Time management and team collaboration.  
+Non-verbal communication: body language, eye contact.  
+Visual Aids and Presentation Tools  
+Techn iques for managing presentation anxiety.  
+Practical  Lab: Wordsworth Lab  
+Prep – 3 Proficient, Sessions -28 
+Activity:  Group presentations on tech topics.  
+Soft skill role -plays (conflict resolution, negotiation)  
+Feedback sessions using peer assessment rubrics.  
+Team work 
+and self -
+learning   
+Assignment  
+ In a group of 3 –5 students, create a presentation 
+on an emerging technology (e.g., AI, Blockchain, 
+Quantum Computing) and deliver it in class using 
+PowerPoint or Canva.  
+Seminar  "Soft Skills Every Techie Must Master" – Present 
+on teamwork, adaptability, emotional intelligence, 
+and their growing importance in the IT industry  
+44 
+ 
+ 
+Self-reading  Create and deliver a team presentation  
+Watch and reflect on great speeches (e.g., Steve     
+Jobs, Obama  
+Course Outcomes:  By the end of this course, students will be able to:  
+ 
+CO-1: Demonstrate proficiency in English communication for academic and 
+workplace        settings.  
+CO-2: Identify  the nuances  of phonetics,  intonation  and enhance pronunciation  skills.  
+CO-3: To impart  basic  English  grammar  and essentials  of language skills  as per present 
+requirement.  
+CO-4: To impart effective listening, speaking, reading, and writing in English, 
+demonstrating improved comprehension, communication, and writing skills in vario us 
+contexts.  
+CO-5: Collaborate with peers effectively and present ideas confidently using 
+appropriate tools.  
+Text Books and References:  
+Text book:  Sanjay Kumar and Pushp Lata . , Communication Skills , 3rd Edition,  
+2024 Oxford University Press.  
+E-References:  
+ SWAYAM – Communicative English  
+ British Council – Learn English  
+ Purdue OWL – Online Writing Lab  
+ Coursera – English for Career Development (University of Pennsylvania  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+45 
+ 
+ 
+Course  Name:  Database Management  System  
+Course  Code  25MCA21 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Conceptual understanding of data abstraction and data modeling fundamentals.  
+2. Familiarity with the need for structured data storage, data independence, and 
+challenges in file -based data management systems.  
+3. Awareness of the significance of data integrity, consistency, and the basics of 
+transactional systems.  
+Course  objectives:  
+1. Introduce the principles of database systems , including their architecture, 
+components, and the evolution of database technologies.   
+2. Train students in data modeling techniques , including ER/EER models, and 
+guide them in converting conceptual mo dels to relational schemas with normalization 
+techniques.   
+3. Enable students to master query processing using SQL and relational algebra , 
+along with understanding schema design, constraints, and triggers.   
+4. Expose students to advanced DBMS topics  such as tran saction management, 
+concurrency control techniques, recovery methods, and indexing mechanisms.  
+5. Familiarize students with emerging and specialized areas , databases, 
+information retrieval . 
+Module -1 
+ Page No.  From: 24 to 31, 39 to 45,55 to 66,75 to 76  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+Introduction 
+to Databases  Database & Database Users, Characteristics of the Database 
+Approach, advantages of using  
+DBMS. Data Models, Schemas & Instances. DBMS Architecture & 
+Data Independence. System Architecture for DBMS and Data 
+Dictionary, Database Users Data Base languages & Interfaces. Data 
+Modeling using the Entity -Relationship Model -Entity types, Entity 
+Sets, Attributes and Keys, Relationship, Relationship Types, Week 
+Entit y Types, Structural Constraints, Enhanced ER Model - 
+Specialization Generalization, Constraints on Specialization 
+Generalization.  
+Practical   Design A Sample UNIVERSITY EER Schema, Design Choices, 
+and Formal Definitions  
+ Create and illustrate data models (conceptual, logical, and 
+physical) for a sample database application using appropriate 
+schema representations.  
+ 
+Team work and 
+self -learning   
+Assignment  
+ 1. Discuss the characteristics and advantages of 
+using a DBM S over traditional file -based systems.  
+2. Explain the roles of different actors involved in 
+a DBMS and describe the tasks of workers behind 
+the scenes.  
+3. Describe the three -schema architecture in 
+DBMS. Also, explain the concepts of data models, 
+schemas, instances, and database languages . 
+4. Discuss the  entity -relationship model and its 
+components (entity types, entity sets, attributes, 
+46 
+ 
+ 
+and keys). Provide a practical example of how an 
+ER diagram is created for a database application.  
+Seminar  1. Evolution of Database Management Systems: 
+From Hierarchical to NoSQL Databases . 
+2. Data Independence and Its Importance in 
+Database Systems Architecture . 
+Self-reading  1. Explain the concept of Database Languages  
+and their role in interacting with a  DBMS.  
+2. Describe the different types of database 
+architectures and their significance in a DBMS.  
+3. Discuss the key factors to consider when 
+deciding whether or not to use a DBMS in a 
+specific application.  
+4. What are structural constraints in an ER 
+model? Explain cardinality and participation 
+constraints with examples . 
+(4183) DBMS (Database Management System) - 
+YouTube  
+5. DBMS Tutorial – Learn Database Management 
+System | GeeksforGeeks  
+Module -2 
+ Page No.  From: 163 to 173, 212 to 239  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+The Relational 
+Data Model 
+and SQL  The Relational Data Model and Relational Database Constraints , 
+Relational Model Concept s, Relational Model Constraints and 
+Relational Database Schemas , Update Operations, Transactions, 
+and Dealing with Constraint Violations, SQL  Data Definition and 
+Data Types , Specifying Constraints in SQL , Basic Retrieval Queries 
+in SQL , INSERT, DELETE, and UPDATE Statem ents in SQL , 
+Additional Features of SQL , More Complex SQL Retrieval Queries 
+Specifying Constraints as Assertions and Actions as Triggers  Views 
+(Virtual Tables) in SQL , Schema Change Statements in SQL  
+Practical  1.Design a relational database schema with appropriate keys and 
+constraints, and implement it using SQL DDL statements.  
+2. Perform SQL operations including retrieval, insertion, deletion, 
+and update, along with creating views and triggers on a sample 
+database.  
+ 
+Team work 
+and self -
+learning   
+Assignm ent 
+ 1. Explain the relational model concepts and 
+discuss how constraints are applied to ensure 
+data integrity.   
+2. Describe the types of SQL constraints and 
+demonstrate their usage with appropriate 
+examples.  
+3. Write and explain SQL queries involving nested 
+querie s, joins, and set operations on a given 
+relational schema.  
+Seminar  Role of Triggers and Assertions in Enforcing 
+Business Rules in SQL  
+Self-reading  1. Understanding Views in SQL and Their Use 
+Cases . 
+2. Schema Evolution: Using SQL for Schema 
+Changes and Data Management  
+47 
+ 
+ 
+Relational DBMS Course – Database Concepts, 
+Design & Querying Tutorial  
+3. DBMS Tutorial – Learn Database Management 
+System | GeeksforGeeks  
+Module -3 
+ Page No.  From: 446 to 464  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+The Relational 
+Data Model 
+and SQL  The Relational Algebra and Relational Calculus, Unary Relational 
+Operations: SELECT and PROJECT, Relational Algebra Operations 
+from Set Theory, Binary Relational Operations: JOIN and DIVISION 
+Additional Relational Operations, Function Dependencies & 
+Normalization for Relational Databases. Informal design guidelines 
+for relation schemas, Functional Dependencies. Normal forms based 
+on primary keys (INF, 2NF, 3NF& BCNF).Lossless join & Dependency 
+preserving decomposition. Multivalued dependencies, join 
+dependencies (4NF & 5NF), Denormalization.  
+Practical  1. Write and execute relational algebra expressions (including 
+SELECT, PROJECT, JOIN, and DIVISION) for a given schema.  
+2. Implement a web -based database application using PHP to 
+perform basic database operations (CRUD).  
+3. Create registration form to store data to backend and also 
+retrieve data from the backend.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the various normal forms used in 
+database normalization. Illustrate each with an 
+example and discuss their significance.  
+2. Compare and contrast relational algebra and 
+relational calculus with ex amples highlighting 
+their role in query processing.  
+Seminar  Advanced Normal Forms in Relational Database 
+Design: 4NF and 5NF  
+Self-reading  1. Exploring Functional Dependencies and Their 
+Role in Database Design . 
+2. Relational calculus  
+DBMS Tutorial – Learn Database Management 
+System | GeeksforGeeks  
+3. DBMS 2024 FULL - Lecture Notes - CS1344 : 
+DATABASE MANAGEMENT SYSTEMS Syllabus 
+Module I: - Studocu  
+Module -4 
+ Page No.  From: 551 to 568  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Transaction 
+Processing, 
+Concurrency 
+Control, and 
+Recovery  Basic concept; ACID properties; transaction state; implementation 
+of atomicity and durability; concurrent executions; basic idea of 
+serializability; view and conflict serializability Recovery Techniques 
+Failure Classification , Storage Structure, Recovery and Atomicity 
+Log Based Recovery, Shadow Paging ,stable storage implementation, 
+data access; recovery and atomicity - log based recovery, deferred 
+database modification, immediate database modification, 
+checkpoints. Feature engineering and transfo rmation to meet 
+analysis requirements, Handling missing data in datasets.  
+48 
+ 
+ 
+Practical  1. Demonstrate transaction management using SQL by 
+implementing COMMIT, ROLLBACK, and SAVEPOINT to 
+maintain database consistency.  
+2. Simulate a concurrency scenario using SQL transactions 
+and illustrate how deadlocks can occur and be resolved.  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the ACID properties of transactions 
+and their importance in database systems. 
+Provide real -life scenarios where these properties 
+are crit ical. 
+2. Describe the Two -Phase Locking protocol. How 
+does it ensure serializability and what are its 
+limitations?  
+Seminar  Concurrency Control Techniques in Modern 
+Database Systems  
+Self-reading  1.Shadow Paging and Its Role in Recovery 
+Mechanisms . 
+2. Snapshot Isolation and Multiversion 
+Concurrency Control Techniques  
+DBMS Transaction Management  
+Recovery With Concurrent Transactions | 
+GeeksforGeeks  
+Module -5 
+ Page No.  From: 963 to 987,1022 to 1057,1121 to 1134  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Advanced 
+Database 
+Models, 
+Systems, and 
+Applications  Active Database Concepts and Triggers , Temporal Database 
+Concepts, Spatial Database Concepts, Multimedia Database 
+Concepts, Introduction to Deductive Databases,Information 
+Retrieval (IR) Concepts , Retrieval Models, Types of Queries in IR 
+Systems ,Text Preprocessing, Inv erted Indexing ,Evaluation 
+Measures of Search Relevance , Web Search and Analysis , Trends 
+in Information Retrieval, Introduction to Database Security Issues 
+,Discretionary Access Control Based on Granting and Revoking 
+Privileges ,Mandatory Access Control and Role -Based Access 
+Control for Multilevel Security .  
+Practical  1. Create and implement a trigger in SQL to enforce a business rule 
+in an active database.  
+2. Design a table structure to store temporal data (valid time and 
+transaction time) for employee job histories.  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the various types of access control 
+mechanisms in database security and their 
+implementation in SQL.  
+2. Describe the process of text preprocessing and 
+inverted indexing in Information Retrieva l 
+systems . 
+Seminar  Trends in Database Security: Challenges and 
+Solutions in Preventing SQL Injection and 
+Enhancing Privacy.  
+Self-reading  1. Role-Based Access Control and Its 
+Implementation in Multilevel Security  
+2. Introduction to Temporal and Spatial Database 
+Concepts . 
+DBMS Tutorial – Learn Database Management 
+System | GeeksforGeeks  
+49 
+ 
+ 
+Information retrieval - Wikipedia  
+3. ADVANCED DATABASE CONCEPTS -PART 1 
+(Enhanced Data Models for Advanced 
+Applications - Triggers)  
+Course Outcomes:  
+CO-1: Describe and apply the basic concepts and architecture of database systems 
+and differentiate among various data models.  
+CO-2: Design ER and EER diagrams for real -world applications and convert them into 
+normalized relational schemas.  
+CO-3: Formulate compl ex SQL queries including subqueries, joins, views, triggers, 
+and schema modifications for practical database applications.  
+CO-4: Analyze and implement transaction processing mechanisms, concurrency 
+control, and recovery techniques in multi -user database en vironments.  
+CO-5: Explore emerging database technologies including XML, data mining, 
+information retrieval, and security frameworks in modern DBMS.  
+Text books:  
+1. Elmsari and Navathe Fundamental of Database System 7th Edition Addison 
+Wesley, New York  
+References  
+1. H. Korth & A. Silberschatz DATABASE SYSTEM CONCEPTS 6th Edition Tata 
+McGraw -Hill (TMH)  
+2. Date. CJ An Introduction to Database System 8th Edition Narosa Publishing 
+House, New Delhi  
+3. Ullman. J.D Principles of Database Systems 3rd Edition Galgotia Publications, 
+New Delhi  
+E-References:  
+1. https://www.geeksforgeeks.org/dbms/ – DBMS Concepts, ER Models, 
+Normalization, Transactions, and Practice Questions  
+2. https://www.tutorialspoint.com/dbms/index.htm – Comprehensive DBMS Theory 
+with Diagrams and Examples  
+3.  https://www.w3schools.com/sql/ – Interactive SQL Tutorial Covering Queries, 
+Joins, Views, and Functions  
+4. https://cs186berkeley.net/  – UC Berkeley’s Database Systems Course with 
+Lectures, Slides, and Proj ects 
+5.  https://docs.oracle.com/en/database/  – Official Oracle Database Documentation 
+for SQL, PL/SQL, and DB Architecture  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+50 
+ 
+ 
+Course  Name:  Object -Oriented Programming with Java  
+Course  Code  25MCA22 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45
+) Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic knowledge of programming concepts and logic development  
+2. Familiarity with any one high -level programming language like C or C++  
+3. Understanding of fundamental computer science concepts such as variables, data 
+types, and control structures  
+Course  objectives:  
+1. Students will gain the knowledge on fundamentals of Java programming and the 
+concept of Object -Oriented Programming (OOP)  
+2. Students will learn hands -on experience with Java syntax, semantics, and standard 
+libraries  
+3. Students will be able to develop the ability to design robust and reusable Jav a classes 
+and interfaces  
+4. students will demonstrate advanced Java features such as multithreading, collections 
+framework, and Java 8 features  
+5. Students will build web -based applications with database -connection using JDBC and 
+Servlets  
+Module -1 
+ Page No.  From: 1 to 50  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+ 
+Topic :  
+Introductio
+n to Java & 
+OOP 
+Concepts  Introduction to Java, Features and advantages, Java Development Kit 
+(JDK), Bytecode and JVM, Java vs C++, Object -Oriented Programming 
+principles, Java Tokens, Data Types, Operators, Type Conversion, Control 
+Structures (if -else, switch, loops), Introduction to Java 8 features (Lambda 
+Expressions, Functional Interfaces).  
+ 
+Practical  1. Create a Student  class with attributes: name , rollNo , and marks . Write 
+a Java program to:  
+ Accept details of 5 students.  
+ Calculate grade based on marks using if-else: 
+o =90: A  
+o 75–89: B  
+o 60–74: C  
+o <60: D  
+ Display student details and grades.  
+2. Write a Java program to accept a number in String  format. Convert it 
+to int using type conversion, then:  
+ Check whether the number is prime.  
+ Use a for loop to display all prime numbers up to that number.  
+3. Write a Java program that takes two numbers and an operator symbol 
+(+, -, *, /) as input and performs the respective operation using a 
+switch  statement.  
+Display the result appropriately.  
+4. Demonstrate the platform -independent nature of Java:  
+ Write a simple HelloWorld  Java program and compile it.  
+ Show the .class  file generated and explain how bytecode and JVM 
+are involved in execution.  
+51 
+ 
+ 
+ Optionally, compare this with a simple C++ program and explain 
+how Java differs in terms of compilation and execution.  
+5. Write a Java program to implement a functional interface Calculate  
+that has a method int operation (int a, int b) . 
+Using Lambda Expressions:  
+ Implement addition, subtraction, multiplication, and division.  
+ Use the interface to perform these operations for two numbers.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Create  a comparison table between Java and C++ 
+OOP concepts  
+2. Write a program to demonstrate Java tokens and 
+data types  
+3. Develop a simple Java program using Lambda 
+Expressions  
+Seminar  1. Evolution of Java and significance of JVM  
+2. Features of Java, Object -Oriented Programming 
+principles  
+Self-reading  1. Study Java Evolution and JVM architecture  
+2. Java 8 Documentation – Lambda Expressions 
+and Functional Interfaces  
+3. https://www.youtube.com/watch?v=ifLqQsbX
+Tuc 
+4. https://www.youtube.com/watch?v=_1xT4zV8
+mKQ  
+Module -2 
+ Page No.  From: 51 to 85  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Classes, 
+Objects & 
+Constructo
+rs Understanding classes and objects, Defining and using constructors, 
+Constructor Overloading, Static Keyword, Access Modifiers, 
+Encapsulation, Packages & Import Statements, Java 8 Default & Static 
+Methods in Interfaces.  
+Practical  1. Design a class BankAccount  with private attributes: accountNumber , 
+accountHolderName , and balance . 
+ Use getter and setter methods to access/modify data 
+(Encapsulation).  
+ Create objects and demonstrate deposit and withdrawal 
+operations.  
+2. Create a class Book  with attributes: title, author, and price . 
+ Implement two constructors:  
+1. A default constructor.  
+2. A parameterized constructor.  
+ Use protected  for variables and public  methods to display data.  
+ Create and display details of at least two books.  
+3. Create a class Employee  with attributes: empId , empName . 
+ Use a static variable empCount  to count number of objects 
+created.  
+ Display the count after each object is created.  
+4. Create a package shapes  containing a class Circle  with a method to 
+calculate area.  
+ Create another class in a different package to import and use the 
+Circle  class.  
+ Display the area for a given radius.  
+5. Define an interface Vehicle  with:  
+ An abstract method void start() . 
+52 
+ 
+ 
+ A default method void fuelType()  that prints “Petrol”.  
+ A static method void category()  that prints “Transport”.  
+Implement the interface in a class Car and demonstrate the 
+behavior.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Develop a Java class for a real -world entity with 
+constructors and overloaded methods  
+2. Implement encapsulation and use access modifiers 
+in a program  
+Seminar  Best practices in OOP and package structuring  
+Self-reading  Java 8 interface enhancements and examples  
+1. https://www.youtube.com/watch?v=3LtIk7wFGi0&
+list=PLBlnK6fEyqRiwWLbSXKFtdGV8OVqr9dZr&ind
+ex=7 
+2. https://www.youtube.com/watch?v=mgixJYEZ1Fk
+&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&i
+ndex=10  
+3. https://www.youtube.com/watch?v=SITEc4DWwsQ
+&list=PLBlnK6fEyqRjKA_NuK9mHmlk0dZzuP1P5&i
+ndex=11  
+ 
+Module -3 
+ Page No.  From: 86 to 120  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+Inheritance
+, 
+Polymorphi
+sm & 
+Exception 
+Handling  Understanding inheritance and its types, Method Overriding, Super 
+keyword, Abstract Classes & Interfaces, Exception Handling (try -catch -
+finally, throw, throws, and custom exceptions), Java 8 Streams and 
+Option al Class.  
+Practical  4. Create a base class Person  with properties name  and age. Derive a 
+subclass Student  that adds rollNo  and course . 
+ Override a method displayDetails()  to print student details.  
+ Demonstrate method overriding and access of base class method 
+using super . 
+5. Create an abstract class Shape  with an abstract method 
+calculateArea() . 
+ Create two subclasses Circle  and Rectangle  that extend Shape  and 
+implement calculateArea() . 
+ Create an interfa ce Drawable  with a method draw() . 
+ Implement the interface in both classes.  
+6. Create a custom exception InvalidAgeException . 
+ Write a method checkAge(int age)  that throws this exception if age 
+< 18.  
+ Use try-catch -finally  to handle the exception and display 
+appropriate messages.  
+7. Create three classes:  
+ Animal  (base)  
+ Mammal  (extends Animal)  
+ Dog (extends Mammal)  
+Override a method sound()  in each class and demonstrate the use 
+of super  to call the superclass method from each level.  
+8. Create a list of integers and perform the following using Java 8 
+Streams:  
+53 
+ 
+ 
+ Filter even numbers  
+ Square each even number  
+ Collect and display the result  
+Also, demonstrate the use of Optional  class by wrapping a string 
+value and:  
+ Check if it is present  
+ Print it using if Present()  
+ Use or Else()  to provide a default value  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Create Java programs to demonstrate abstract 
+classes and interfaces  
+2. Implement exception handling with custom 
+exceptions and error messages  
+Seminar  Case study on error handling in large Java applications  
+Self-reading  1. Read Java 8 API documentation  
+2. Streams & Optional Classes  
+3. https://www.youtube.com/watch?v=CLzgS08eq
+uQ 
+4. https://www.youtube.com/watch?v=A1uqgEz3h
+B0 
+5. https://www.youtube.com/watch?v=5r_ERSm7
+NKE 
+Module -4 
+ Page No.  From: 121 to 150  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+Multithrea
+ding & 
+Collections 
+Framework  Understanding multithreading, Creating and managing threads, 
+Synchronization, Inter -thread communication, Java Collections 
+Framework (List, Set, Map), Iterators, Java 8 Streams API & Functional 
+Programming.  
+Practical  1. Create a class NumberPrinter  that prints numbers from 1 to 10 using 
+a separate thread.  
+ Implement the thread using both Thread  class and Runnable  
+interface in two different ways.  
+ Use sleep()  to add delay between prints.  
+2. Create a class SharedPrinter  that has a method printEvenOdd()  
+called by two threads:  
+ One prints even numbers, and the other prints odd numbers up to 
+10. 
+ Use wait()  and notify()  for inter -thread communication.  
+ Use synchronized  methods or blocks to ensure thread -safe 
+execution.  
+3. Write a program that:  
+ Stores student names in a List and removes duplicates using a 
+Set. 
+ Maps student names to their grades using a Map. 
+ Iterate over each collection using an Iterator  and enhanced for 
+loop. 
+4. Create a List of integers and perform the following operations using 
+Streams:  
+ Filter numbers greater than 10  
+ Multiply each number by 2  
+ Sort the numbers  
+ Collect and display the result  
+5. Given a list of employee names, use Java 8 features to:  
+54 
+ 
+ 
+ Print all names in uppercase using map()  and a lambda expression  
+ Count how many names start with 'A' using filter()  and count()  
+ Use a method reference to print all names  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Write Java programs using Runnable and 
+Threa d classes  
+2. Use Java Collections (List, Set, Map) in a mini -
+project  
+Seminar  Role of functional programming in modern Java 
+applications  
+Self-reading  1. Study Java 8 Functional Programming  
+2. Explore real -world applications of multithreading  
+3. https://www.youtube.com/watch?v=KuvkahVyY
+9E 
+4. https://www.youtube.com/watch?v=UfMM924s
+Bvg 
+5. https://www.youtube.com/watch?v=Kn1RbK02
+YpM 
+Module -5 
+ Page No.  From: 151 to 180  
+Number of 
+hours of 
+engagement  L T P SL Total  
+9 0 6 9 24 
+Topic:  
+JDBC & 
+Java 
+Servlets  
+ Introduction to JDBC, Establishing Database Connections, CRUD 
+Operations,  Prepared Statements, SQL Injection Prevention, Introduction 
+to Servlets, Servlet Lifecycle, Handling HTTP Requests & Responses, and 
+Session Management.  
+Practical  1. Write a Java program to connect to a MySQL database using JDBC.  
+ Fetch and display all records from a table called students  with 
+fields id, name , and marks . 
+ Handle exceptions and close the connection properly.  
+2. Create a Java program that performs the following using JDBC and 
+PreparedStatement : 
+ Insert a new record into a table books (id, title, author)  
+ Update the title of a book by id 
+ Delete a book by id 
+Ensure proper handling of SQL injection by using 
+PreparedStatement . 
+3. Create a simple Servlet named WelcomeServlet  that: 
+ Responds to a GET request  by displaying "Welcome to Java 
+Servlets!"  
+ Use proper annotations or web.xml for configuration  
+4. Design a Servlet RegisterUserServlet  that accepts form data ( name , 
+email , password ) via HTTP POST and stores it in a database using 
+JDBC.  
+ Respond with a message confirming successful registration.  
+5. Create a login servlet where:  
+ A user logs in with username  and password  
+ On successful login, store the username  in the session  
+ Create another servlet that reads and displays the username from 
+the session  
+ Implement session timeout and logout functionality  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Create a JDBC application to perform CRUD 
+operations  
+2. Develop a simple servlet -based login system  
+Seminar  Real-time Java Web Applications using Servlets  
+55 
+ 
+ 
+Self-reading  Java Servlets API Documentation and session 
+management techniques  
+1. https://www.youtube.com/watch?v=3TLe71EkPjE
+&list=PLZTETldyguF1xVO4fxgWTQOP7fTR3ClYu  
+2. https://www.youtube.com/watch?v=7TOmdDJc14
+s 
+3. https://www.youtube.com/watch?v=GbF_nBLHP6
+A 
+Course Outcomes:  
+CO-1: Explain and apply Object -Oriented Programming principles using Java.  
+CO-2: Write Java programs using classes, objects, constructors, and control structures  
+CO-3: Implement real -world problems using inheritance, polymorphism, interfaces, and 
+exception handling  
+CO-4: Develop multithr eaded applications and effectively use the Java Collections 
+Framework and Java 8 features  
+CO-5: Create basic database -connected applications using JDBC and develop simple web 
+applications using Java Servlets  
+Text Books  
+1. R. Nageswara Rao , Core Java: An Integrated Approach , Dreamtech Press, 2017.  
+References:  
+1. Kathy Sierra and Bert Bates , Head First Java , 2nd Edition, O'Reilly Media, 2005.  
+2. Bruce Eckel , Thinking in Java , 4th Edition, Prentice Hall, 2006.  
+E-References:  
+1. https://docs.oracle.com/javase/tutorial/  – Official Java Tutorials from Oracle  
+2. https://www.javatpoint.com/java -tutorial/   – Java Programming Guide  
+3. https://www.geeksforgeeks.org/java/   – Java Concepts, Examples, and Practice 
+Problems  
+4. https://www.w3schools.com/java/  – Java Basics and In teractive Examples  
+5. https://www.baeldung.com/  – Advanced Java Topics including Spring, Hibernate, 
+Java 8+ Features  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+56 
+ 
+ 
+Course  Name:  Software Engineering & Project Management  
+Course  Code  25MCA23 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Students should have a foundational understanding of programming concepts and 
+at least one programming language (e.g., Java, C++, or Python).  
+2. A general idea of the stages involved in developing software —from requirements to 
+deployment —will help students grasp advanced models and methodologies.  
+3. Since software design and component development often rely on efficient data 
+handling and logic, prior knowledge in this area is essential.  
+Course  objectives:  
+1. Learn what software is and how software engineers build it using different step -by-
+step methods.  
+2. Understand how agile deve lopment works and how teams can quickly and 
+effectively build software.  
+3. Know how to gather, organize, and check software requirements using tools like 
+diagrams and models.  
+4. Learn how to design the structure of software and test it to make sure it works well . 
+5. Gain basic project management skills like planning, time estimation, handling 
+risks, and managing team work in software projects.  
+Module -1 
+ Page No.  From: 3 to 58  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+The 
+Software 
+Process  Software and Software Engineering: The Nature of Software, Software 
+Engineering, Software Engineering Practice, Process Models: A Generic 
+Process Model, Prescriptive Process Models: Waterfall, Incremental Process, 
+Evolutionary Process & Concurrent Models, Specialized Process Models: 
+Component Based development, Formal Methods model, Aspect -oriented 
+software development, The Unified Process, Personal and Team Process 
+Models  
+Practical  1. Draw and explain a process model (e.g., Waterfall or Incremental) for a 
+mini project like a Library Management System.  
+2. Compare process models through a case study analysis (e.g., where 
+Incremental is better than Waterfall).  
+3. Group activity: simulate a sprint using PSP or TSP practices with defined 
+roles.  
+ 
+Team 
+work and 
+self -
+learning   
+Assignment  
+ 1. Write a comparative report on at least three software 
+process models, highlighting their strengths, 
+weaknesses, and areas of application.  
+2. Create a case study to map a real -world software 
+project to a suitable process model (e.g., Waterfall, 
+Incremental, or Agile).  
+Seminar  1. Present a seminar on “Evolution of Software 
+Engineering Practices” focusing on the transition 
+from traditional to modern models.  
+2. Deliver a talk on “Component -Based Development vs 
+Formal Methods” with examples and industry 
+relevance.  
+Self-reading  1. Study the characteristics and applications of 
+specialized process models such as the Unified 
+57 
+ 
+ 
+Process and Aspect -Oriented Software Development.  
+2. Read about the roles and responsibilities in personal 
+and team process models, including practical 
+examples of team -based development workflows.  
+3. https://www.youtube.com/watch?v=mRnj0qEqy
+Yo&list=PLmAmHQ -
+_5ySyCjVt HdSjJ64QU2x5TH8Dy&index=2  
+4. https://www.youtube.com/watch?v=_Osvmhson
+dU 
+Module -2 
+ Page No.  From: 65 to 91  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Agile 
+Develop
+ment  What is Agility?, What is an Agile Process: Agility Principles, The Politics of 
+Agile Development, Human Factors, Extreme Programming(XP): XP values, 
+XP process, Industrial XP, The XP debate, Other Agile Process Models: 
+Adaptive Software Development(ASD), Scrum, Dynamic Systems 
+development method, Crystal, Feature Driven development, Lean Software 
+Development, Agile Modeling, Agile Unified Process, A Toolset for Agile 
+Process  
+Practical  1. Simulate a Scrum sprint: define roles (Scrum Master, Product Owner), 
+write user stories, conduct a stand -up. 
+2. Implement a basic project using XP practices (e.g., pair programming, 
+TDD) in a mini team setting.  
+3. Use tools like Trello or Jira to manage a sample Agile board and backlog 
+items.  
+ 
+Team 
+work and 
+self-
+learning   
+Assig nment  
+ 1. Compare and contrast any three agile process 
+models (e.g., Scrum, XP, and Lean) in terms of 
+principles, practices, and team roles.  
+2. Develop a sample agile workflow for a software 
+project using Scrum, detailing sprints, backlog, 
+roles, and ceremonies.  
+Seminar  1. Present a seminar on “Extreme Programming (XP): 
+Values, Process, and its Industrial Applications.”  
+2. Conduct a discussion on “The Role of Human 
+Factors and Team Dynamics in Agile Development.”  
+Self-reading  1. Read about various agile methodologies including 
+ASD, Crystal, and Feature -Driven Development to 
+understand their key features and use cases.  
+2. Explore the Agile Unified Process and Agile 
+Modeling to understand how they extend traditional 
+practices in a flexible way.  
+3. https://www.youtube.com/watch?v=iLk1wEENNuI
+&t=1s  
+4. https://www.youtube.com/watch?v=WjwEh15M5R
+w 
+Module -3 
+ Page No.  From: 119 to 204  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Require
+ments Understanding Requirements: Requirements Engineering, Eliciting 
+requirements, Developing Use cases, Building the Requirements model, 
+Negotiating &  Validating requirements, Requirement Modeling: Requirement 
+58 
+ 
+ 
+Engineer
+ing & 
+Modeling  Analysis, Scenario based modelling, UML models, Data modelling concepts, 
+Class based modelling, Flow oriented Modelling, Creating a behavioural 
+model, Patterns for Requirements Modeling  
+Practical  1. Create a Software Requirements Specification (SRS) document for a 
+simple system (e.g., Student Portal).  
+2. Draw UML diagrams (use case, activity, sequence) using tools like 
+Lucidchart or StarUML.  
+3. Model a system scenario using flow -oriented (DFD) and case-based 
+approaches.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Prepare a requirements specification document for a 
+sample software system, including use cases and 
+functional requirements.  
+2. Create UML diagrams (use case, class, and activity 
+diagrams) for the system described in the 
+requirements document.  
+Seminar  1. Present a seminar on “Techniques for Eliciting and 
+Validating Software Requirements.”  
+2. Deliver a talk on “Scenario -Based and Behavioral 
+Modeling Using UML.”  
+Self-reading  1. Study the concepts of flow-oriented and class -based 
+modeling and how they support system design.  
+2. Explore different requirement modeling patterns and 
+their applications in real -world projects.  
+3. https://www.youtube.com/wa tch?v=2LueRZgN3Ns  
+4. https://www.youtube.com/watch?v=EhmHFtwFoQ0  
+Module -4 
+ Page No.  From: 219 to 288 & 450 to 506  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Software 
+Design & 
+Testing  The Design Process, Design Concepts, The Design Model, Architectural 
+Design: Software Architecture, Architectural Style, Architectural 
+Design, Architectural Mapping using Data Flow, Component Level 
+Design: What is a Component? Designing Class -Based Compone nts. 
+Software Testing:  Verification & Validation, Testing Strategies for 
+Conventional software, Validation testing, System Testing, White Box 
+testing, Basis Path testing, Control Structure testing, Black -Box 
+testing, Model Based testing  
+Practical  1. Create a  high-level architecture diagram for a sample system (e.g., 
+Online Bookstore).  
+2. Model class -based components and relationships using UML class 
+diagrams.  
+3. Design a system module (e.g., authentication) using component -level 
+design principles and sequence diagr ams. 
+4. Write and execute unit tests using any programming language (e.g., 
+Python with unittest, Java with JUnit).  
+5. Design and perform white -box tests using flow graphs and calculate 
+cyclomatic complexity.  
+6. Develop black -box test cases using equivalence partiti oning and 
+boundary value analysis.  
+Team 
+work and  
+Assignment  1. Design the architecture of a sample software system 
+using a specific architectural style (e.g., layered or 
+59 
+ 
+ 
+self-
+learning   client -server) and represent it with a design model.  
+2. Create and document  a test plan applying both 
+white -box and black -box testing techniques for a 
+module of the system.  
+Seminar  1. Present a seminar on “Architectural Design 
+Principles and Class -Based Component Design.”  
+2. Deliver a session on “Software Testing Strategies: 
+From Verification to Model -Based Testing.”  
+Self-reading  1. Read about different software architecture styles and 
+how data flow diagrams are used in architectural 
+mapping.  
+2. Explore the differences and applications of various 
+testing techniques, such as basis path testing and 
+control structure testing.  
+3. https://www.youtube.com/watch?v=T0TynxN77oY  
+4. https://www.youtube.com/watch?v=O8tCcuIp3RY  
+Module -5 
+ Page No.  From: 646 to 759  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Managin
+g 
+Software 
+Projects  
+ The Management Spectrum, Metrics in the Process & Project Domains, 
+Software Measurement, Metrics for Software Quality, Estimation  for 
+Software Projects: Resources, Decomposition Techniques, Empirical 
+estimation models, Project Scheduling, Scheduling, Earned Value Analysis, 
+Risk Management: Software Risks, Risk Identification, Risk Projection, Risk 
+Refinement, Risk Mitigation, Monito ring & Management, The RMMM Plan  
+Practical  1. Prepare a project estimation report using decomposition techniques 
+and an empirical estimation model (like COCOMO) for a given software 
+scenario.  
+2. Develop a detailed project schedule including task breakdown, timeline 
+(Gantt chart), and resource allocation for a sample software project.  
+3. Conduct a risk analysis by identifying possible software risks, 
+projecting their impact and likelihood, and drafting an RMMM (Risk 
+Mitigation, Monitoring, and Management) plan.  
+4. Analyze software quality metrics and prepare a metrics report 
+evaluating process, project, and product quality aspects for a sample 
+software module.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Prepare a detailed estimation report for a sample 
+software project using resource allocation, 
+decomposition techniques, and empirical models.  
+2. Create a risk management plan identifying possible 
+software risks, their projections, and propose an 
+RMMM (Risk Mitigation, Monitoring, and 
+Management) strategy.  
+Seminar  1. Present a seminar on “Software Project Metrics and 
+Measurement Techniques” highlighting process and 
+quality metrics.  
+2. Conduct a session on “Earned Value Analysis and 
+Project Scheduling in Software Engineering.”  
+ 
+Self-reading  1. Read and understand different types of software 
+measurements and their impact on project quality 
+and management.  
+2. Explore risk management phases in detail including 
+60 
+ 
+ 
+risk identification, refinement, and mitigation 
+strategies.  
+3. https://www.youtube.com/watch?v=Q0ZNYbPYE
+C4 
+4. https://www.youtube.com/watch?v=_hdPlc3kiTk  
+Course Outcomes:  
+CO-1: Understand and explain the fundamental concepts and practices of software 
+engineering,  including various traditional and modern software process models.  
+CO-2: Apply agile methodologies and principles to manage software development projects 
+with a focus on collaboration, flexibility, and continuous improvement.  
+CO-3: Analyze, model, and document software requirements using structured techniques 
+such as use cases, UML, and scenario -based models.  
+CO-4: Design software architectures and components using standard design principles 
+and evaluate them through structured testing strategies.  
+CO-5: Estimate, plan, and manage software projects using metrics, risk analysis, 
+scheduling, and monitoring tools to ensure project success.  
+Text Books  
+1. Roger S Pressman , Software Engineering: A Practitioners Approach , McGraw -Hill, 
+2010.  
+References:  
+ 
+1. Ian Somerville , Software Engineering , 10th Edition, Pearson Education, 2015.  
+2. Pankaj Jalote,  An Integrated Approach to Software Engineering , 3rd Edition, Wiley 
+Publications, 2005.  
+E-References:  
+1. https://www.geeksforgeeks.org/software -engineering -software -development -
+life-cycle -sdlc/ - generic and prescriptive process models.  
+2. https://www.agilealliance.org/agile101 - In-depth look at Scrum, XP, Lean, 
+Crystal, and more, with real -world applications and tools.  
+3. https://www.ibm.com/blogs/internet -of-things/requirements -engineering/ - 
+Explains modern practices in eliciting, modeling, and validating software 
+requirements.  
+4. https://www.coursera.org/learn/software -design -architecture  - University -
+level course content covering architectural styles, design principles, and 
+patterns.  
+5. https://www.pm i.org/learning/library/software -project -risk-management -
+tools-8153  - Resources for planning, estimation, risk analysis, scheduling, and 
+earned value management.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+61 
+ 
+ 
+Course  Name:  R Programming  
+Course  Code  25MCA24 0 CIE Marks  50T+25P  
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic knowledge of Statistics  
+2. Familiarity with Programming concepts like variables, data types, loops, conditional 
+statements, and functions will make learning R easier and faster.  
+3. Knowledge of Data Handling  
+Course  objectives:  
+1. Learn the basics of R programming, such as working with numbers, text, data 
+tables, and reading/writing files.  
+2. Understand ho w to write R programs, including how to use functions, loops, and 
+conditions, and how to handle errors in your code.  
+3. Use R to work with statistics and probability, and create simple charts and graphs 
+to understand data better.  
+4. Learn how to test ideas using  data with techniques like hypothesis testing, 
+regression, and comparing groups.  
+5. Create advanced and interactive charts and graphs in R, including colorful, 3D, and 
+high-dimensional visualizations.  
+Module -1 
+ Page No.  From: 3 to 161  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic :  
+The 
+Language  Getting Started, Numerics, Arithmetic, Assignment & Vectors, Matrices & 
+Arrays, Non -numeric values, Lists & Data frames, Special Values, Classes 
+& Coercion, Basic Plotting, Reading &  Writing Files  
+Practical  1. Getting started with R & R Studio and performing basic arithmetic 
+operations  
+2. Working with variables, vectors, matrices, and arrays  
+3. Handling non -numeric values and special values in R  
+4. Creating and manipulating lists and data frames  
+5. Understanding data types, classes, and coercion  
+6. Performing basic plotting and file input/output operations  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Practice creating and manipulating vectors, 
+matrices, and data frames in R.  
+2. Apply basic plotting and file input/output 
+operations using R scripts.  
+Seminar  1. Present on core R data structures and their 
+applications.  
+2. Participate in code demonstrations with small 
+datasets.  
+Self-reading  1. Read about R data types, coercion, and special 
+values.  
+2. Explore documentation on basic plotting and file 
+handling functions.  
+3. https://www.youtube.com/watch?v=rGfuLF0QJ
+2M&list=PLWPirh4EWFpEvN4ktS8LE0cvLCSfhD
+55t&ind ex=2 
+62 
+ 
+ 
+4. https://www.youtube.com/watch?v=wG4M3Y2ji
+U8&list=PLWPirh4EWFpEvN4ktS8LE0cvLCSfhD
+55t&index=22  
+5. https://www.youtube.com/watch?v=g9VCjOab7
+UI&list=PLWPirh4EWFpEvN4ktS8LE0cvLCSfhD5
+5t&index=24  
+Module -2 
+ Page No.  From: 165 to 255  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Program
+ming  Calling Functions, Conditions & Loops, Writing Functions, Exceptions, 
+Timings & visibilty  
+Practical  1. Practice calling built -in and user -defined functions with different 
+types of arguments  
+2. Implement conditional statements using if, else if, and else 
+structures in R  
+3. Develop loops using for, while, and repeat to perform repetitive 
+tasks  
+4. Write custom functions to encapsulate reusable code blocks  
+5. Handle exceptions and errors using try and tryCatch in R 
+programs  
+6. Measure code execution time and  understand output visibility using 
+system.time and return statements  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Write R functions using loops and conditionals to 
+perform simple computations.  
+2. Include exception handling and measure execution 
+time using appropriate functions.  
+Seminar  1. Present topics on writing efficient R functions and 
+using control structures.  
+2. Discuss real -life examples of error handling and 
+performance testing in R.  
+ 
+Self-reading  1. Study R documentation on functions, loops, and 
+condition handling.  
+2. Read examples and tutorials on optimizing code 
+with timing and visibility functions.  
+3. https://www.youtube.com/watch?v=5927Axn5SJ 0
+&list=PLWPirh4EWFpEvN4ktS8LE0cvLCSfhD55t&i
+ndex=11  
+4. https://www.youtube.com/watch?v=huXQecLOXS
+8&list=PLWPirh4EWFpEvN4ktS8LE0cvLCSfhD55t
+&index=15  
+5. https://www.youtube.com/playlist?list=PLWPirh4
+EWFpEvN4ktS8LE0cvLCSfhD55t  
+Module -3 
+ Page No.  From: 261 to 362  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Statistics 
+& 
+ProbabilitElementary Statistics, Basic Data Visualization, Probability, Common 
+Probability Distribution  
+63 
+ 
+ 
+y 
+Practical  1. Perform basic statistical calculations such as mean, median, variance, 
+and standard deviation in R.  
+2. Visualize data using basic plots like histograms, bar plots, and 
+boxplots.  
+3. Calculate and interpret probabilities using functions for discrete and 
+continuous distributions.  
+4. Explore common probability distributions like binomial, normal, and 
+Poisson using R.  
+5. Apply statisti cal concepts to real datasets by summarizing and 
+visualizing data.  
+6. Use R to generate random samples and simulate probability 
+distributions for analysis.  
+ 
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Perform basic statistical analysis (mean, median, 
+standard deviation) on a sample dataset.  
+2. Create basic visualizations like histograms and 
+boxplots to represent the data.  
+Seminar  1. Present on basic data visualization techniques and 
+their applications in statistics.  
+2. Discuss the properties and use cases of common 
+probability distributions in data analysis.  
+Self-reading  1. Study R functions for statistical analysis and 
+common probability distributions.  
+2. Read tutorials or chapters on creating and 
+customizing basic visualizations in R.  
+3. https://www.youtube.com/watch?v=HPJn1CMvtm
+I&list=PLtL57Fdbwb_C6RS0JtBojTNOMVlgpeJkS  
+Module -4 
+ Page No.  From: 385 to 569  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Statistica
+l Testing 
+& 
+Modelling  Sampling Distribution & Confidence, Hypothesis Testing, Analysis of 
+Variance, Simple Linear Regression, Multiple Linear Regression, Linear 
+Model Selection & Diagnostics  
+Practical  1. Perform sampling and calculate the sampling distribution and 
+confidence intervals in R.  
+2. Conduct hypothesis testing using t -tests and chi -square tests on sample 
+data.  
+3. Apply Analysis of Variance (ANOVA) to compare means across multiple 
+groups.  
+4. Fit and interpret a Si mple Linear Regression model on a dataset.  
+5. Build and evaluate a Multiple Linear Regression model with multiple 
+predictors.  
+6. Perform linear model selection and diagnostics, checking assumptions 
+and assessing model fit.  
+Team 
+work and 
+self-
+learning   
+Assignmen t 
+ 1. Conduct hypothesis testing and calculate confidence 
+intervals on a sample dataset.  
+2. Perform simple and multiple linear regression analysis 
+and evaluate model assumptions.  
+Seminar  1. Present on the concepts and applications of hypothesis 
+testing and ANOVA.  
+64 
+ 
+ 
+2. Discuss linear regression techniques and model 
+diagnostics in real -world scenarios.  
+Self-reading  1. Study R functions for hypothesis testing, ANOVA, and 
+regression analysis.  
+2. Read about linear model diagnostics and techniques 
+for model selection in R.  
+3. https://www.youtube.com/watch?v=MABNXHx3So0  
+4. https://www.youtube.com/watch?v=xlJyKDzru1o  
+5. https://www.youtube.com/watch?v=vblX9JVpHE8&lis
+t=PLqzoL9 -eJTNACQzVDW7ZhoKrveh4 -mXv7  
+Module -5 
+ Page No.  From: 575 to 732  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+Advanced 
+Graphics  
+ Advance Plot Customization, Going further with Grammar of Graphics, 
+Defining colours and Plotting in Higher Dimensions, Interactive 3D plots  
+Practical  1. Customize basic plots in R by modifying axes, titles, and labels.  
+2. Explore advanced features of the Grammar of Graphics using ggplot2 
+for enhanced visualizations.  
+3. Define and apply custom colors, themes, and styles to plots.  
+4. Create multi -dimensional plots and visualizations for higher -
+dimensional data.  
+5. Generate interactive 3D plots using libraries like plotly or rgl.  
+6. Combine multiple plot types (e.g., scatter plots, box plots) in a single 
+visualization to represent complex data.  
+Team 
+work and 
+self-
+learning   
+Assignment  
+ 1. Create and customize advanced plots using 
+ggplot2, modifying labels, colors, and themes.  
+2. Generate 3D interactive plots and visualize multi -
+dimensional data.  
+Seminar  4. Present on the Grammar of Graphics and its role 
+in advanced data visualization.  
+5. Discuss techniques for creating interac tive and 3D 
+visualizations in R.  
+ 
+Self-reading  1. Study advanced plotting techniques using ggplot2 
+and explore its documentation.  
+2. Read about creating interactive visualizations with 
+R libraries like plotly or rgl.  
+3. https://www.youtube.com/watch?v=rH3PDiI5hQ
+w 
+Course Outcomes:  
+CO-1: Learn how to use R for working with data, performing calculations, and creating 
+simple graphs using basic data types like vectors and data frames.  
+CO-2: Understand how to write R programs that use functions, loops, and conditions to 
+solve problems and han dle errors in code.  
+CO-3: Use R for statistical analysis, including testing ideas, creating regression models, 
+and comparing groups, and communicate results with graphs.  
+CO-4: Create advanced charts and graphs in R using ggplot2 and customize them, 
+includi ng interactive 3D plots for complex data.  
+CO-5: Build and evaluate statistical models in R, like linear regression, and make sure 
+the models are good for decision -making and data analysis.  
+65 
+ 
+ 
+Text Books:  
+1. Timan M Davies , The Book of R , No Starch Press, 2016.  
+References  
+1. G. Jay Kerns , Introducing to Probability & Statistics using R , 1st Edition, Lulu.com, 
+2010.  
+2. Justin C Touchon , Applied Statistics with R - A Practical Guide for the Life 
+Sciences , 1st Edition, Oxford University Press, 2021.  
+E-References:  
+1. https://rstudio -education.github.io/hopr/  - Great for learning the basics of R 
+programming, data structures, and plotting.  
+2. https://r4ds.had.co.nz/  - Covers func tions, programming logic, data wrangling, 
+and visualization.  
+3. https://cran.r -project.org/doc/contrib/Kerns -IntroToR.pdf  - Focuses on statistics 
+and probability using R.  
+4. https://moderndive.com/  - Excellent resource for hypothesis testing, regression, 
+and statistical inference.  
+5. https://ggplot2 -book.org/  - Deep dive into advanced data visualization using 
+Grammar of Graphics.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+66 
+ 
+ 
+Course  Name:  Data Communication  
+Course  Code  25MCA251  CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:0:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  90 
+(45:0:0:45) Total  Marks  100 
+Credits  03 Exam  Hours  03 
+Pre-requisites:  
+1. Understanding of basic digital data representation using binary and encoding 
+methods. computer networks, OSI and TCP/IP models.  
+2. Knowledge of digital data formats, binary systems, and modulation techniques.  
+3. Familiarity with error detection, switching methods, and basic network protocols  
+Course  objectives:  
+1. To provide a comprehensive understanding of fundamental concepts in data 
+communication and networking, including signal propagation and transmi ssion media.  
+2. To familiarize students with various network topologies, communication protocols, 
+standards, and the role of standard organizations like IEEE, ITU, and ISO.  
+3. To explain and differentiate between analog and digital communication, signal encoding , 
+transmission modes, and error detection and correction techniques.  
+4. To introduce multiplexing techniques, data link layer protocols, network models (OSI 
+and TCP/IP), and local to wide area networks (LAN, MAN, WAN).  
+5. To explore modern network technologies s uch as wireless communication standards 
+(802.x series), IPv4/IPv6, cryptographic techniques, and secure transmission protocols like 
+SSL/TLS.  
+Module -1 
+ Page No.  From: 4 to 24, 55 -65 
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+ 
+Topic :   
+Introduction  Fundamental  concepts,  Data Communications,  protocols,  standards,  
+standard  organizations,  Signal Propagation,  Analog  & Digital  signals,  
+Bandwidth  of a Signal,  and a Medium,  Fourier  
+Analysis,  The Concepts  of Bandwidth  of a Signal,  Data Transmission  rate 
+and Bandwidth.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the difference between analog and digital 
+signals with suitable diagrams. How do these signal 
+types affect data transmission?  
+2. Discuss the role of standard organizations like 
+IEEE, ITU, and ISO in data communication. Give 
+examples of protocols and standards developed by 
+these bodies.  
+3. Using Fourier analysis, explain how any complex 
+signal can be represented as a combination of sine 
+waves. How does this relate to the concept  of 
+bandwidth ? 
+Seminar  Signal Propagation and the Impact of Bandwidth on 
+Data Transmission Efficiency  
+Self-reading  Research Topic:  How does bandwidth of a medium 
+differ from bandwidth of a signal? Provide real -life 
+examples like optical fiber vs copper  cables.  
+Question for Exploration:  Why is bandwidth not the 
+only factor determining data transmission rate in a 
+communication channel . 
+67 
+ 
+ 
+https://www.y outube.com/watch?v=YGmn2GZeR5Y&l
+ist=PLrjkTql3jnm9xaVXzOGH5Z_xvvBguUSat&index=1  
+https://www.youtube.com/watch?v=sjwXCIe7DTA&lis
+t=PLrjkTql3jnm9xaVXzOG H5Z_xvvBguUSat&index=2  
+https://www.youtube.com/watch?v=6CyXtvOfm4g&lis
+t=PLrjkTql3jnm9xaVXzOGH5Z_xvvBguUSat&index=3  
+ 
+Module -2 
+ Page No.  From: 69 to 96,156 -163 
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Analog and 
+Digital 
+Transmissio
+n Methods  Analog  Signal,  Analog  Transmission,  Digital  Signal,  Digital  
+Transmission,  Digital  Signal,  Analog Transmission, Baud Rate, Bits 
+per second. Modes of Transmission: Parallel and Serial  
+Communication, Multiplexing,  & Demultiplexing,  Types  of 
+Multiplexing.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Differentiate between Analog and Digital 
+transmission techniques with examples. In what 
+scenarios is analog transmission still preferred  
+2. Explain the concepts of Baud Rate and Bits per 
+second. How are they related? Illustrate with an 
+example involving signal encoding.  
+3. Compare Parallel and Serial communication. 
+Discuss their advantages, disadva ntages, and 
+applications in modern systems . 
+Seminar  Multiplexing Techniques in Modern Communication: 
+Concepts, Types, and Applications.  
+Self-reading  1. Explore the concept:  Why is Serial Communication 
+more commonly used than Parallel Communication in 
+long-distance data transfer?  
+2. Research Topic:  Study the working of 
+Demultiplexers in data communication. How do they 
+reconstruct original signals from multiplexed streams ? 
+https://www.youtube.com/watch?v=_9HunA3rIjA  
+https://www.youtube.com/watch?v= -Sxe_iK4CZo  
+Module -3 
+ Page No.  From: 187 to 201,326 to 331  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Transmissio
+n Media,  
+Network  
+Topologies,  
+OSI Model  Guided  & Unguided  Media,  Topology  & its types,  OSI Model,  
+LAN(Ethernet,  VLAN,  FDDI,  Token  Ring),  MAN (DQDB,SMDS),  & 
+WAN,  Pure ALOHA  and Slotted  ALOHA.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Compare Guided and Unguided transmission 
+media. Provide examples and discuss the advantages 
+and disadvantages of each.  
+2. Explain the OSI Reference Model in detail. Highlight 
+the functions of each layer and relate them to real -
+world networking examples.  
+68 
+ 
+ 
+3. Differentiate between Pure ALOHA and Slotted 
+ALOHA protocols. Analyze their efficiency and collision 
+handling mechanisms.  
+Seminar  Network Topologies and Their Impact on LAN 
+Performance and Scalability  
+Self-reading  1. Explore the concept:  What are the roles of DQDB 
+and SMDS in MAN (Metropolitan Area Network)? Where 
+are they used today?  
+2. Research Topic:  How do VLANs improve security 
+and performance in modern enterprise LANs?  
+https://www.youtube.com/watch?v=HryzQDpKvwA htt
+ps://www.youtube.com/watch?v=qBXmbJZQ5rY  
+Module -4 
+ Page No.  From: 962 -972,1081 -1092  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+ 
+Transmissio
+n Errors,  
+Compression
+, Encryption  Error  Classification,  Types  of Errors,  Simple  Coding  Scheme,  
+Cryptography,  Symmetric  and Asymmetric Key  Encryption,  Digital  
+Certificates,  Digital  Signatures, Secure  Socket Layer  (SSL)  / 
+Transport  Layer  Security  (TLS).  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Classify different types of errors in data 
+transmission. Explain with examples how error 
+detection and correction techniques handle them.  
+2. Describe Symmetric and Asymmetric key encryption 
+schemes. Compare them in terms of speed, security, 
+and real -world applications.  
+3. Explain the role of Digital Certificates and Digital 
+Signatures in ensuring secure communication. How do 
+they support authentication and integrity?  
+Seminar  Understanding SSL/TLS: The Backbone of Secure 
+Online Communication  
+Self-reading  1. Explore the concept:  How does a simple coding 
+scheme like Hamming Code detect and correct errors?  
+2. Research Topic:  What is the Public Key 
+Infrastructure (PKI) and how does it support the trust 
+model in cybersecurity?  
+3. https://www.youtube.com/watch?v=EMrY -
+8m8D1E&list=PLBlnK6fEyqRjqruN6jHSUMvxjOb8nuC
+5e 
+4. https://www.youtube.com/watch?v=AQDCe585Lnc
+&list=PLCthQV7PRfBbpFkNEYet3QffCAkJQxVZy  
+5. https://www.youtube.com/watch?v=j9QmMEWmcf
+o 
+Module -5 
+ Page No.  From: 436 -439,451,528  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Wireless  
+Communicat
+ion Overview  of Wireless  Networks,  IEEE  Standards  for LAN, MAN,  WAN 
+– 802.1,  802.2,  802.3,  
+802.4,  802.5,  802.11,  Infrared  Communication,  Bluetooth,  802.11  
+Wireless  LAN, IPV4,  IPV6.  
+69 
+ 
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the IEEE 802 series of standards for LAN, 
+MAN, and WAN. Compare at least four standards (e.g., 
+802.3, 802.5, 802.11, and 802.15) in terms of 
+technology and use case. 
+2. Discuss the evolution from IPv4 to IPv6. What are 
+the limitations of IPv4 and how does IPv6 address 
+them?  
+3. Describe how Bluetooth and Infrared 
+communication work. Compare their data rates, range, 
+and typical applications . 
+Seminar  The Future of Wireless LANs: Exploring IEEE 802.11 
+Standards and Beyond  
+Self-reading  1. Explore the concept:  What are the differences 
+between infrastructure and ad -hoc modes in 802.11 
+wireless LANs?  
+2. Research Topic:  How does Bluetooth Low Energy 
+(BLE) differ from classic Bluetooth, and what makes it 
+suitable for IoT ? 
+3. https://www.youtube.com/watch?v=t3FVP5wuG4
+g 
+4. https://www.youtube.com/watch?v=P -
+kSVO88zxo  
+Course Outcomes:  
+CO-1:Explain the principles of data communication systems, including signal types, 
+bandwidth, and transmission rates.  
+CO-2:Compare and contrast networking standards and protocols used in LANs, MANs, 
+and WANs, and identify their real -world applications.  
+CO-3:Demonstrate understanding of transmission techniques (serial, parallel, analog, 
+digital) and apply multiplexing and demultiplexing methods.  
+CO-4:Analyze network errors and implement simple error detection and correction 
+schemes, and describe security mechanisms like encryption and digital signatures.  
+CO-5:Evaluate wireless technologies (Bluetooth, Infrared, 802.11) and IP addressing 
+schemes (IPv4/IPv6), and explain their significance in modern communication systems.  
+Text books  
+1. Behro uz A. Forouzan, Data Communications and Networking, McGraw -Hill, 5th 
+Edition  
+References.  
+1. James F. Kurose and Keith W. Ross, Computer Networking: A Top -Down Approach, 
+Pearson, 7th Edition  
+2. William Stallings, Data and Computer Communications, Pearson, 10th Edition  
+3. William Stallings, Cryptography and Network Security, Pearson, 7th Edition  
+4. Andrew S. Tanenbaum and David J. Wetherall, Computer Networks, Pearson, 5th 
+Edition .  
+E-References:  
+1. https://nptel.ac.in/courses/106105081  
+2.  https://standards.ieee.org  
+3.  https://www.netacad.com/  
+4.  https://www.geeksfor geeks.org/computer -network -tutorials/  
+5. https://www.tutorialspoint.com/data_communication_computer_network/index.htm  
+6. https://www.cloudflare.com/learning/ssl/what -is-ssl/ 
+ 
+ 
+ 
+70 
+ 
+ 
+Course  Name:  Foundations of Data Science  
+Course  Code  25MCA252  CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:0:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  90 
+(45:0:0:45) Total  Marks  100 
+Credits  03 Exam  Hours  03 
+Pre-requisites:  
+1. Basic knowledge of programming and mathematics.  
+Course  objectives:  
+1. To introduce fundamental principles of Data Science.  
+2. To develop understanding of data pre -processing, analysis, and visualization.  
+3. To introduce foundational statistics and probability relevant to data analysis.  
+4. To familiarize students with basic machine learning concepts.  
+5. To under stand ethical concerns in data -driven decision -making.  
+Module -1 
+ Page No.  From: 1 to 42  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+ 
+Topic :  
+Introduction 
+to data 
+science   Introduction:  The Ascendance of Data, What is Data Science, 
+Motivating Hypothetical: Data Sciencester.  
+A Crash Course in Python : The Zen of Python, Getting Python, virtual 
+Environments, Whitespace Formatting, Modules, Functions, Strings, 
+Exceptions, Lists, tuples, Dict ionaries.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Implement Python programs covering strings, lists, 
+dictionaries, and exception handling  
+Create a mini -project: “Student Record System using 
+Dictionaries and Functions  
+Seminar  Why Python is the Language of Data Science?  
+Present use cases where Python outperforms other 
+languages in the data science pipeline  
+Self-reading  The Zen of Python  
+Official Python documentation on data types and 
+functions  
+Blog: "Virtual environments and why they matter in 
+data science projects  
+https://www.ibm.com/topics/data -science  
+https://www.w3schools.com/python/python_dictiona
+ries.asp  
+ 
+Module -2 
+ Page No.  From: 111 to 151  
+Number of 
+hours of 
+engagement  L T P SL  
+Tota
+l 
+9 0 0 9 18 
+Topic:  
+Working 
+with data  
+ Getting Data:  stdin and stdout, Readinf files, Scraping the Web, Using 
+APIs, Examples.  
+Working with Data:  Exploring Your Data, Using NamedTuples, 
+Dataclasses, Cleaning and Munging, manipulating Data, Rescaling, An 
+Asde:tqdm, Dimensionality Reduction,  
+71 
+ 
+ 
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Write a Python script to scrape a webpage using 
+requests and BeautifulSoup.  
+Use a public API to fetch and clean data  
+Seminar  Real-Time Data Collection Techniques: Web Scraping 
+vs APIs  
+Discuss challenges in data cleaning with examples  
+Self-reading  Tutorials on pandas and numpy data manipulation  
+Documentation on namedtuple and dataclass  
+https://realpython.com/python -input -output/  
+https://realpython.com/pandas -python -explore -
+dataset/  
+ 
+Module -3 
+ Page No.  From: 63 to 86  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Statistics 
+and 
+Probability  Statistics:  Describing a single set of data, Corelation, Simpson’s Paradox, 
+Some other correlational Caveats, Correlation and Causation.  
+Probability:  Dependence and Independence, conditional Probability, 
+Baye’s Theorem, Random Variables, Continuous Distributions, The  
+Normal Distribution, The Central Limit Theorem.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Calculate correlation coefficients and visualize with 
+scatterplots.  
+Implement Bayes’ Theorem and simulate conditional 
+probability scenarios  
+Seminar  Correlation vs  Causation: Real -world 
+Misinterpretations  
+Explore Simpson’s Paradox with a case study  
+Self-reading  Khan Academy videos on Central Limit Theorem  
+Articles on practical uses of normal distribution in 
+business and tech  
+https://seaborn.pydata.org/examples/scatterplot_mat
+rix.html  
+https://corporatefinanceinstitute.com/resources/data
+-science/random -variable/  
+Module -4 
+ Page No.  From: 87 to 99 and  43 to 52  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Hypothesis 
+and 
+Inference  
+ Hypothesis and Inference:  Statistical Hypothesis Testing, Example: 
+Flipping a Coin, p - Values, Confidence Intervals, p -Hacking, 
+Example: Running an A/B Test, Bayesian Inference.  
+Visualizing Data : matplotlib, Bar Charts, Line Charts, Scatterplots.  
+Team work 
+and self -
+learning   
+Assignment  
+ Conduct hypothesis testing (A/B Testing simulation 
+with coin toss)  
+Create visualizations using matplotlib (bar charts, line 
+graphs, scatter plots)  
+Seminar  Confidence Intervals and Decision -Making in Product 
+Design.  
+Demonstrate A/B Testing wit h a business -oriented 
+example  
+Self-reading  Read matplotlib user guide: “Customizing your plots  
+Blog post: Common p -value Misinterpretations  
+72 
+ 
+ 
+https://www.simplilearn.com/tutorials/statistics -
+tutorial/hypothesis -testing -in-statistics  
+https://matplotlib.org/stable/tutorials/index.html  
+ 
+Module -5 
+ Page No.  From: 153 to 174, 185 to 190 and 361 to 369  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Machine 
+Learning 
+and Data 
+Ethics  
+ Machine Learning:  Modeling, What is Machine Learning, overfitting and 
+Underfitting, Correctness, The Bias - Variance Tradeoff, Feature 
+Extraction and Selection, K -Nearest Neighbors, Simple Linear Regression.  
+Data Ethics:  What is Data Ethics, Trading off Accuracy and Fairnes s, 
+Collaboration, Interpretability, Recommendation, Biased Data, Data 
+Protection  
+Team work 
+and self -
+learning   
+Assignment  
+ Build a KNN classifier using Python and test it with 
+sample datasets (e.g., Iris dataset).  
+Implement linear regression on real -life data (like house 
+prices or salaries).  
+Seminar  Bias-Variance Tradeoff: A Balancing Act in ML  
+Discuss ethical dilemmas in AI (e.g., facial 
+recognition, predictive policing)  
+Self-reading  Scikit -learn documentation on KNN and linear 
+regression  
+Read: “A Guide to Fairness in Machine Learning” 
+(Google AI Blog)  
+https://www.ibm.com/think/topics/machine -
+learning  
+https://scikit -
+learn.org/stable/modules/generated/sklearn.neighb
+ors.KNeighborsClassifier.html  
+ 
+Course Outcomes:  
+CO-1: Understand fundamental concep ts of Data Science and its workflow  
+CO-2: Perform data cleaning, transformation and preprocessing  
+CO-3: Apply statistical methods and probability theory in data analysis  
+CO-4: Interpret data through visualizations and extract insights  
+CO-5: Understand basic machine learning models and ethical implications  
+Text Books  
+Joel Grus, Data Science from Scratch: First Principles with Python, O'Reilly Media.  
+References:  
+Wes McKinney, Python for Data Analysis: Data Wrangling with Pandas, NumPy, and 
+IPython, 2nd Edition, O'Reilly Media, 2017.  
+Jake VanderPlas, Python Data Science Handbook: Essential Tools for Working with Data, 
+O'Reilly Media, 2016.  
+E-References:  
+1. https://docs.python.org/3/   -Python Officia l Documentation  
+2. https://realpython.com/   -Real Python – Python and Data Science Tutorials  
+3. https://www.khanacademy.org/math/statistics -probability   -Khan Academy – 
+Statistics and Probability  
+4. https://scikit -learn.org/stable/user_guide.html   -Scikit -Learn Documentation   
+ 
+ 
+ 
+73 
+ 
+ 
+Course  Name:  Cyber security  
+Course  Code  25MCA 253 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:0:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  90 
+(45:0:0:45) Total  Marks  100 
+Credits  03 Exam  Hours  03 
+Pre-requisites:  
+1. Basic Understanding of Computer Networks  
+2. Familiarity with Operating Systems  
+3. Awareness of common cyber security threats and concepts  
+Course  objectives:  
+1. Students will gain foundational knowledge of cyber security principles, threats, and 
+defensive techniques.  
+2. Students will learn hands -on skills in identifying, analysing, and mitig ating various 
+cyber -attacks.  
+3. Students will develop the ability to secure computer systems, networks, and 
+applications using best practices and tools.  
+4. Students will explore cryptographic methods, access control, and authentication 
+mechanisms to enhance data  protection.  
+5. Students will understand legal, ethical, and compliance aspects of cyber security, 
+including standards and policies.  
+Module -1 
+ Page No.  From: 1 to 38  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+ 
+Topic :  
+Introductio
+n to 
+Cybercrime
+: Cybercrime:  Definition  and Origins  of the Word,  Cybercrime  and 
+Information  Security, Cybercriminals, Classifications of Cybercrimes, 
+The Legal perspectives, An Indian Perspective, Hacking and Indian 
+Laws., Global Perspectives.  
+Practical   Case study analysis of a real -world cybercrime incident  
+ Exploring and listing cyber security tools used for threat detection and 
+prevention  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+  Create a classification chart of different types of 
+cybercrimes with brief examples.  
+ Prepare a report on the role and responsibilities of a 
+cybercriminal and how they are tracked.  
+Seminar   The Evolution of Cybercrime and its impact on modern 
+society  
+ An overview of Indian Cyber Laws and the IT Act, 2000  
+Self-reading   Study the Information Technology Act, 2000 (India) – 
+key provisions related to cybercrime  
+ Research on global cyber security legal frameworks 
+(e.g., GDPR, Computer Misuse Act)  
+ https://www.youtube.com/watch?v=uqvn2vRBOqk&l
+ist=PLl9LSbHKSR63a6ZlMHO21EQMc612k4eDC  
+ https://www.geeksforgeeks.org/cyber -crime/  
+Module -2 
+ Page No.  From: 45 to 77  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+74 
+ 
+ 
+Topic:  
+Cyber 
+Offenses   
+ How Criminals  Plan Them:  Introduction,  how criminals  plan the 
+attacks,  Social Engineering, Cyber Stalking, Cyber cafe & cybercrimes.  
+Botnets:  The fuel for cybercrime, Attack  Vector, Cyber Crime and Cloud 
+Computing  
+Practical   Simulate a basic social engineering attack (role -play or scenario -based) 
+and analyze its impact  
+ Analyze case studies involving cyber stalking and botnet attacks  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+  Draft a case study on a real -world cyber stalking 
+incident and the legal actions taken.  
+ Write a brief explanation of how botnets function and 
+their impact on large -scale cyber attacks.  
+ 
+Seminar   Social Engineering: The psychological side of 
+cybercrime  
+ Understanding Botnets and their role in modern cyber 
+warfare  
+Self-reading   Study on real -life cyber stalking cases and prevention 
+techniques  
+ Research articles or blogs on how botnets are used to 
+spread ransomware  
+ Overview of cloud computing vulnerabilities and how 
+cybercriminals exploit them  
+ https://www.youtube.com/watch?v=wskC7lZ60VQ  
+ https://www.slideshare.net/slideshow/module -2-
+cyber -offenses -cybercrimepptx/260221782  
+Module -3 
+ Page No.  From: 125 to 180  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Tools and 
+Methods 
+used in 
+Cybercrime  Introduction, Proxy Servers, Anonymizers, Phishing,  Password  Cracking,  
+Key Loggers  and Spyways,  Virus  and Worms,  Trozen  Horses and 
+Backdoors, Steganography, DoS and DDOS Attacks, SQL Injection, Buffer 
+overflow, Attacks on Wireless networks  
+Practical   Simulate a phishing email  (for awareness and detection – no malicious 
+use) 
+ Use tools like Wireshark to detect network anomalies (e.g., packet 
+sniffing)  
+ Explore password cracking using tools like John the Ripper or Hashcat 
+(on test passwords only)  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+  Prepare a report on various types of malware 
+(viruses, worms, trojans) with examples.  
+ Write a case study on a real -world DDoS attack, 
+explaining its cause and impact.  
+Seminar   SQL Injection and Buffer Overflow: Techniques and 
+Prevention  
+ How DoS and DDoS attacks disrupt services and 
+how to mitigate them  
+Self-reading   Study OWASP Top 10 security vulnerabilities with a 
+focus on SQL Injection and Buffer Overflow  
+ Research different password cracking techniques 
+and tools used by attackers  
+ Read about Steganography and its modern 
+applications in cybercrime  
+75 
+ 
+ 
+ https://www.slideshare.net/slideshow/tools -and-
+methods -used-in-cybercrime/50959350  
+ https://www.youtube.com/watch?v=dXQJh1XbVQ0  
+Module -4 
+ Page No.  From: 185 to 220  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Phishing 
+and 
+Identity 
+Theft   
+ Introduction, methods of phishing, phishing, phishing techniques, spear 
+phishing, types of phishing scams, phishing toolkits and spy phishing, 
+counter measures, Identity Theft: Personally identifiable Information(PII), 
+Types of identity Theft, , Techniques  of Identity theft, countermeasures.  
+Practical   Simulate phishing attack scenarios (for awareness and detection only)  
+ Analyze a phishing email and identify red flags (headers, URLs, content)  
+Team work 
+and self -
+learning   
+Assignment  
+  Create a table of various types of identity theft and 
+the methods used for each.  
+ Write a scenario -based essay on how PII can be 
+misused and propose security measures.  
+Seminar   Spear Phishing: A focused threat in the cyber world  
+ Identity Theft and its impact on individuals and 
+organizations  
+Self-reading   Study recent phishing scam case studies and how 
+users were targeted  
+ Read articles on techniques used in identity theft and 
+their real -life implications  
+ Explore anti -phishing strategies implemented by 
+organizations and government agencies  
+ https://www.youtube.com/watch?v=kDFeSUUwRnA  
+ https://www.youtube.com/watch?v=5yfbcQw0hLY  
+ https://www.proofpoint.com/us/threat -
+reference/phishing  
+Module -5 
+ Page No.  From: 317 to 389  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 0 9 18 
+Topic:  
+Computer 
+Forensics  
+ Understanding Computer Forensics: Introduction, Historical Background 
+of Cyber forensics, Digital Forensics Science, Need for Computer 
+Forensics, Cyber Forensics and Digital Evidence, Digital Forensic Life 
+cycle, Chain of Custody Concepts, network forensic s. Approaching a 
+computer forensic Investigation, challenges in computer Forensics.  
+Practical   Demonstrate basic data recovery techniques using forensic tools 
+(e.g., Autopsy, FTK Imager)  
+ Create a digital forensic report for a mock investigation scenario  
+ Explore metadata extraction from files to identify forensic clues  
+Team work 
+and self -
+learning   
+Assignment  
+  Prepare a detailed report on the Digital Forensic Life 
+Cycle  with real -world examples.  
+ Write a short essay on the importance of Chain of 
+Custody  in handling digital evidence.  
+Seminar   Evolution of Cyber Forensics and its Role in Modern 
+Investigations  
+76 
+ 
+ 
+ Challenges Faced in Digital Forensics and the Need 
+for Specialized Tools  
+Self-reading   Study the Digital Evidence Handling Guidelines  by 
+cybercrime investigation agencies  
+ Explore case studies on network forensics and their 
+outcomes  
+ Read about tools used in computer forensics and their 
+practical applications (e.g., EnCase, X -Ways, Autopsy)  
+ https://www.geeksforgeeks.org/introduction -of-
+computer -forensics/  
+ https://www.geeksforgeeks.org/cyber -forensics/  
+Course Outcomes:  
+CO-1: Describe the nature of cybercrime, identify various types of cybercriminals, and 
+explain the legal perspectives with reference to Indian and global laws.  
+CO-2: Analyze how cybercrimes are planned, including methods such as social 
+engineering, cyber stalking, and botnet -based attacks, and examine the threats in cloud 
+environments.  
+CO-3: Identify and assess various cyber attack techniques including phishing, malware, 
+DoS/DDoS attacks, SQL injection, and buffer overflow, and understand methods used to 
+compromise wireless networks.  
+CO-4: Evaluate different phishing strategies and identity theft techniques, and suggest 
+appropriate countermeasures to safeguard personal and organizational data.  
+CO-5: Apply the principles of computer forensic s, digital evidence handling, forensic 
+investigation life cycle, and network forensics to approach and analyze cybercrime 
+incidents effectively.  
+Text Books  
+1. Cyber Security: Understanding Cyber Crimes, Computer Forensics and Legal 
+Perspectives  
+Authors:Nina  Godbole and Sunit Belapure  
+References:  
+1. Computer Security: Principles and Practice  
+2. Authors:  William Stallings & Lawrie Brown  
+E-References:  
+https://www.geeksforgeeks.org/cyber -security -tutorial/  
+https://www.tpointtech.com/cyber -security -tutorial  
+https://www. tutorialspoint.com/cybersecurity/index.htm  
+https://www.w3schools.com/cybersecurity/  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+77 
+ 
+ 
+Course  Name:  Professional Writing Skill in English  
+ 
+Course  Code  25PWS26 0 CIE Marks  50 
+Teaching  Hours/Week  (L:T:P:SL)  1:0:2:1 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  60 
+(30:0:0:30  )  Total  Marks  100 
+Credits  02 Exam  Hours  02 
+Pre-requisites:  
+  1.Basic understanding of English grammar and vocabulary.  
+  2.Familiarity with digital tools (email, Word, PPT).  
+  3.Willingness to engage in group and practical activities  
+Course  objectives:  
+1.Improve listening, reading, speaking, and writing skills.  
+2. Develop cross -cultural and interpersonal communication.  
+3. Enhance critical reading and thinking abilities.  
+4. Build technical and professional writing skills.  
+5. Prepare for job interviews, GDs, and workplace communication.  
+ 
+Module -1 
+ Page No.  From: 277 to 283  
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06     12 
+ 
+Topic :  
+Listening 
+Comprehension.  Introduction to Listening  
+Hearing vs. Listening, Types: Active, Empathetic, Critical, 
+Discriminative, Barriers to effective listening.  
+Active Listening Techniques: Paying attention, minimizing 
+distractions, Verbal and non -verbal feedback, withholding 
+judgment, Paraphrasing and summarizing.  
+Listening in Workplace Communication: Meetings, briefings, 
+interviews, Understanding instructions, Decision -making and 
+problem -solving, Team/project communica tion. 
+Interpersonal & Cross -Cultural Listening: Cultural differences in 
+styles, Empathetic listening, Reading emotions and non -verbal 
+cues, Multicultural team dynamics.  
+Practical  Listening self -assessment quiz and discussion  
+Teamwork & Self -learning.  
+Team work and 
+self -learning  Assignment  
+ Listen to short lectures and take notes.  
+Seminar  Analyze podcasts/debates with critical insights  
+Self-reading  Case studies and group discussions.  
+Module -2 
+ Page No.  From: 229 to 273  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+06 00 00 06 12 
+Topic:  
+Reading 
+Comprehension  Skimming and Scanning.  
+Identifying main ideas and supporting details.  
+Vocabulary in context.  
+Author’s purpose and tone.  
+Interpreting technical texts.  
+Reading charts, graphs, and tables.  
+Critical thinking through reading.  
+Practical  Identify supporting details, Learn vocabulary through context.  
+ 
+Team work  
+Assignment  Skimming for general ideas.  
+Scanning for specific information.  
+78 
+ 
+ 
+and self -
+learning   Finding main ideas.  
+Seminar  Technical reading (manuals, reports, charts), 
+Critical reading (fact vs. opinion)  
+Self-reading  Inference and reading between the lines, 
+Author’s tone analysis.  
+Module -3 
+ Page No.  From: 177 to 196  
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Topic:  
+Inheritance, 
+Polymorphism 
+& Exception 
+Handling  Types of Sentences  
+Based on Function: Declarative, Interrogative, Imperative, and 
+Exclamatory.  
+Based on Structure: Simple, Complex, Compound, Compound -
+Complex (Clauses).  
+Verb Forms  
+Auxiliary (Helping) Verbs, Main (Lexical) Verbs, Modal Verbs.  
+Linking, Transitive, Intransitive, Regular, Irregular.  
+Finite and Non -finite Verbs.  
+Practical  Speaking activity – Talk about yesterday, today, and tomorrow.  
+ 
+Team work 
+and self -
+learning  Assignment  Convert and correct sentences.  
+Seminar  Narrating anecdotes based on tenses  
+Self-reading  Practice sentence formation based on function 
+and structure.  
+Module -4 
+ Page No.  From: 205 to 214  
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Topic:  
+Nature and Style 
+of Sensible 
+Writing.  
+ Basics of Writing  
+Standard formats of writing Technique.  
+Sequence of tenses and punctuation.  
+Paragraph construction: Topic sentence, coherence, unity.  
+Academic & Reflective Writing  
+Essay Writing: Descriptive, Argumentative.  
+Article Writing: Technical, Environmental, Social  
+Reflective Writing: Nature, Personal experience.  
+Descriptive Writing: Scenes, Objects, Processes.  
+Technical Writing  
+User Manuals / Guides.  
+Instructions and SOPs (Standard Operating Procedures)  
+Lab Reports / Project Documentation.  
+Writing definitions and descriptions.  
+Professional Communication  
+Formal Letters and Emails.  
+Resume, CV, and Cover Letter Writing.  
+Event/Technical Report Writing.  
+Minutes of Meeting, Notice, and Memo Writing.  
+Practical  Practice various types of essays  
+Team work 
+and self -
+learning   
+Assignment  
+ Formal letters and email writing, Resume 
+writing.  
+Seminar  Presentation on articles.  
+Self-reading  Various forms of writing.  
+Module -5 
+ Page No.  From: 347 to 380  
+79 
+ 
+ 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Topic:  
+Professional 
+Communication 
+for Employment  
+  
+ Job Interview Skills  
+Types of Interviews: HR, Technical, online.  
+Common questions and strategies.  
+Body language, etiquette, and confidence.  
+Mock interviews with feedback  
+Group Discussions (GD)  
+Purpose in placements.  
+Skills: Communication, Leadership, Teamwork.  
+Dos and Don’ts.  
+Practice sessions with feedback.  
+Public Speaking & Presentation Skills  
+Effective presentation skills (incl. PowerPoint)  
+Overcoming stage fear.  
+Visual and verbal balance.  
+Elevator pitch for self -introduction.  
+Workplace Etiquette & Soft Skills  
+Time management, attitude, teamwork.  
+Conflict resolution and adaptability.  
+Professional ethics, dress code, punctuality.  
+Cross -cultur al awareness  
+Practical  Conduct mock interviews in groups, Participate in at least 2 GD 
+sessions.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Draft emails for job inquiries, internal 
+communication, and complaints.  
+ 
+Seminar  Present a topic related to your domain.  
+ 
+Self-reading  Prepare and submit a personalized resume and 
+cover letter.  
+ 
+Course Outcomes:  
+ 
+CO-1 - Apply active listening strategies for academic, 
+professional, and cross -cultural understanding.  
+CO2 - Read, interpret, and analyze texts using appropriate 
+strategies and critical thinking.  
+CO3 - Apply grammatical rules and sentence structures in 
+written and spoken English.  
+CO4 - Produce clear, coherent academic, technical, and 
+professional writing.  
+CO5 - Create effective job application documents and 
+demonstrate essential communication skills.  
+ 
+Text Books  
+ Technical Communication  – Meenakshi Raman & Sangeeta Sharma  
+References:  
+ English for Technical Communication  – S.V. Gajendra Singh  
+ Soft Skills: Enhancing Employability Skills  by S. Balasubramanian  
+ Effective Listening Skills  by Roderick P. Hart  
+ Communication Skills  by Sanjay Kumar & Pushp Lata  
+ 

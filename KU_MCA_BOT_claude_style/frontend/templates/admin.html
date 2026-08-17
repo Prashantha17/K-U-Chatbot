@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KU BOT — Admin Panel</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f2456; --gold: #c8a227; --bg: #f4f6fb;
+    --white: #fff; --border: #e4e8f0; --text: #1a1a2e; --muted: #666;
+    --green: #2e7d32; --red: #c62828;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; }
+
+  /* Header */
+  .header {
+    background: var(--navy);
+    color: #fff;
+    padding: 0 32px;
+    height: 64px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .header-brand { display: flex; align-items: center; gap: 14px; }
+  .header-brand .logo { font-family: 'Playfair Display', serif; font-size: 1.15rem; }
+  .header-brand .sub { font-size: .72rem; opacity: .55; }
+  .header-nav { display: flex; align-items: center; gap: 12px; }
+  .nav-btn {
+    padding: 7px 16px;
+    background: rgba(255,255,255,.1);
+    border: 1px solid rgba(255,255,255,.2);
+    color: #fff; border-radius: 8px;
+    font-family: 'DM Sans', sans-serif; font-size: .82rem;
+    cursor: pointer; text-decoration: none;
+    transition: background .2s;
+  }
+  .nav-btn:hover { background: rgba(255,255,255,.2); }
+
+  /* Layout */
+  .container { max-width: 1200px; margin: 0 auto; padding: 32px 24px; }
+
+  h2 { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--navy); margin-bottom: 20px; }
+  h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 14px; }
+
+  /* Stats cards */
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap: 16px; margin-bottom: 32px; }
+  .stat-card {
+    background: var(--white); border-radius: 14px; padding: 22px 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,.05);
+  }
+  .stat-val { font-size: 2rem; font-weight: 600; color: var(--navy); }
+  .stat-label { font-size: .78rem; color: var(--muted); margin-top: 4px; }
+  .stat-icon { font-size: 1.6rem; margin-bottom: 8px; }
+
+  /* Grid layout */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
+  @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--white); border-radius: 14px; padding: 24px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+  }
+
+  /* PDF section */
+  .pdf-list { margin-bottom: 16px; }
+  .pdf-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 14px;
+    background: #f8f9fc;
+    border-radius: 8px;
+    margin-bottom: 6px;
+    font-size: .85rem;
+    border: 1px solid var(--border);
+  }
+  .pdf-item .pdf-info { display: flex; align-items: center; gap: 10px; }
+  .pdf-dot { width: 8px; height: 8px; background: #4caf50; border-radius: 50%; }
+  .pdf-source { font-size: .7rem; padding: 2px 8px; border-radius: 10px; font-weight: 500; }
+  .pdf-source.preloaded { background: #e8f5e9; color: #2e7d32; }
+  .pdf-source.uploaded { background: #e3f2fd; color: #1565c0; }
+  .pdf-chars { font-size: .72rem; color: var(--muted); }
+  .del-btn {
+    padding: 4px 10px; background: #fff0f0; border: 1px solid #ffcdd2;
+    color: #c62828; border-radius: 6px; font-size: .75rem; cursor: pointer;
+    transition: all .2s;
+  }
+  .del-btn:hover { background: #ffcdd2; }
+
+  /* Upload form */
+  .upload-zone {
+    border: 2px dashed var(--border);
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color .2s;
+  }
+  .upload-zone:hover { border-color: var(--navy); }
+  .upload-zone input[type=file] { display: none; }
+  .upload-zone label { cursor: pointer; display: block; }
+  .upload-icon { font-size: 2rem; margin-bottom: 8px; }
+  .upload-text { font-size: .88rem; color: var(--muted); }
+  .upload-btn {
+    margin-top: 14px;
+    padding: 10px 28px;
+    background: var(--navy);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .88rem;
+    cursor: pointer;
+    transition: background .2s;
+  }
+  .upload-btn:hover { background: #162e6e; }
+  .upload-status { margin-top: 10px; font-size: .82rem; color: var(--green); }
+
+  /* Student table */
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: .85rem; }
+  thead th { background: #f0f4ff; padding: 10px 14px; text-align: left; font-weight: 600; color: var(--navy); border-bottom: 2px solid var(--border); }
+  tbody tr { border-bottom: 1px solid var(--border); transition: background .15s; }
+  tbody tr:hover { background: #f8f9fc; }
+  td { padding: 10px 14px; }
+  .badge {
+    display: inline-block; padding: 3px 10px; border-radius: 12px;
+    font-size: .72rem; font-weight: 500;
+  }
+  .badge.active { background: #e8f5e9; color: #2e7d32; }
+  .badge.inactive { background: #f5f5f5; color: #999; }
+  .view-link {
+    color: var(--navy); text-decoration: none; font-size: .8rem;
+    padding: 4px 10px; border: 1px solid var(--border); border-radius: 6px;
+    transition: all .18s;
+  }
+  .view-link:hover { background: var(--navy); color: #fff; }
+
+  .search-box {
+    width: 100%; padding: 10px 14px; border: 1.5px solid var(--border);
+    border-radius: 10px; font-family: 'DM Sans', sans-serif;
+    font-size: .88rem; margin-bottom: 16px; outline: none;
+    transition: border-color .2s;
+  }
+  .search-box:focus { border-color: var(--navy); }
+
+  /* Faculty forms */
+  .form-group { margin-bottom: 12px; }
+  .form-label { font-size: .8rem; font-weight: 500; color: var(--navy); margin-bottom: 4px; display: block; }
+  .form-input {
+    width: 100%; padding: 10px 12px; border: 1.5px solid var(--border);
+    border-radius: 8px; font-family: 'DM Sans', sans-serif;
+    font-size: .85rem; outline: none; transition: border-color .2s;
+  }
+  .form-input:focus { border-color: var(--navy); }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-brand">
+    <div>
+      <div class="logo">🦁 KU BOT — Admin Panel</div>
+      <div class="sub">Kishkinda University</div>
+    </div>
+  </div>
+  <div class="header-nav">
+    <a href="/chat" class="nav-btn">💬 Go to Chat</a>
+    <button class="nav-btn" onclick="refreshPDFs()">🔄 Refresh PDFs</button>
+    <a href="/logout" class="nav-btn">↩ Logout</a>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Dashboard</h2>
+
+  <!-- Stats -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <div class="stat-icon">👥</div>
+      <div class="stat-val">{{ total_students }}</div>
+      <div class="stat-label">Total Students</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">✅</div>
+      <div class="stat-val">{{ active_students }}</div>
+      <div class="stat-label">Active Students</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">💬</div>
+      <div class="stat-val">{{ total_msgs }}</div>
+      <div class="stat-label">Total Messages</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-icon">📄</div>
+      <div class="stat-val">{{ pdf_names|length }}</div>
+      <div class="stat-label">PDFs Loaded</div>
+    </div>
+  </div>
+
+  <!-- PDF + Upload -->
+  <div class="grid-2">
+    <!-- Current PDFs -->
+    <div class="card">
+      <h3>📚 Loaded Knowledge Base (PDFs)</h3>
+      <div class="pdf-list" id="pdfList">
+        {% if pdf_names %}
+          {% for pdf in pdf_names %}
+          <div class="pdf-item" id="pdf-{{ loop.index }}">
+            <div class="pdf-info">
+              <span class="pdf-dot"></span>
+              <span>{{ pdf }}</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px">
+              <span class="pdf-source {% if 'Syllabus' in pdf or '2024' in pdf %}preloaded{% else %}uploaded{% endif %}">
+                {% if 'Syllabus' in pdf or '2024' in pdf %}pre-loaded{% else %}uploaded{% endif %}
+              </span>
+              {% if 'Syllabus' not in pdf %}
+              <button class="del-btn" onclick="deletePDF('{{ pdf }}', this)">✕</button>
+              {% endif %}
+            </div>
+          </div>
+          {% endfor %}
+        {% else %}
+          <p style="color:var(--muted);font-size:.85rem">No PDFs loaded yet. Upload one below.</p>
+        {% endif %}
+      </div>
+
+      <button class="nav-btn" style="background:var(--navy);color:#fff;border:none;padding:8px 16px;border-radius:8px;cursor:pointer;font-size:.82rem" onclick="checkPDFStatus()">📊 Check PDF Content Stats</button>
+      <div id="pdfStats" style="margin-top:12px;font-size:.78rem;color:var(--muted)"></div>
+    </div>
+
+    <!-- Upload -->
+    <div class="card">
+      <h3>⬆ Upload New PDF</h3>
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:16px">Upload additional course PDFs (notes, lab manuals, question papers). The bot will answer from all loaded PDFs automatically.</p>
+      <div class="upload-zone">
+        <input type="file" id="pdfFile" accept=".pdf" onchange="updateFileName()">
+        <label for="pdfFile">
+          <div class="upload-icon">📄</div>
+          <div class="upload-text" id="fileName">Click to select a PDF file</div>
+        </label>
+      </div>
+      <div style="text-align:center">
+        <button class="upload-btn" onclick="uploadPDF()">Upload PDF</button>
+      </div>
+      <div class="upload-status" id="uploadStatus"></div>
+
+      <div style="margin-top:20px;padding:14px;background:#fffbeb;border-radius:10px;border-left:3px solid var(--gold)">
+        <p style="font-size:.8rem;color:#666;line-height:1.6">
+          <strong style="color:var(--navy)">Pre-loaded:</strong> MCA_Syllabus_2024-26.pdf (Batch 2024-26)<br>
+          <strong style="color:var(--navy)">You can add:</strong> Lab manuals, past papers, notes, textbook chapters<br>
+          <strong style="color:var(--navy)">Format:</strong> PDF only · Text-based PDFs work best
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Faculty Accounts Management -->
+  <div class="grid-2">
+    <!-- Add Faculty -->
+    <div class="card">
+      <h3>🔑 Add New Faculty Member</h3>
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:16px">Create login credentials for a faculty member. They will be able to access the chat and add training data.</p>
+      
+      <div class="form-group">
+        <label class="form-label" for="facName">Full Name</label>
+        <input type="text" id="facName" class="form-input" placeholder="e.g., Dr. John Doe">
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label" for="facUsername">Username / ID</label>
+        <input type="text" id="facUsername" class="form-input" placeholder="e.g., john_doe">
+      </div>
+      
+      <div class="form-group">
+        <label class="form-label" for="facPassword">Password</label>
+        <input type="password" id="facPassword" class="form-input" placeholder="e.g., securepass123">
+      </div>
+      
+      <div style="margin-top:16px;">
+        <button class="upload-btn" style="margin-top:0;" onclick="addFaculty()">Add Faculty Member</button>
+      </div>
+      <div class="upload-status" id="facStatus" style="margin-top:10px; font-size:.82rem;"></div>
+    </div>
+
+    <!-- Faculty List -->
+    <div class="card">
+      <h3>👥 Faculty Members</h3>
+      <div class="table-wrap" style="max-height: 290px; overflow-y: auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Full Name</th>
+              <th>Username / ID</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="facultyTableBody">
+            {% for f in faculties %}
+            <tr>
+              <td><strong>{{ f.name }}</strong></td>
+              <td>{{ f.username }}</td>
+              <td>
+                {% if f.username != 'faculty' %}
+                <button class="del-btn" onclick="deleteFaculty('{{ f.username }}', this)">✕</button>
+                {% else %}
+                <span style="color:var(--muted);font-size:.78rem">Default</span>
+                {% endif %}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Text Dataset -->
+  <div class="card" style="margin-bottom:24px">
+    <h3>📝 Text Dataset (Admin Provided)</h3>
+    <p style="font-size:.82rem;color:var(--muted);margin-bottom:14px">Paste your course data/syllabus/Q&A text below. The bot will use this as its knowledge base. You can update it anytime.</p>
+    <textarea id="textDataset" style="width:100%;height:320px;border:1.5px solid var(--border);border-radius:10px;padding:14px;font-family:monospace;font-size:.82rem;color:var(--text);background:#fafbfc;resize:vertical;outline:none" placeholder="Paste your course data here...
+Example:
+Semester 1 Subjects: ...
+Semester 2 Subjects: ..."></textarea>
+    <div style="display:flex;align-items:center;gap:12px;margin-top:12px">
+      <button onclick="saveTextDataset()" style="background:var(--navy);color:#fff;border:none;padding:9px 22px;border-radius:8px;cursor:pointer;font-size:.85rem;font-family:inherit">💾 Save Dataset</button>
+      <button onclick="clearTextDataset()" style="background:#fff0f0;color:#c62828;border:1px solid #ffcdd2;padding:9px 22px;border-radius:8px;cursor:pointer;font-size:.85rem;font-family:inherit">🗑 Clear</button>
+      <span id="datasetStatus" style="font-size:.8rem;color:var(--green)"></span>
+    </div>
+  </div>
+
+  <!-- Student Table -->
+  <div class="card">
+    <h3>👥 Student Activity</h3>
+    <input class="search-box" placeholder="🔍 Search by ID or name…" oninput="filterStudents(this.value)">
+    <div class="table-wrap">
+      <table id="studentTable">
+        <thead>
+          <tr>
+            <th>Student ID</th>
+            <th>Name</th>
+            <th>Batch</th>
+            <th>Messages</th>
+            <th>Last Active</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for s in students %}
+          <tr class="student-row" data-search="{{ s.id }} {{ s.name }}">
+            <td><strong>{{ s.id }}</strong></td>
+            <td>{{ s.name }}</td>
+            <td>{{ s.batch }}</td>
+            <td>{{ s.messages }}</td>
+            <td>{{ s.last_active }}</td>
+            <td>
+              {% if s.messages > 0 %}
+              <span class="badge active">Active</span>
+              {% else %}
+              <span class="badge inactive">Not started</span>
+              {% endif %}
+            </td>
+            <td>
+              {% if s.messages > 0 %}
+              <a href="/admin/student/{{ s.id }}" class="view-link">View Chat</a>
+              {% else %}
+              <span style="color:var(--muted);font-size:.78rem">—</span>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+function filterStudents(q) {
+  const rows = document.querySelectorAll('.student-row');
+  q = q.toLowerCase();
+  rows.forEach(r => {
+    r.style.display = r.dataset.search.toLowerCase().includes(q) ? '' : 'none';
+  });
+}
+
+function updateFileName() {
+  const f = document.getElementById('pdfFile').files[0];
+  document.getElementById('fileName').textContent = f ? f.name : 'Click to select a PDF file';
+}
+
+async function uploadPDF() {
+  const f = document.getElementById('pdfFile').files[0];
+  const status = document.getElementById('uploadStatus');
+  if (!f) { status.textContent = '⚠ Please select a PDF file first.'; status.style.color = '#c62828'; return; }
+
+  const fd = new FormData();
+  fd.append('pdf_file', f);
+
+  status.textContent = '⏳ Uploading…';
+  status.style.color = '#666';
+
+  try {
+    const res = await fetch('/admin/upload_pdf', {method:'POST', body: fd});
+    const data = await res.json();
+    if (data.ok) {
+      document.getElementById('pdfFile').value = '';
+      document.getElementById('fileName').textContent = 'Click to select a PDF file';
+      
+      if (data.job_id) {
+        pollTrainingStatus(data.job_id, data.filename);
+      } else {
+        status.textContent = `✅ "${data.filename}" uploaded successfully! Reload to see it in the list.`;
+        status.style.color = '#2e7d32';
+      }
+    } else {
+      status.textContent = '⚠ ' + (data.error || 'Upload failed');
+      status.style.color = '#c62828';
+    }
+  } catch(e) {
+    status.textContent = '⚠ Network error.';
+    status.style.color = '#c62828';
+  }
+}
+
+async function pollTrainingStatus(jobId, filename) {
+  const status = document.getElementById('uploadStatus');
+  
+  const poll = async () => {
+    try {
+      const res = await fetch(`/admin/training_status/${jobId}`);
+      if (!res.ok) {
+        status.textContent = '⚠ Failed to retrieve training status.';
+        status.style.color = '#c62828';
+        return;
+      }
+      const job = await res.json();
+      
+      if (job.status === 'pending') {
+        status.textContent = `⏳ Upload complete. Training queued...`;
+        status.style.color = '#666';
+        setTimeout(poll, 1500);
+      } else if (job.status === 'extracting_text') {
+        status.textContent = `⏳ Extracting text from "${filename}"...`;
+        status.style.color = '#666';
+        setTimeout(poll, 1500);
+      } else if (job.status === 'ai_training') {
+        status.textContent = `🧠 AI Auto-Training in progress (generating questions & answers from "${filename}")...`;
+        status.style.color = '#c8a227';
+        setTimeout(poll, 1500);
+      } else if (job.status === 'completed') {
+        status.innerHTML = `✅ "${filename}" uploaded and trained successfully!<br>📝 Generated and added <strong>${job.pairs_count} FAQ pairs</strong> to the dataset. <button onclick="location.reload()" style="padding: 2px 8px; font-size: 0.75rem; background: var(--navy); color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 6px;">Reload list</button>`;
+        status.style.color = '#2e7d32';
+        
+        if (typeof loadTextDataset === 'function') {
+          loadTextDataset();
+        }
+      } else if (job.status === 'failed') {
+        status.textContent = `⚠ Training failed: ${job.error || 'Unknown error'}`;
+        status.style.color = '#c62828';
+      }
+    } catch(e) {
+      status.textContent = '⚠ Network error during training status check.';
+      status.style.color = '#c62828';
+    }
+  };
+  
+  setTimeout(poll, 1000);
+}
+
+async function deletePDF(filename, btn) {
+  if (!confirm(`Delete "${filename}"? Students will no longer get answers from it.`)) return;
+  const res = await fetch(`/admin/delete_pdf/${encodeURIComponent(filename)}`, {method:'POST'});
+  const data = await res.json();
+  if (data.ok) {
+    btn.closest('.pdf-item').remove();
+  }
+}
+
+async function checkPDFStatus() {
+  const el = document.getElementById('pdfStats');
+  el.textContent = 'Loading…';
+  const res = await fetch('/admin/pdfs_status');
+  const data = await res.json();
+  let html = '';
+  for (const [name, info] of Object.entries(data)) {
+    html += `<div style="margin-bottom:4px">📄 <strong>${name}</strong> — ${info.words.toLocaleString()} words · ${info.chars.toLocaleString()} chars · <em>${info.source}</em></div>`;
+  }
+  el.innerHTML = html || 'No PDFs loaded.';
+}
+
+function refreshPDFs() {
+  location.reload();
+}
+
+// Text Dataset
+async function loadTextDataset() {
+  const res = await fetch('/admin/get_text_dataset');
+  const data = await res.json();
+  document.getElementById('textDataset').value = data.text || '';
+}
+
+async function saveTextDataset() {
+  const text = document.getElementById('textDataset').value;
+  const res = await fetch('/admin/save_text_dataset', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({text})
+  });
+  const data = await res.json();
+  const status = document.getElementById('datasetStatus');
+  status.textContent = data.ok ? '✓ Saved! (' + data.chars.toLocaleString() + ' chars)' : '✗ Error saving';
+  setTimeout(() => status.textContent = '', 3000);
+}
+
+function clearTextDataset() {
+  if (!confirm('Clear the entire text dataset?')) return;
+  document.getElementById('textDataset').value = '';
+  saveTextDataset();
+}
+
+async function addFaculty() {
+  const name = document.getElementById('facName').value.trim();
+  const username = document.getElementById('facUsername').value.trim();
+  const password = document.getElementById('facPassword').value.trim();
+  const status = document.getElementById('facStatus');
+
+  if (!name || !username || !password) {
+    status.textContent = '⚠ All fields are required.';
+    status.style.color = '#c62828';
+    return;
+  }
+
+  status.textContent = '⏳ Creating account…';
+  status.style.color = '#666';
+
+  try {
+    const res = await fetch('/admin/add_faculty', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({name, username, password})
+    });
+    const data = await res.json();
+    if (res.ok) {
+      status.textContent = '✅ Faculty member added successfully! Reloading...';
+      status.style.color = '#2e7d32';
+      setTimeout(() => location.reload(), 1500);
+    } else {
+      status.textContent = '⚠ ' + (data.error || 'Failed to add faculty');
+      status.style.color = '#c62828';
+    }
+  } catch (e) {
+    status.textContent = '⚠ Network error.';
+    status.style.color = '#c62828';
+  }
+}
+
+async function deleteFaculty(username, btn) {
+  if (!confirm(`Delete faculty member "${username}"?`)) return;
+  try {
+    const res = await fetch(`/admin/delete_faculty/${encodeURIComponent(username)}`, {method: 'POST'});
+    const data = await res.json();
+    if (res.ok) {
+      btn.closest('tr').remove();
+    } else {
+      alert('Error: ' + (data.error || 'Failed to delete faculty'));
+    }
+  } catch (e) {
+    alert('Network error.');
+  }
+}
+
+window.addEventListener('DOMContentLoaded', loadTextDataset);
+</script>
+</body>
+</html>

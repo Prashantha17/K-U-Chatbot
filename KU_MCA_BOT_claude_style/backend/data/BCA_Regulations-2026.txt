@@ -1,0 +1,135 @@
+T.E.H.R.D. Trust®
+KISHKINDA UNIVERSITY
+BALLARI
+Bachelor of Computer Applications
+Regulations R-2026
+3-Year Under Graduate Programme
+Department of Computer Applications
+Version 1.0
+
+Main Campus:
+Mount View Campus, GP No. 735, H. Hosalli Gram Panchayath,
+Near Sindhigeri, off 28 km, Ballari-Siruguppa Road,
+Siruguppa Taluk 583 120, Ballari District, Karnataka, India.
+Tel: 08393-299011
+Website: www.kishkindauniversity.edu.in
+Approved in: 5th Academic council Meeting Dated: 06/06/2026
+Prof. T.N. Nagabhushana, Vice Chancellor
+
+Executive Abstract
+The Academic Regulations 2026(R-2026), Curriculum, and Course Structure of Kishkinda University State Private University are designed in alignment with NEP-2020, emphasizing continuous learning, continuous assessment, and competency-based education.
+Introduces 'T-shaped learning philosophy', balancing breadth (horizontal line) and depth (vertical line) of knowledge.
+Introduces the Pre-Semester Initiative: enabling students to undertake preparatory learning modules before the formal commencement of the first semester.
+Assessment strategy is structured into seven formative assessment stages (T1, T2, T3, T4, T5, T6, and T7).
+
+Salient Features of the Regulation:
+- Multidisciplinary
+- Continuous learning and continuous assessment
+- T-Shaped Learning Philosophy
+- Pre-Semester Initiative
+- Value Addition
+- Honors / Minor
+- Sabbatical Semester Drop option to pursue innovation, incubation, entrepreneurial activities
+- Credit earning by credit transfer
+
+BCA Programme Definitions:
+- "Degree" refers to the BCA Degree Programme.
+- "Course" refers to subjects for which a student earns Credits.
+- "Credit" corresponds to one hour of lecture (L) or two hours of transaction (T)/practices (P) sessions per week.
+- "Continuous Assessment" refers to formative evaluation spread over the entire semester.
+- "Semester" covers Formative and Summative assessment periods, generally spread over twenty weeks.
+- "Pre-Semester" is a short 6-8 week programme before the first semester. Focuses on improving proficiency in English, Mathematics, and IT Tools. No summative assessment, 100% weightage for formative assessment.
+- "Supplementary Examinations" are conducted in the summer semester to clear incomplete (I) grades.
+- "Summer Semester" is a short semester conducted during the semester break. Max 16 credits.
+
+Programme Duration:
+- Regular BCA duration is 3 years (6 semesters).
+- Spill-over period of 3 years is allowed, allowing a maximum duration of 6 years to complete the BCA programme.
+- Candidates failing to complete within 6 years will be considered for an honorable exit.
+
+BCA Degree Credits:
+- Students must earn 120 graduating credits and 8 Compulsory Binary Grade Credits, totaling 128 credits.
+- BCA with Honors Specialization: Requires an additional 12 credits, totaling 120+12+8 credits. Spread over third to sixth semesters.
+- BCA with Minor Specialization: Requires an additional 12 credits.
+- Maximum credit limit per regular semester: 20 credits.
+
+Pre-Semester Courses:
+1. Orientation Session (Induction Program) - 1 Credit (Ability Enhancement)
+2. Foundational Mathematics - 2 Credits (Basic Sciences)
+3. Foundational English (B) - 1 Credit (Binary Graded)
+4. Computing & Life Skills (B) - 1 Credit (Binary Graded)
+5. Universal Human Values (UHV) (B) - 1 Credit (Binary Graded)
+6. Mental Health & Wellbeing (B) - 1 Credit (Binary Graded)
+7. Constitution of India & Professional Ethics - 1 Credit (Binary Graded)
+
+Distribution of Credits (Total 120 Graduating Credits):
+- Core Courses (CC): 42 Credits (35.71%)
+- Ability Enhancement Courses (AEC): 10 Credits (8.57%)
+- Multi-Disciplinary Elective Courses (MDE): 4 Credits (2.86%)
+- Value Added Courses (VAC): 6 Credits (4.29%)
+- Skill Enhancement Courses (SEC): 24 Credits (20.00%)
+- Discipline Specific Electives (DSE): 24 Credits (20.00%)
+- Projects / Internship: 10 Credits (8.57%)
+- Compulsory Binary Graded: 8 Credits
+
+Attendance Requirements:
+- Kishkinda University expects 100% attendance.
+- Minimum required attendance is 75% of the aggregate of all L, T, P sessions conducted in that course.
+- Condonation up to 10% (i.e. minimum 65% attendance) is allowed on medical grounds, sports, placement activities.
+- Attendance below 75% (or 65% if condoned) results in an "R-Grade" (Repeater Grade). The student must re-register for the course in the summer semester or next regular semester.
+
+Marks Distribution:
+- Formative Assessment (FA): 70% (70 Marks)
+- Summative Assessment (SA): 30% (30 Marks)
+- Total: 100 Marks.
+
+Formative Assessment (FA) Categories (Total 140 Marks scaled to 70 Marks):
+- FA-1: Group-Wise Continuous Assessment (T1-T5, 100 Marks)
+- FA-2: Regularity / Attendance-Based Assessment (10 Marks)
+- FA-3: Internal Assessments IA-1 and IA-2 (30 Marks each, total 60 Marks scaled to 30)
+
+FA-1 Group-Wise Assessment per Module (20 Marks total):
+- Group Report: 6 Marks
+- Individual Presentation: 7 Marks
+- Individual Discussion / Viva Voce: 7 Marks
+
+Assessment Timeline:
+- Weeks 1-4: Week 3: T1 (Module 1, 20 marks); Week 4: Finalize T1
+- Weeks 5-7: Week 6: T2 (Module 2, 20 marks); Week 7: Finalize T2 + IA-1 (T6, 30 marks)
+- Weeks 8-10: Week 9: T3 (Module 3, 20 marks); Week 10: Finalize T3
+- Weeks 11-13: Week 12: T4 (Module 4, 20 marks); Week 13: Finalize T4
+- Weeks 14-16: Week 14: IA-2 (T7, 30 marks); Week 15: T5 (Module 5, 20 marks); Week 16: Final compilation
+
+Qualifying Criteria (Table 6):
+- Success requires a minimum grade of 5.0 on a 10-point scale (50 out of 100 marks total).
+- Attendance: Must be >= 75%, else R (Repeat) Grade.
+- Formative Assessment (FA): Must secure minimum 50% i.e. 35 marks out of 70, else R (Repeat) Grade.
+- Summative Assessment (SA): Must secure minimum 40% i.e. 12 marks out of 30, else I (Incomplete) Grade.
+- Total Marks: Must secure minimum 50% (50 out of 100), else R or I Grade.
+
+Grading System (Bilateral Relative Grading):
+- TS >= 95.00: Grade O (GP 10.0)
+- 90.00 <= TS < 95.00: Grade S (GP 9.5)
+- 85.00 <= TS < 90.00: Grade A++ (GP 9.0)
+- 80.00 <= TS < 85.00: Grade A+ (GP 8.5)
+- 75.00 <= TS < 80.00: Grade A (GP 8.0)
+- 70.00 <= TS < 75.00: Grade B++ (GP 7.5)
+- 65.00 <= TS < 70.00: Grade B+ (GP 7.0)
+- 60.00 <= TS < 65.00: Grade B (GP 6.5)
+- 55.00 <= TS < 60.00: Grade C+ (GP 6.0)
+- 50.00 <= TS < 55.00: Grade C (GP 5.5)
+- *47.00 <= TS < 50.00: Grade D (GP 5.0)
+
+Bilateral Relative Grading Formula:
+Scaled Marks = a + ((b-a) * (marks - min) / (max - min))
+Where 'a' is the lower threshold (>35) and 'b' is the upper threshold (below the highest scorer's marks).
+
+Binary Graded Courses:
+Courses such as Orientation Session, Constitution of India, Self-empowerment & Gender Sensitization, Physical Fitness, Sports & Games, Life Skills, Indian Culture & Heritage, Gerontology, Fix-It Yourself, Stories of Indian Independence, NCC/NSS/SAC.
+Offered during first four semesters. Outcomes are Pass or R-grade. Pass requires 75% attendance and a minimum 50% score. No summative assessment.
+
+Award of Class (CGPA based):
+- 8.0 and above: First Class with Distinction
+- 6.5 and above but less than 8.0: First Class
+- 6.0 and above but less than 6.5: Second Class
+- 5.0 and above but less than 6.0: Pass Class

@@ -1,0 +1,2043 @@
+0  KISHKINDA  UNIVERSITY  
+ 
+(State  Private  University  Established Under  Karnataka  State Act  No. 20 of 2023)  
+ 
+ 
+ 
+ 
+ 
+ 
+Advancing  Knowledge  Transforming  Lives  
+ 
+ 
+FACULTY  OF ENGINEERING & TECHNOLOGY  
+ 
+ 
+ 
+SCHEME & SYLLABUS OF V and VI SEMESTER  
+THE DEGREE OF BACHELOR OF COMPUTER APPLICATION S (BCA)  
+Under Outcome Based Education (OBE) & Choice -Based Credit System (CBCS) Scheme  
+Effective from the academic year 2023 -24
+
+1  BACHELOR OF COMPUTER APPLICATIONS (BCA)  
+ 
+Vision:  
+To be a leading source for globally competent professionals through strong teaching, 
+research and collaboration with industry and society  
+Mission:  
+ 1.  To impart technical knowledge through innovative teaching and practical 
+applications.  
+ 
+2.  To adopt dynamic needs of industry through continuous curriculum development.  
+ 
+3.  To produce competent graduates with professional ethics and life skills.  
+ 
+Program Educational Objectives  
+PEO 1: The graduates are expected to work on cutting edge technologies in the IT Industry.  
+ 
+PEO 2:  The graduates are expected to acquire leadership skills.  
+ 
+PEO 3:  The graduates acquire fundamental knowledge to take up higher educati on. 
+ 
+Program Outcomes (P Os) 
+ 
+PO1:  Engineering Knowledge:  Apply principles of mathematics, natural sciences, computing, engineering 
+fundamentals, and specialized engineering knowledge to develop solutions for complex engineering problems.  
+PO2: Problem Analysis:   Identify, formulate, and analyse complex engineering problems by reviewing 
+research literature and drawing well -founded conclusions, while considering sustainable development.  
+PO3: Design/Development of Solutions:  Design innovative solutions for  complex engineering 
+problems and develop systems, components, or processes that address identified needs, considering 
+public health and safety, whole -life cost, net -zero carbon goals, culture, society, and environmental 
+impact.  
+PO4: Conduct Investigations  of Complex Problems:  Utilize research -based knowledge to investigate 
+complex engineering problems, incorporating experiment design, modelling, data analysis, and 
+interpretation to derive valid conclusions.  
+PO5:  Engineering Tool Usage:  Develop, select, and  apply appropriate techniques, resources, and 
+modern engineering and IT tools, including prediction and modelling, while recognizing their 
+limitations in solving complex engineering problems.  
+2  PO6: The Engineer and the World:  Assess and evaluate societal an d environmental factors when 
+addressing complex engineering problems, considering their impact on sustainability in relation to the 
+economy, health, safety, legal frameworks, culture, and the environment.  
+PO7 : Ethics : Uphold ethical principles, demonstrate  commitment to professional integrity, respect 
+human values, and promote diversity and inclusion while adhering to national and international laws.  
+PO8 : Individual and Team Collaboration:  Work effectively both independently and as a member or 
+leader in div erse, multidisciplinary teams.  
+PO9 : Communication:  Communicate clearly and inclusively within the engineering community and 
+society, demonstrating the ability to write effective reports, develop design documentation, and deliver 
+impactful presentations whi le considering cultural, language, and learning differences.  
+PO10 : Project Management and Finance:  Apply engineering management principles and economic 
+decision -making to one’s work, effectively managing projects and contributing as both a team 
+member and leader in multidisciplinary environments.  
+PO11 : Life-Long Learning:  Acknowledge the importance of continuous learning and cultivate the 
+skills necessary for:  
+i)   Independent and sustained self -improvement,  
+ii) Adaptability  to evolving and emerging technol ogies, and  
+iii) Critical thinking in the broader landscape of technological advancements.  
+ 
+Program Specific Outcomes (PSOs)  
+PSO 1:  
+Apply the concepts of Data Structures and programming in the Design and Development of 
+Software products.  
+ 
+PSO 2:  
+Apply the concepts of Web technologies, Databases and AI to build Software Systems.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3  DEPARTMENT  OF BACHELOR  OF COMPUTER APPLICATIONS  
+Distribution  of Courses  in Undergraduate Program  V Semester  as per Choice  Based  Credit System  (CBCS)  Proposed  for UG (BCA)  Programs  
+ 
+                               THIRD  YEAR ; Semester: V    
+credits: 24  
+Objective:  Foundation,  Understanding,  Exploration  & Ability  to solve  well defined  problems  
+ 
+Course  
+Code   
+Title  of the Course   
+Marks  Teaching  
+Hours/  week   
+ 
+Credit  Duration  
+of exams  
+(Hours)  
+CIE SEE  Total  L T P  
+23BCL 510 Design & Analysis of Algorithms  50 50 100 4 0 0 4 3 
+23BCP 520 Design & Analysis of Algorithms  Lab 25 25 50 0 0 4 2 2 
+23BCL 530 Statistical Computing and R 
+Programming  50 50 100 4 0 0 4 3 
+23BCP 540 R Programming Lab  25 25 50 0 0 4 2 2 
+23BCL 550 Software Engineering  50 50 100 4 0 0 4 3 
+23BCL 54X Elective –I  (GROUP -A) 50 50 100 2 0 2 3 3 
+23BCL 55X Elective –II (GROUP -B) 50 50 100 2 0 2 3 3 
+23MP W56 0 Major Project Phase -1 50 50 100 - - 4 2 3 
+ Total Marks  700    24  
+ 
+ 
+Professional Electives  GROUP -A 
+ 
+COURSE CODE  
+Under  
+23BCA54X  Title  of the Course  
+23BC L541 Deep Learning  
+ 23BCL 542  Data warehousing and Data mining  
+23BCL 543 Introduction to Cloud Computing  
+  
+ 
+Professional Electives  GROUP -B 
+ 
+COURSE CODE  
+Under  
+23BCA55X  Title  of the Course  
+23BC L551  Learning from data  
+ 23BCL 552   Big Data Analytics  
+23BCL 553  Cloud Networking  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4   
+ 
+DEPARTMENT  OF BACHELOR  OF COMPUTER APPLICATIONS  
+Distribution  of Courses  in Undergraduate Program  V Semester  as per Choice  Based  Credit System  (CBCS)  Proposed  for UG (BCA)  Programs  
+ 
+                           THIRD  YEAR;  Semester: V I  
+credits: 24  
+Objective:  Foundation,  Understanding,  Exploration  & Ability  to solve  well defined  problems  
+ 
+Course  
+Code   
+Title  of the Course   
+Marks  Teaching  
+Hours/  week   
+ 
+Credit  Duration  
+of exams  
+(Hours)  
+CIE SEE  Total  L T P  
+23BCL 610 Web Content Management  50 50 100 4 0 0 4 3 
+23BCL 620 Fundamentals of Data Science  50 50 100 4 0 0 4 3 
+23OEC 630 Open Elective  50 50 100 3 0 0 3 3 
+23BCI640  Internship  50 50 100 0 0 8 3 3 
+23BCL 65X Elective –III  (GROUP -A) 50 50 100 3 0 0 3 3 
+23BCL 66X Elective –IV (GROUP -B) 50 50 100 3 0 0 3 3 
+23MP W67 0 Major Project Phase -2 100 100 200 - - 8 4 3 
+ Total Marks  700    24  
+ 
+ 
+Professional Electives  GROUP -A 
+ 
+COURSE CODE  Title  of the Course  
+23BC L651 Natural Language Processing  
+ 23BCL 652  Business Intelligence  
+23BCL 653 Data Management in Cloud  
+ 
+ 
+Professional Electives  GROUP -B 
+ 
+COURSE CODE  Title  of the Course  
+23BCL 661  Generative AI  
+ 23BCL 662  Predictive Analytics  
+23BCL 663 DevOps  
+ 
+ 
+ 
+ 
+5  The Common guidelines for all the Professional Course, Professional Electives 
+(Rubric for CIE and SEE): Scheme of Continuous Internal Evaluation 
+(CIE): 10 + 10 + 30 = 50  
+QUIZZES: Quizzes will be conducted in online/offline mode. Two quizzes 
+will be conducted & Each Quiz will be evaluated for 10 Marks. The average 
+of two quizzes will be the Final Quiz marks.   
+EXPERIENTIAL LEARNING: Students will be evaluated for their 
+creativity and practical implementation of the problem. Case study -based 
+teaching learning and Program specific requirements (10), 
+Assignments/Seminar/Presentation/Demonstration/Case Studies (10 ) 
+adding up to 20 marks. Final EL marks will be reduced to 10 Marks.  
+TESTS: Students will be evaluated in test, descriptive questions with 
+different complexity levels  
+(Revised Bloom’s Taxonomy Levels: Remembering, Understanding, 
+Applying, Analyzing, Eval uating, and Creating). THREE tests will be 
+conducted. Each test will be evaluated for 30 Marks.  
+Scheme of Semester End Examination (SEE) for 50 marks:  
+The question paper will have FIVE full questions with internal choice from 
+each MODULE. Each question w ill carry 10 marks. Student will have to 
+answer one full question from each MODULE.  
+Rubric  for CIE & SEE  Theory  courses  
+RUBRIC  for CIE RUBRIC  for SEE 
+SL.NO.  Contents  Marks  SL.N
+O. Contents  Marks  
+1 QUIZZES – Q1 & Q2 
+(Average  of TWO 
+Quizzes)  10 Every  MODULE  consists  of TWO  questions  of 20 Marks  each.  
+Answer  FIVE  full questions  selecting  ONE  from  each MODULE  
+[MODULE  1 to 5] 
+2 Experiential  
+Learning  – EL1 & 
+EL2 10 1 & 2 MODULE  1:Question  1 
+or 2 20 
+3 & 4 MODULE  2:Question  3 
+or 4 20 
+3 TESTS  – T1,T2,  & T3 
+(Average of Best 
+Two will be  
+considered  for the 
+Final Marks)  30 5 & 6 MODULE  3:Question  5 
+or 6 20 
+7 & 8 MODULE  4:Question  7 
+or 8 20 
+9 & 10 MODULE  5:Question  9 
+Or 10  20 
+ Ttal  
+ Total  50 
+ 
+ 
+ 
+ 
+6  BCA - Semester:  V 
+Course  Title: Design and Analysis of  Algorithm  
+Course  Code:  23BC L510 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Theory  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 4:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  4 
+ 
+ 
+Module  - 1 10 Hours  
+Introduction: What is an Algorithm? Fundamentals of Algorithmic problem solving, Fundamentals of the 
+Analysis of Algorithm Efficiency, Analysis Framework, Measuring the input size, Units for measuring 
+Running time, Orders of Growth, Worst -case, Best -case a nd Average -case efficiencies.  
+Module  - 2 10 Hours  
+Asymptotic Notations and Basic Efficiency classes, Informal Introduction, O -notation, Ω -notation,  
+θ-notation, mathematical analysis of non -recursive algorithms, mathematical analysis of recursive 
+algorithms.  
+Module  - 3 10 Hours  
+Brute Force & Exhaustive Search: Introduction to Brute Force approach, Selection Sort and Bubble Sort, 
+Sequential search, Exhaustive SearchTravelling  Salesman Problem and Knapsack Problem, Depth First 
+Search, Breadth First Search  
+Module  - 4 10 Hours  
+Decrease -and-Conquer: Introduction, Insertion Sort, Topological Sorting Divide -and-Conquer: Introduction, 
+Merge Sort, Quick Sort, Binary Search, Binary Tree traversals and related properties  
+Module  - 5 10 Hours  
+Greedy Technique: Introduction, Prim’s Algorithm, Kruskal’s Algorithm, Dijkstra’s Algorithm, Lower -
+Bound Arguments, Decision Trees, P Problems, NP Problems, NP - Complete Problems, Challenges of 
+Numerical Algorithms.  
+ 
+ 
+Course  outcome  (Course  Skill Set)  
+At the  end of  the course  the student will be able to:  
+CO1   Understand the fundamental concepts of algorithms and their complexity, including time and space 
+complexity, worst -case and average -case analysis, and Big -O notation. BL  
+CO2  Design algorithms for solving various types of problems, such as Sorting, Searching, Graph 
+traversal, Decrease -and-Conquer, Divide -and-Conquer and Greedy Techniques. BL (L1, L2, L3).  
+CO3  Analyze and compare the time and space complexity of algorithms with other algorithmic 
+techniques. BL (L1, L2,L3,L4)  
+CO4  Evaluate the perform ance of Sorting, Searching, Graph traversal, Decrease -andConquer, Divide -and-
+Conquer and Greedy Techniques using empirical testing and benchmarking, and identify their 
+limitations and potential improvements. BL (L1, L2, L3, L4).  
+CO5  Apply various algorithm design to real -world problems and evaluate their effectiveness and 
+efficiency in solving them. BL (L1, L2, L3). Note: Blooms Level (BL): L1=Remember, 
+L2=Understand, L3=Apply, L4=Analyze, L5= Evaluate, L6= Create.  
+ 
+7  Suggested  Learning  Resources:  
+1.Introduction to the Design and Analysis of Algorithms, Anany Levitin:  2nd Edition, 2009, Pears n. 
+2. Computer Algorithms/C++, Ellis Horowitz, Satraj Sahni and Rajasekaran, 2nd Edition,2014, 
+Universities Press.  
+3. Introduction to Algorithms, Thomas H. Cormen, Charles E. Leiserson, Ronal L. Rivest,  Clifford 
+Stein, 3rd Edition, PHI.  
+4. Design and Analysis of Algorithms, S. Sridhar, Oxford (Higher Education).  
+ 
+Weblinks and Video Lectures (e -Resources) 
+http://elearning.vtu.ac.in/econtent/courses/video/CSE/06CS43.html . 
+https://nptel.ac.in/courses/106/101/106101060/   
+http://elearning.vtu.ac.in/econtent/courses/video/FEP/ADA.html   
+http://cse01 -iiith.vlabs.ac.in/  
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  1 2 2 3 3 
+PO2  - 1 2 2 3 
+PO3  - 2 3 3 3 
+PO4  - 1 1 2 2 
+PO5  - - - - - 
+PO6  - - 2 2 3 
+PO7  - - - - - 
+PO8  - - - - - 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - - - - 2 
+PSO 1 1 2 2 3 3 
+PSO 2   2 2 3 
+Note:  Mapping  correlation  levels:  1: Low  2: Medium  3: High  
+8  BCA - Semester: V 
+Course  Title: Design and Analysis of Algorithm Lab  
+Course  Code:  23BCP 520 CIE Marks  25 
+Course  Type  
+(Theory  / Practical  / Integrated)  Practical  SEE Marks  25 
+Total Marks  50 
+Teaching  Hours/Week  (L:T:P:  S) 0:0:4:0  Exam  Hours  2 Hours  
+Total  Hours  of Pedagogy  40 Credits  2 
+ 
+Course  Outcomes  (CO’s): At the end  of the course  the student  will be able  to: 
+ 
+CO1  Implementation of algorithms and their complexity, including time and space complexity, worst -case 
+and average -case analysis, and Big -O notation.  
+CO2  Design algorithms for solving various types of problems, such as Sorting, Searching, Graph 
+traversal, Decrease -and-Conquer, Divide -and-Conquer and Greedy Techniques  
+CO3  compare the  time and space complexity of algorithms with other algorithmic techniques  
+CO4  Evaluate the performance of Sorting, Searching, Graph traversal, Decrease -and Conquer, Divide -
+and-Conquer and Greedy Techniques using empirical testing.  
+CO5  design algorithms to real -world problems and evaluate their effectiveness and efficiency in solving 
+them 
+ 
+Evaluation  Scheme  for Lab Examination  
+Assessment  Criteria  Marks  
+Program - 1 from  Part A Write -up 05 
+ Execution  05 
+Program  -2 from  Part B Write -up 05 
+ Execution  05 
+Viva  Voice  05 
+Total  25 
+ 
+ 
+Part  A: 
+1. Write a program to sort a list of N elements using Selection Sort Technique.  
+2. Write a program to perform Travelling Salesman Problem  
+3. Write program to implement Dynamic Programming algorithm for the 0/1  Knapsack problem.  
+4. Write a program to perform Knapsack Problem using Greedy Solution  
+5. Write program to implement the DFS and BFS algorithm for a graph.  
+6. Write a program to find minimum and maximum value in an array using divide and  conquer.  
+7. Write a test program to implement Divide and Conquer Strategy. Ex: Quick sort  algorithm for 
+sorting list of integers in ascending order.  
+8. Write a program to implement Merge sort algorithm for sorting a list of integers in  ascending order.  
+9. Sort a given set of n int eger elements using Merge Sort method and compute its  time complexity. 
+Run the program for varied values of n> 5000, and record the time  taken to sort.  
+10. Sort a given set of n integer elements using Quick Sort method and compute its time  complexity. 
+Run the program for varied values of n> 5000 and record the time taken  to sort  
+ 
+ 
+ 
+ 
+9   
+ 
+Part -B 
+ 
+1. Write C program that accepts the vertices and edges for a graph and stores it as an adjacency 
+matrix.  
+2. Implement function to print In -Degree, Out -Degree and to display that adjacency matrix.  
+3. Write program to implement backtracking algorithm for solving problems like N queens.  
+4. Write a program to implement the backtracking algorithm for the sum of subsets problem  
+5. Write program to implement greedy algorithm for job sequenci ng with deadlines.  
+6.  Write program to implement Dynamic Programming algorithm for the Optimal Binary Search 
+Tree Problem.  
+7.  Write a program that implements Prim’s algorithm to generate minimum cost spanning Tree.  
+8.  Write a program that implements Kruskal’s al gorithm to generate minimum cost spanning 
+tree. 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  1 2 2 3 3 
+PO2  - 1 2 2 3 
+PO3  - 2 3 3 3 
+PO4  - 1 1 2 2 
+PO5  - - - - - 
+PO6  - - 2 2 3 
+PO7  - - - - - 
+PO8  - - - - - 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - - - - 2 
+PSO1  1 2 2 3 3 
+PSO2    2 2 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+10  BCA - Semester: V  
+Course  Title: Statistical Computing & R Programming  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Module  - 1 10 Hours  
+Introduction of the language, numeric, arithmetic, assignment, and vectors, Matrices and Arrays, Non -
+numeric Value s, Lists and Data Frames,  Basic Plotting  
+Module  - 2 10 Hours  
+Reading and writing files, Programming, Calling Functions, Conditions and Loops, stacking statements, 
+coding loops, Writing Functions, Exceptions, Timings, and Visibility  
+Module  - 3 10 Hours  
+Statistics And Probability, basic data visualization, probability, common probability distributions: common 
+probability mass functions, bernoulli, binomial, poisson  distributions, common probability density functions, 
+uniform, normal, student’s t -distribution  
+Module  - 4 10 Hours  
+Statistical testing and modelling, sampling distributions, hypothesis testing, components of hypothesis test, 
+testing means, testing proportions, testing categorical variables, errors and power, Analysis of variance  
+Module  - 5 10 Hours  
+Simple linear regression, multiple linear regression, linear model selection and diagnostics. Advanced 
+graphics: plot customization, plotting regions and margins, point and click coordinate interaction, 
+customizing traditional R plots, specialized text and label notation. Defining colors and plotting in higher 
+dimensions, representing and using color, 3D scatter plots  Course  Code:  23BCL 530 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Theory  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 4:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  4 
+ 
+11  Course  Outcome  (Course  Skill  Set) 
+At the  end of  the course  the student will be able to:  
+CO1  Explore fundamentals of statist ical analysis in R environment.  
+CO2  Describe key terminologies, concepts and techniques employed in Statistical  
+Analysis.  
+CO3  Define Calculate, Implement Probability and Probability Distributions to solve a  wide 
+variety of problems.  
+CO4  Conduct and interpret a variety of Hypothesis Tests to aid Decision Making.  
+CO5  Understand, Analyze, and Interpret Correlation Probability and Regression to  
+analyze the underlying relationshi ps between different variables.  
+ 
+ 
+Text  Book:  
+1. Tilman M. Davies, “The book of R: A first course in programming and statistics”, San Francisco, 
+2016.  
+2. Vishwas R. Pawgi, “Statistical computing using R software”, Nirali prakashan publisher, e1 edition, 
+2022. 
+ 
+Web  Links  and e-Resources:  
+ https://onlinecourses.nptel.ac.in/noc19_ma33/preview  
+https://www.geeksforgeeks.org/r -tutorial/  
+https://www.tutorialspoint.com/r/index.htm  
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+12  BCA - Semester: V 
+Course  Title: R Programming  Lab 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Outcomes  (CO’s):  
+At the  end of  the course  the student will be able to:  
+CO1  Explore fundamentals of statistical analysis in R environment  
+CO2  Describe key terminologies, concepts and techniques employed in Statistical Analysis  
+CO3  Implement Probability and Probability Distributions to solve a wide variety of problems  
+CO4  Conduct and interpret a variety of Hypothesis Tests to aid Decision Making  
+CO5  Analyze, and Interpret Correlation Probability and Regression to analyze the underlying 
+relationships between different variables  
+ 
+Evaluation  Scheme  for Lab Examination  
+Assessment  Criteria  Marks  
+Program - 1 from  Part A Write  Up 05 
+ Execution  05 
+Program  -2 from  Part B Write  Up 05 
+ Execution  05 
+Viva  Voice  05 
+Total  25 
+Practicals:  
+1. Write an R program for different types of data structures in R.  
+2. Write an R program that includes variables, constants, data types.  
+3. Write an R program that include different operators, control structures,  default values for 
+arguments, returning complex objects.  
+4. Write an R program for quick sort implementation, binary search tree.  
+5. Write an R program for calculating cumulative sums and products minima  maxima and calculus.  
+6. Write an R program for finding stationary distribution of markanov chains.  
+7. Write an R program that includes linear algebra operations on vectors and  matrices.  
+8. Write a R program for any visual representation of an object with creating gra phs using graphic 
+functions: Plot(), Hist(), Linechart(), Pie(), Boxplot(), Scatter , plots().  
+9. Write an R program for with any dataset containing data frame objects, indexing  and subsetting 
+data frames and employ manipulating and analyzing data.  
+10. Writ e a program to create any application of Linear Regression in  multivariate context for 
+predictive purpose.  Course  Code:  23BCP 540 CIE Marks  25 
+Course  Type  
+(Theory  / Practical  / Integrated)  Practical  SEE Marks  25 
+Total  Marks  50 
+Teaching  Hours/Week  (L:T:P:  S) 0:0:4:0  Exam  Hours  2 Hours  
+Total  Hours  of Pedagogy  40 Credits  2 
+       
+13   
+ 
+ 
+PO & CO Mapping:  
+ 
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+14  BCA - Semester: V  
+Course  Title:  Software Engineering  
+Course  Code:  23BCL550  CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Theory  SEE Marks  50 
+Total Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 4:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  4 
+ 
+Module  - 1 10 Hours  
+OVERVIEW: Introduction, Software engineering ethics, Software process models, Process activities, 
+Coping with change, Agile software development: Agile methods, Plan - driven and agile development  
+Module  - 2 10 Hours  
+REQUIREMENTS ENGINEERING: Functional and non -functional requirements, Software requirements 
+document, Requirement’s specification, Requirements engineering processes, Requirement’s elicitation 
+and analysis, Requirement’s validation, Requirements management.  
+Module  - 3 10 Hours  
+SYSTEM MODELING: Context models, Interaction models - Use case modeling, Sequence diagrams, 
+Structural models - Class diagrams, Generalization, Aggregation, Behavioral models -Data -driven 
+modeling, Event -driven modeling; Model -driven engineering  
+Module  - 4 10 Hours  
+ARCHITECTURALDESIGN: Architectural design decisions, Architectural views, Architectural patterns - 
+Layered architecture, Repository architecture, Client –server architecture Pipe and filter architecture. 
+DESIGN AND IMPLEMENTATION: Object -oriented design us ing the UML - System context and 
+interactions, Architectural design, Object class identification, Design models, Interface specification, 
+Design patterns, Implementation issues  
+Module  - 5 10 Hours  
+SOFTWARE TESTING: Development testing -Unit testing, Choosing unit test cases, Component 
+testing, System testing. Test -driven development, Release testing, User testing -Alpha, Beta, 
+Acceptance testing.  
+ 
+Course  Outcome  (Course  Skill  Set):  At the  end of  the course, the  student  will be  able to: 
+CO1  . How to apply the software engineering lifecycle by demonstrating competence  In communication, 
+planning, analysis, design , construction, and deployment.  
+CO2  An ability to work in one or more significant application domains  
+CO3  Work as an individual and as part of a multidisciplinary team to develop and  
+Deliver  quality software.  
+CO4  Demonstrate an understanding of and apply current theories, models, and techniques that provide a 
+basis for the software lifecycle.  
+CO5  Demonstrate an ability to use the techniques and tools necessary for Engineering practice.  
+References:  
+1. Ian Somerville, “SoftwareEngin xeering”8thEdition, Pearson Education, 2009.  
+2. Waman S Jawadekar, “Software Engineering Principles and Practice”, Tata McGraw  Hill, 
+2004.  
+3. Roger S. Pressman, “A Practitio ners Approach”, 7th Edition, McGraw -Hill, 2007.  
+4. P Jalote, “An Integrated Approach to software Engineering”, Narosa Publication  
+ 
+ 
+ 
+15  Web  Links  and e-Resources:  
+https://onlinecourses.nptel.ac.in/noc24_cs119/preview  
+https://archive.nptel.ac.in/courses/106/105/106105182/  
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  2 2 3 2 3 
+PO2 2 1 3 2 3 
+PO3 - 1 1 2 2 
+PO4 1 1 2 - 1 
+PO5 1 2 1 2 2 
+PO6 - - - - - 
+PO7 - - - - - 
+PO8 1 1 1 1 1 
+PO9 - - - - - 
+PO10  1 1 2 2 3 
+PO11  - 1 1 2 2 
+PSO1  1 1 2 2 3 
+PSO2  1 2 2 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+16  BCA - Semester: V   
+Professional Electives Group -A 
+Course  Title: Deep Learning  
+Course  Code:  23BCL 541 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 2:0:2 :0 Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Pre-requisites:  
+? Knowledge  of a machine  learning model  for simulation  and analysis . 
+ 
+Course  objectives:  
+1. Understand neural networks and deep learning concepts.  
+2. Gain hands -on knowledge of neural network architectures and deep learning techniques.  
+3. Explore and tune parameters for deep learning models.  
+4. Learn optimization strategies for training deep m odels.  
+5. Apply deep learning to practical problems like vision, NLP, and speech.  
+Module  – 1 10 Hours  
+Machine Learning Basics:  Learning Algorithms, Capacity, Over fitting and Under fitting, Hyper 
+parameters and Validation Sets, Estimator, Maximum Likelihood Estimation,  Supervised Learning 
+Algorithms, Unsupervised Learning Algorithms . 
+ 
+Module  - 2 10 Hours  
+Deep Feed forward Netwo rks: Gradient -Based Learning, Hidden Units, Architecture Design, Back 
+Propagation. Regularization: Parameter Norm Penalties, Norm Penalties as Constrained Optimization, 
+Regularization and Under -Constrained Problems, Dataset Augmentation.  
+ 
+Module  – 3 10 Hours 
+Optimization for Training Deep Models:  How Learning Differs from Pure Optimization, Challenges in 
+Neural Network Optimization, Basic Algorithms. Parameter Initialization Strategies, Algorithms with 
+Adaptive Learning Rates.  
+ 
+Module  – 4 10 Hours  
+Convolutional Networks:  The Convolution Operation, Motivation, Pooling, Convolution and Pooling as 
+an Infinitely Strong Prior, Variants of the Basic Convolution Function, Structured Outputs, Data Types, 
+Efficient Convolution Algorithms.  
+ 
+Module  – 5 10 Hours  
+Sequence Modelling:  Recurrent and Recursive Nets: Unfolding Computational Graphs, Recurrent Neural 
+Networks, Bidirectional RNNs, Encoder -Decoder Sequence -to-Sequence Architectures, Deep Recurrent 
+Networks, Recursive Neural Networks.  
+17  Course  Outcomes:  
+At the  end of  the course  the student will be able to:  
+1. Explain neural networks and deep learning fundamentals.  
+2. Implement and configure neural network architectures effectively.  
+3. Optimize deep learning models using various strategies.  
+4. Apply sequence modelling techniques such as RNNs and LSTMs.  
+5. Evaluate and apply deep learning in real -world applications.  
+ 
+Suggested  Learning  Resources:  
+1. Deep Learning, Lan Good fellow and  Yoshua Bengio, MITPress  
+2. Neural Networks: Asystematic Introduction,RaúlRojas,1996.  
+3. Pattern Recognition and machine Learning, Chirstopher Bishop,2007.  
+ 
+Web resources:  
+https://onlinecourses.nptel.ac.in/noc24_ee04/preview  
+https://archive.nptel.ac.in/courses/106/106/106106184/  
+https:// onlinecourses.nptel.ac.in/noc23_ee87/preview  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  1 2 2 2 3 
+PO2  2 2 2 - 2 
+PO3  - 1 2 1 3 
+PO4  - 1 2 2 3 
+PO5  1 1 2 3 3 
+PO6  - - - - - 
+PO7  - - - - - 
+PO8  - - 2 2 2 
+PO9  - - - - - 
+PO10  - - - - 2 
+PO11  1 1 2 2 2 
+PSO1  1 1 2 2 3 
+PSO2  1 2 2 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+18  BCA - Semester: V   
+Professional Electives Group -A 
+Course  Title: Data warehousing and Data mining  
+Course  Code:  23BCL 542 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 2:0:2:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+Course Objectives  
+1. Introduction to general issues of Data Warehouse and Data Mining.   
+2. Understanding of the different architectures and mining techniques   
+3. The role and functions of Data Warehouse and Data Mining   
+4. Explain the stages and process different data mi ning techniques.   
+5. Learn mining and warehouse techniques through the use of different tools.  
+ 
+Module  - 1 10 Hours  
+Data Warehouse: Introduction to Data Ware House, Differences between operational data base systems and  
+data Ware House, Data Ware House characteristics, Data Ware House Architecture and its components,  
+Extraction Transformation -Loading, Logical (Multi - Dimensional), Data Modeling, Schema Design, star and 
+snow -Flake Schema, Fact Constellation, Fact Table, F ully Addictive, Semi -Addictive, Non -Addictive  
+Measures; Fact Less -Facts, Dimension Table characteristics; Fact -Less-Facts, Dimension Table  
+Characteristics; OLAP cube, OLAP Operations, OLAP Server Architecture -ROLAP, MOLAP and HOLAP.  
+Module  - 2 10 Hours  
+ Introduction to Data Mining: Introduction, what is Data Mining, Definition, KDD, Challenges, Data Mining 
+Tasks, Data Preprocessing - Data Cleaning, Missing Data, Dimensionality Reduction, Feature Subset 
+Selection, Discretization and Binarization, Data Tra nsformation; Measures of similarity and Dissimilarity 
+Basics.  
+Module  - 3 10 Hours  
+Association Analysis: Association Analysis: Problem Definition, Frequent Item set Generation, Rule 
+generation. Alternative Methods for Generating Frequent Item sets, FPGrowth Algorithm, Evaluation of 
+Association Patterns.  
+Module  - 4 10 Hours  
+Classification: Decision Trees Induction, Method for Comparing Classifiers, Rule Based Classifiers, 
+Nearest Neighbor Classifiers, Bayesian Classifiers.  
+Module  - 5 10 Hours  
+Clustering Analysis: Overview, K -Means, Agglomerative Hierarchical Clustering, DBSCAN, Cluster 
+Evaluation, Density -Based Clustering, Graph -Based Clustering, Scalable Clustering Algorithms.  
+ 
+ 
+ 
+19  Course Outcomes:  
+At the end of the course the student will be able to:  
+1 Explain data warehousing architectures and tools for strategic decision -making.  
+2 Apply the KDD process to find patterns in data warehouses.  
+3 Analyze patterns discovered through association rule m ining.  
+4 Evaluate patterns for predictions and classification from large datasets.  
+5 Design and select suitable methods for data mining and analysis.  
+ 
+Text Books:  
+1 Introduction to Data Mining, Pang -Ning Tan, Vipin Kumar, Michael Steinbanch , Pearson 
+Education.   
+2 Data Mining -Concepts and Techniques - Jiawei Han, Micheline Kamber, Morgan Kaufmann 
+Publishers, Elsevier, 2 Edition, 2006.   
+Reference Books:  
+1. Data Mining Techniques, Arun K Pujari, 3rd Edition, Universities Press.   
+2. Data Ware Housing Fundamentals, Pualraj Ponnaiah, Wiley Student Edition.   
+3. The Data Ware House Life Cycle Toolkit - Ralph Kimball, Wiley Student Edition.   
+4. Data Mining, Vikaram Pudi, P Radha Krishna, Oxford University  
+ 
+Web resources:  
+https://onlinecourses.nptel.ac.in/noc21_cs06/preview  
+https://archive.nptel.ac.in/courses/106/105/106105174/  
+ 
+ 
+PO & CO Mapping:  
+ CO1 CO2  CO3  CO4  CO5  
+PO 1  1 1 1 2 2 
+PO2  1 1 2 2 3 
+PO3  1 1 2 1 2 
+PO4  1 1 1 2 3 
+PO5  - 1 1 2 3 
+PO6  - - - - - 
+PO7  - - - - - 
+PO8  - - 1 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 1 2 2 
+PSO1  1 1 2 1 3 
+PSO2  - 1 1 2 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+20  BCA - Semester: V   
+Professional Electives Group -A 
+Course  Title: Introduction to Cloud Computing  
+Course  Code:  23BC L543 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 2:0:2:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+Course Objectives  
+1. To introduce the fundamentals of cloud computing, including its definition, characteristics, 
+service models and deployment models.  
+2. To understand the structural components and operational framework of cloud computing systems.  
+3. To explore the role of virtualization in cloud computing and understand the technologies that 
+enable resource abstraction.  
+4. To examine security issues in cloud comput ing and understand strategies for ensuring data 
+privacy, access control, and compliance.  
+5.  To familiarize students with major cloud service providers and develop skills to deploy and 
+manage applications on cloud platforms.  
+ 
+Module  - 1 10 Hours  
+Introduction  to Cloud Computing Overview of Cloud Computing, Evolution of Cloud Computing, 
+Characteristics of Cloud Computing, Types of cloud and its Cloud services, Benefits and challenges of cloud 
+computing, Applications cloud computing, Cloud Storage, Cloud service s requirements, cloud and dynamic 
+infrastructure, Cloud adoption . 
+Module  - 2 10 Hours  
+ Cloud Computing Architecture Cloud reference model, Platform as service, Software as a service, 
+Infrastructure as service, Cloud deployment models ,Public clouds , Private clouds, Community cloud, Hybrid 
+clouds, Cloud design and implementation using SOA, security, trust and privacy.  
+Module  - 3 10 Hours  
+Cloud Virtualization Technology Overview of Virtualization techniques, Types of Virtualizations, 
+Implementation Le vels of Virtualization Structures, virtualization benefits, server virtualization, hypervisor 
+management software, virtual infrastructure requirements.  
+Module  - 4 10 Hours  
+Cloud Security Introduction to Security, Cloud Security challenges and Risks, Software -as-a-Service 
+Security, Security Monitoring, Security Architecture Design, Data Security, Application Security, Virtual 
+Machine Security, Identity Management and Access Control . 
+Module  - 5 10 Hours  
+Cloud platforms and applications Web services, App Engine ,Azures Platform, Aneka, Open 
+challenges, Scientific applications, Business and Consumer applications  
+ 
+ 
+21  Course Outcomes  
+At the end of the course the students should be able to:  
+CO1 : Demonstrate a foundational understanding of cloud computing concepts, service models, and 
+deployment models.  
+CO2 : Analyze and explain the components and design principles of cloud computing architectures.  
+CO3 : Apply knowledge of virtualization techniques used in cloud environments, including 
+hypervisors and contain er technologies.  
+CO4: Identify security threats and implement basic security measures in cloud computing 
+environments.  
+CO5 : Utilize popular cloud platforms to develop, deploy, and manage cloud -based applications.  
+ 
+Text Books  
+1. Dr. Kumar Saurabh, Cloud Com puting  
+2. Raj Kumar Buyya, Christian Vecchiola, S. ThamaraiSelvi, Mastering Cloud Computing  
+Reference Books  
+1. David S. Linthicum, Cloud Computing and SOA Convergence in your enterprise  
+2. Barrie Sosinsky, Cloud Computing Bible  
+3. Saurabh, K. (2011). Cloud  Computing — Insights into New -Era Infrastructure, Wiley  
+India.  
+ 
+Web resources:  
+https://onlinecourses.nptel.ac.in/noc21_cs14/preview  
+https://archive.nptel.ac.in/courses/106/105/106105167/  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  1 1 2 1 2 
+PO2  1 1 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+22  BCA - Semester: V   
+Professional Electives Group -B 
+Course  Title: Learning from Data  
+Course  Code:  23BC L551 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 2:0:2:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+Pre-requisites:  
+? Basic knowledge of linear algebra, probability, and programming . 
+Course  objectives:  
+1. Understand the fundamental problem of learning and its practical significance in artificial 
+intelligence.  
+2. Explore core theoretical principles such as generalization, hypothesis s paces, and model 
+complexity.  
+3. Gain proficiency in linear models including classification, regression, and logistic regression.  
+4. Identify and address challenges in overfitting through regularization and validation techniques.  
+5. Develop analytical thinking regar ding learning principles like Occam’s Razor, sampling bias, and 
+data snooping.  
+ 
+Module  – 1 10 Hours  
+The Learning Problem  
+The learning problem, components of learning, a simple learning model, learning versus design, 
+types of learning (supervised, reinforcement, unsupervised), feasibility of learning, error and 
+noise, error measures, noisy targets . 
+ 
+Module  - 2 10 Hours  
+Training versus Testing  
+Theory of generalization, effective number of hypotheses, growth function, VC dimension, VC 
+generalization bound, interpreting the generalization bound, sample complexity, penalty for model 
+complexity, test set, approximation -generalization tradeoff, bias and variance, learning curve.  
+ 
+ 
+Module  – 3 10 Hours  
+Linear Models  
+Linear classification, non -separable data, linear regression, regression algorithm, generalization 
+issues, logistic regression, predicting a probability, gradient descent.  
+ 
+ 
+ 
+ 
+ 
+ 
+23  Module  – 4 10 Hours  
+Nonlinear Transformations and Overfitting  
+Nonlinear transformation, Z space, computation and generalization, overfitting with polynomials, 
+causes of overfitting, regularization, soft order constraint, weight decay, choosing a regularizer.  
+ 
+ 
+Module  – 5 10 Hours  
+Model Selection and Learning Principles  
+Validation set, model selection, cross -validation, Occam’s Razor, sampling bias, data snooping.  
+ 
+Course  Outcomes:  
+At the  end of  the course  the student will be able to:  
+1. Define and describe the basic structure and types of learning problems.  
+2. Analyse  the trade -offs involved in generalization, model complexity, and hypothesis evaluation.  
+3. Implement and evaluate linear models including regression and classification tasks.  
+4. Detect and mitigate overfitt ing using transformations, regularization, and validation methods.  
+5. Apply sound principles for designing machine learning solutions and interpreting results 
+critically.  
+ 
+ 
+Suggested  Learning  Resources:  
+1. Yaser S. Abu -Mostafa, Malik Magdon -Ismail, Hsuan -Tien Lin, Learning from Data: 
+A Short Course , AMLBook, 2012.  
+2. Ethem Alpaydin  – Introduction to Machine Learning , MIT Press  
+– A solid introduction to machine learning concepts and algorithms with a balance of theory and application.  
+3. Ian Goodfellow, Yoshua Bengio,  Aaron Courville  – Deep Learning , MIT Press  
+– While advanced, selected chapters are useful for understanding learning principles and neural 
+networks.  
+ 
+Web Resource:  
+https://onlinecourses.nptel.ac.in/  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+24  BCA - Semester: V   
+Professional Electives Group -A 
+Course  Title: Big Data    
+Course  Code:  25BCL 552 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 2:0:2:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Pre-requisites:  
+? Basic knowledge of databases, programming fundamentals, and data structures . 
+ 
+Course  objectives:  
+1. To introduce the fundamental concepts of Big Data, its evolution, and its applications in business 
+and industry.  
+2. To familiarize students with Big Data technologies, especially the Hadoop ecosystem and its core 
+components like HDFS, MapReduce, and YARN.  
+3. To explore tools such as Hive, Pig, Sqoop, Flume, ZooK eeper, and Oozie used for managing and 
+analyzing large -scale data.  
+4. To enable students to perform data manipulation and querying using Hive and Pig Latin.  
+5. To develop the ability to implement and debug Big Data applications using industry -relevant 
+tools and techniques.  
+ 
+Module  – 1 10 Hours  
+What is Big Data, Evolution of Big Data, Structuring Big Data, Elements of Big Data, Big Data 
+Analytics, Use of Big Data in Social Networking, Use of Big Data in Preventing Fraudulent 
+Activities, Use of Big Data in Detecting Fraudulent Activities in Insurance Sector, Use of Big Data 
+in Retail Industry.  
+ 
+Module  - 2 10 Hours  
+Technologies for Handling Big Data, Distributed and Parallel Computing for Big Data, Introducing 
+Hadoop, Hadoop Ecosystem, HDFS, MapReduce, Hadoop YARN, HBase.  
+ 
+Module  – 3 10 Hours  
+Hive, Pig, Pig Latin, Sqoop, ZooKeeper, Flume, Oozie, MapReduce Framework, MapReduce 
+Techniques.  
+ 
+Module  – 4 10 Hours  
+YARN Architecture, Introduction to YARN, Advantages of YARN, Working of YARN, 
+Exploring Hive, Hive Services, Data Types in Hive, Built -In Functions in Hive.  
+ 
+ 
+ 
+25  Module  – 5 10 Hours  
+Hive DDL, Data Manipulation in Hive, Data Retrieval Queries in Hive, Using JOINS in Hive, 
+Analyzing Data with Pig, Running Pig, Getting Started with Pig Latin, Working with Operators in 
+Pig, Working with Functions in Pig, Debugging Pig, Error Handling in Pig.  
+Course  Outcomes:  
+At the  end of  the course  the student will be able to:  
+ 
+1. Understand and describe  the characteristics, structure, and use cases of Big Data in variou s 
+domains such as social networking, insurance, and retail.  
+2. Demonstrate knowledge  of Big Data technologies and explain the architecture and functioning 
+of the Hadoop ecosystem including HDFS, YARN, and MapReduce.  
+3. Utilize tools  such as Hive, Pig, Sqoop, and  ZooKeeper for effective data analysis and processing 
+in a Big Data environment.  
+4. Construct and execute queries  using Hive and Pig Latin to manipulate and retrieve large 
+datasets efficiently.  
+5. Develop and debug Big Data solutions  using real -time data tools, understanding the importance 
+of error handling and performance tuning.  
+ 
+Suggested  Learning  Resources:  
+1. Jules J. Berman  – Principles and Practice of Big Data , Academic Press  
+2. Anil Maheshwari  – Data Analytics Made Accessible , Amazon Digital Services  
+3. Viktor Mayer -Schönberger & Kenneth Cukier  – Big Data: A Revolution That Will Transform 
+How We Live, Work, and Think , Eamon Dolan/Houghton Mifflin Harcourt  
+ 
+ 
+Web Resources:  
+https://onlinecourses. nptel.ac.in/noc20_cs92/preview  
+https://archive.nptel.ac.in/courses/106/104/106104189/  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+26   
+BCA Semester -V 
+Course  Title: Cloud Networking  
+Course  Code:  23BC L553 CIE Marks  50 
+Course  Type  
+(Theory/Practical/ Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week(L:T:P:S)  2:0:2:0  Exam  Hours  3Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Pre-requisites:  
+? Knowledge of basic computer networks and cloud computing concepts  
+ 
+Courseobjectives:  
+1. Understand neural networks and deep learning concepts.  
+2. Gain hands -on knowledge of neural network architectures and deep learning techniques.  
+3. Explore and tune parameters for deep l earning models.  
+4. Learn optimization strategies for training deep models.  
+5. Apply deep learning to practical problems like vision, NLP, and speech.  
+ 
+Module –1 10 Hours  
+Introduction: Networking Basics - The network stack, Packets and frames, Network equipment, 
+Interconnect. What Is a Cloud Data Center?, What Is Cloud Networking?, Characteristics of Cloud 
+Networking.  
+Data Center Evolution —Mainframes to the Cloud: The Data Center Evolution - Early mainframes, 
+Minicomputers, Servers, Enterprise data centers, Cloud data centers, Virtualized data centers.  
+ 
+Module -2 10 Hours  
+Computer Networks - Dedicated lines, ARPANET, TCP/IP, Multi -Protocol Label Switching, 
+SONET/SDH, Asynchr onous Transfer Mode, Token Ring/Token Bus, Ethernet, Fibre Channel, InfiniBand.  
+Ethernet - Ethernet history, Ethernet overview, Carrier Ethernet. Enterprise Versus Cloud Data Centers - 
+Enterprise data center networks, Cloud data center networks. Movement t o the Cloud - Driving forces, 
+Cloud types, Public cloud services.  
+ 
+Module –3 10 Hours  
+Switch Fabric Technology: Switch Fabric Architecture Overview, Switch Fabric Topologies, Congestion 
+Management, Flow Control, Traffic Management.  
+ 
+Module –4 10 Hours  
+Cloud Data Center Networking Topologies: Traditional Multi -tiered Enterprise Networks, Data Center 
+Network Switch Types, Flat Data Center Networks, Rack Scale Architectures, Network Function 
+Virtualization.  
+Data Center Networking Standards: Ethernet Data R ate Standards, Virtual Local Area Networks, Data 
+Center Bridging, Improving Network Bandwidth, Remote Direct Memory Access.  
+ 
+Module –5 10 Hours  
+Server Virtualization and Networking: VM Overview, Virtual Switching, PCI Express, Edge Virtual 
+Bridging, VM Migration.  
+27  Course  Outcomes:  
+At the end of the course, the student will be able to:  
+1. Describe the fundamentals of computer networking and cloud data center architecture.  
+2. Compare traditional enterprise networks with modern cloud data center networks.  
+3. Analyze switching technologies and networking topologies used in cloud environments.  
+4. Apply virtualization techniques for cloud networking, including virtual switching and VM migration.  
+5. Evaluate and implement  networking standards and protocols relevant to cloud -based infrastructure.  
+ 
+Suggested  Learning  Resources:  
+1. "Cloud Networking: Understanding Cloud -based Data Center Networks"  – Gary Lee, Morgan 
+Kaufmann Publishers  
+2. "Cloud Computing: Concepts, Technology & Ar chitecture"  – Thomas Erl, Prentice Hall  
+3. "Computer Networking: A Top -Down Approach"  – James F. Kurose and Keith W. Ross, Pearson  
+ 
+Web resources:  
+https://onlinecourses.nptel.ac.in/noc21_cs1 4/preview  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 - 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+28  BCA - Semester: V  
+ 
+Course  Name:  Major  Project - Phase -I 
+ 
+Course  Code:  23MPW56 0 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Project  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:S)  0:0:4 :0 Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy   Credits  2 
+ 
+Project  Work:  
+Project is a laboratory -oriented/hands on course that will provide a platform to students to  enhance 
+their practical knowledge and skills by the development of small system/applications etc.  Based on 
+the abilities of the students and recommendations of the mentor, a single discipline or a  
+multidisciplinary  project  can be assigned  to an individual  student . 
+ 
+CIE procedure  for Major -project:  
+ 
+Sl. 
+No.  CIE Marks  
+1 Review -1 during  first I.A. 25 
+2 Review -2 during  second I.A.  25 
+ Total  CIE marks  50 
+ 
+Scheme  for SEE:  
+ 
+i) Single discipline: The CIE marks shall be awarded by a committee consisting of the Head of the  
+concerned Department and two faculty members of the Department, one of them being the Guide.  
+The CIE marks awarded for the Mini -project work shall be based on the evaluation of the project  
+report,  project  presentation  skill,  and question  and answer  session  in the ratio of 20:20:10.  The marks  
+awarded  for the project report  shall be  the same  for all the batches mates.  
+ 
+ii) Interdisciplinary: Continuous Internal Evaluation shall be group -wise at the college level with  
+the participation of all the guides of the pro ject. Th e CIE marks awarded for the project, shall  be 
+based on the evaluation of the project report, project presentation skill, and question and answer  
+session in the ratio 20:20:10. The marks awarded for the project report shall be the same for all the  
+batch mates.  
+ 
+SEE distribution of  marks:  
+ 
+Sl. 
+No.  CIE Marks  
+1 Project  Report  20 
+2 Project  presentation  skill 20 
+3 Viva -voce  10 
+ Total  SEE marks  50 
+ 
+ 
+ 
+29  BCA - Semester: VI  
+Course  Title:  Web Content Management  
+Course  Code:  23BCL 610 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Theory  SEE Marks  50 
+Total Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 4:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  4 
+ 
+Module  - 1 10 Hours  
+Web Content Development and Management, Content Types and Formats, Norms and Guidelines of 
+Content Development, Creating Digital Graphics, Audio Production and Editing  
+Module  - 2 10 Hours  
+Web Hosting and Managing Multimedia Content, Creating and Maintaining a Wiki Site. Presentation 
+Software Part I, Presentation Software Part II, Screen casting Tools and Techniques, Multilingual Content 
+Development.  
+Module  - 3 10 Hours  
+Planning and Developing Dynamic Web Content Sites, Website Design Using CSS Creating and 
+Maintaining a WIKI Site, Creating and Managing a Blog Site  
+Module  - 4 10 Hours  
+E- Publication Concept, E - Pub Tools, Simulation and Virtual Reality Applications, Creating 2D and 3 D 
+Animations. Introduction to Moodle, Creating a New Course and Uploading  
+Module  - 5 10 Hours  
+Create and Add Assessment, Add and Enroll User and Discussion Forum, Content Management 
+System: Joomla, Content Management System: Drupal.  
+ 
+Course  Outcome  (Course  Skill  Set):  At the  end of  the course, the  student  will be  able to: 
+CO1  Understand content development basics;  
+CO2  Gain Knowledge of tools for multimedia content development for audio/ video, graphics, 
+animations, presentations, screen casting  
+CO3  Host websites and develop content for social media platforms such as wiki and blog  
+CO4   Understand e -publications and virtual reality  
+CO5   Use of e -learning platform Moodle and CMS applications Drupal and Joomla.  
+Text Book:  
+Web Content Management: Systems, Features, and Best Practices 1st Edition by Deane Barker  
+References:  
+1. Moodle for Learning Management System (LMS): A Practical and Visual Guidebook of 
+Administrator and Instructor for Distance Education Paperback – October 12, 2020 by James 
+Koo.  
+2. Using Joomla!: Efficiently Build and Manage Custom Websites 2nd Edition by Ron Severdia  
+ 
+ 
+ 
+ 
+ 
+30   
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  2 2 3 2 3 
+PO2 2 1 3 2 3 
+PO3 - - - - - 
+PO4 1 - 1 2 2 
+PO5 1 1 2 2 2 
+PO6 1 1 2 1 3 
+PO7 - - - - - 
+PO8 1 1 1 1 1 
+PO9 - - - - - 
+PO10  1 2 2 2 3 
+PO11  - - - - - 
+PSO1  1 1 2 2 3 
+PSO2  1 1 1 2 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+31  BCA - Semester: VI  
+Course  Title:  Fundamental of Data Science  
+Course  Code:  23BC L620 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Theory  SEE Marks  50 
+Total Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 4:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  4 
+ 
+Module  - 1 10 Hours  
+Data Mining: Introduction, Data Mining Definitions, Knowledge Discovery in Databases (KDD) Vs Data 
+Mining, DBMS Vs Data Mining, DM techniques, Problems, Issues and Challenges in DM, DM 
+applications.  
+Module  - 2 10 Hours  
+Data Warehouse: Introduction, Definition, Multidimensional Data Model, Data Cleaning, Data Integration 
+and transformation, Data reduction, Discretization  
+Module  - 3 10 Hours  
+Mining Frequent Patterns: Basic Concept – Frequent Item Set Mining Methods -Apriori and Frequent 
+Pattern Growth (FP Growth) algorithms - Mining Association Rules  
+Module  - 4 10 Hours  
+Classification: Basic Concepts, Issues, Algorithms: Decision Tree Induction. Bayes Classification 
+Methods, Rule -Based Classification, Lazy Learners (or Learning from your Neighbours), k Nearest 
+Neighbour. Prediction - Accuracy - Precision and Recall  
+Module  - 5 10 Hours  
+Clustering: Cluster Analysis, Partitioning Methods, Hierarchical Methods, Density -Based Methods, 
+Grid-Based Methods, Evaluation of Clustering  
+ 
+Course  Outcome  (Course  Skill  Set):  At the  end of  the course, the  student  will be  able to: 
+CO1  Understand the concepts of data and pre -processing of data  
+CO2  Know simple pattern recognition methods  
+CO3   Understand the basic concepts of Clustering and Classification  
+CO4   Know the recent trends in Data Science  
+CO5   Understand the Data Science Clustering.  
+Text Book:  
+Pang -Ning Tan, Michael Steinbach, Vipin Kumar - “Introduction to Data Mining”, Pearson 
+Education  
+References:  
+1. Clustering: Cluster Analysis, Partitioning Methods, Hierarchical Methods, Density  Based Methods, Grid -
+Based Methods, Evalua tion of Clustering  
+2. Arun K Pujari – “Data Mining Techniques” 4th Edition, Universities Press  
+3. Pang -Ning Tan, Michael Steinbach, Vipin Kumar: Introduction to Data Mining, Pearson Education, 2012.  
+4. K.P.Soman, Shyam Diwakar, V.Ajay: Insight into Data Mining – Theory and Practice, PHI  
+ 
+ 
+ 
+ 
+32   
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  2 2 3 2 3 
+PO2 2 1 2 2 3 
+PO3 1 1 1 1 2 
+PO4 1 - 1 2 2 
+PO5 - - - - - 
+PO6 1 1 2 1 3 
+PO7 - - - - - 
+PO8 1 1 1 1 1 
+PO9 - - - - - 
+PO10  1 2 2 2 3 
+PO11  1 1 2 2 2 
+PSO1  1 1 2 2  
+PSO2  1 1 2 2 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+33   
+BCA - Semester: VI  
+Course  Title:  Internship  
+Course  Code:  23BCI 640 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Practical  SEE Marks  50 
+Total Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 0:0:8:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy   Credits   3 
+ 
+ 
+  
+ 
+ 
+ 
+Internship : All the students shall have to unde rgo a mandatory internship of 04  weeks during the 
+vacation of after V  semesters. A University examination shall be conducted during VI  semester and the 
+prescribed internship credit shall be counted in the same semester.  
+The internship shall be considered as a head of passing and shall be considered for vertical progression  
+as well as for the award of degree. Those, who do not take  up/complete the internship shall be declared 
+as fail in the internship course and have to complete the same during the subsequent University 
+examination after satisfying the internship requirement s. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+34  BCA - Semester: VI   
+Professional Electives Group -A 
+Course  Title: Natural Language Processing  
+Course  Code:  23BCL 651 CIE Marks  50 
+Course  Type  
+(Theory/Practical/ Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:S)  3:0:0:0  Exam  Hours  3Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Pre-requisites:  
+? Basic understanding of programming, especially in Python.  
+? Familiarity with machine learning concepts, algorithms, and models.  
+? Knowledge of linear algebra, probability, and statistics.  
+ 
+Course Objectives:  
+1. To introduce the fundamentals of Natural Language Processing (NLP) and its core techniques like 
+tokenization, POS tagging, and parsing.  
+2. To explain the use of various text representation methods such as TF -IDF, word embeddings, and deep 
+learning models like Word2Vec and BERT.  
+3. To understand and implement language models, from n -grams to neural network -based approaches, for text 
+generation and machine translation.  
+4. To explore text classificat ion tasks like sentiment analysis, topic classification, and spam detection using 
+machine learning algorithms.  
+5. To study advanced NLP techniques such as RNNs, LSTMs, and transformers for applications like named 
+entity recognition (NER) and machine translati on. 
+ 
+Module –1 10 Hours  
+Introduction: What is NLP?, History and challenges of NLP, Applications, LINGUISTIC ESSENTIALS: 
+Regular Expressions, Words, Corpora, Simple Unix Tools for Word Tokenization, Word and Sub word 
+Tokenization, Word Normalization, Lemmatization and Stemming, Sentence Segmentation, Minimum Edit 
+Distance.  
+ 
+Module -2 10 Hours  
+N-gram Language Models: N -gram Language Models -N-Grams, Evaluating Language Models: Training 
+and Test Sets, Evaluating Language Models: Perplexity, Sampling sente nces from a language model, 
+Generalizing vs. overfitting the training set, Smoothing, Interpolation, and Backoff.  
+ 
+Module –3 10 Hours  
+Naive Bayes, Text Classification, and Sentiment - Naive Bayes Classifiers, Training the Naive Bayes 
+Classifier, Optimizing for Sentiment Analysis, Naive Bayes for other text classification tasks, Naive Bayes 
+as a Language Model, Evaluation: Precision, Recall, F -measure, Test sets and Cross -validation.  
+ 
+Module –4 10 Hours  
+Logistic Regression: The sigmoid function, Classificatio n with Logistic Regression, Multinomial logistic 
+regression, Learning in Logistic Regression., The cross -entropy loss function, Gradient Descent, 
+Regularization.  
+ 
+ 
+35  Module –5 10 Hours  
+Vector Semantics and Embeddings - Lexical Semantics, Vector Semantics, Words and Vectors, Cosine for 
+measuring similarity, TF -IDF: Weighing terms in the vector, Word2vec, Visualizing Embeddings, Semantic 
+properties of embeddings, Bias and Embeddings, Evaluating Vector Models.  
+ 
+Course Outcomes:  
+At the end of the course, the student will be able to:  
+1. Understand and explain the fundamentals of Natural Language Processing (NLP).  
+2. Implement key NLP techniques such as tokenization, lemmatization, and part -of-speech tagging.  
+3. Apply language models, including n -grams and neural network -based models, for text processing.  
+4. Develop and optimize text classification models for tasks like sentiment analysis and topic 
+classification.  
+5. Evaluate the performance of NLP models using metrics such as precision, recall, and F1 -score.  
+ 
+Suggested Learning Resources:  
+1. "Speech and Language Processing" by Daniel Jurafsky and James H. Martin  
+2. "Foundations of Statistical Natural Language Processing" by Christopher D. Manning and Hinrich 
+Schütze  
+3. "Natural Language Processing with Python" by Steven Bird, Ewa n Klein, and Edward Loper . 
+ 
+Web Resources:  
+https://onlinecourses.nptel.ac.in/noc23_cs45/preview  
+ 
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  1 1 1 1 1 
+PO2  1 1 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  - - - - - 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - 1 1 - 2 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+36  BCA - Semester: VI   
+Professional Electives Group -A 
+Course  Title: Business Intelligence  
+Course  Code:  25BCL 652 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 3:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Pre-requisites:  
+? Basic knowledge of databases, statistics, and data management concepts.  
+ 
+Course  objectives:  
+1. To introduce the fundamental concepts and components of Decision Support Systems (DSS) and 
+Business Intelligence (BI) in the context of organizational decision -making.  
+2. To develop an understanding of the phases of decision -making and the role of information 
+systems in supporting each p hase.  
+3. To familiarize students with various decision modeling techniques including decision trees, 
+decision tables, and optimization models.  
+4. To explore the application of Artificial Intelligence and Expert Systems in enhancing decision -
+making processes.  
+5. To examine advanced analytics techniques such as neural networks, support vector machines, and 
+sentiment analysis for practical business intelligence applications.  
+ 
+Module  – 1 10 Hours  
+Introduction to Decision Support and Business Intelligence  
+Information Systems Support for Decision Making,  An Early Framework for Computerized, 
+Decision Support,  The Concept of Decision Support Systems,  A Framework for Business 
+Intelligence,  Business Analytics Overview,  Brief Introduction to Big Data Analytics,  Introduction 
+and Definitions,  Phases of the Decision -Making  Process: Intelligence Phase, Design Phase  
+ 
+Module  - 2 10 Hours  
+Decision Making and DSS Components  
+Choice Phase,  Implementation Phase,  Decision Support Systems Capabilities,  Decision Support, 
+Systems Classification,  Decision Support Systems Components,  Decision Support Systems 
+Modeling,  Structure of Mathematical Models for Decision Support,  Certainty, Uncertainty, and 
+Risk  
+ 
+Module  – 3 10 Hours  
+Decision Modeling Techniques  
+Decision Modeling with Spreadsheets,  Mathematical Programming Optimization,  Decision 
+Analysis with Decision Tables,  Decision Trees,  Multi -Criteria Decision Making With Pairwise 
+Comparisons,  Automated Decision Systems  
+ 
+ 
+ 
+37  Module  – 4 10 Hours  
+Expert Systems and AI in Decision Maki ng 
+The Artificial Intelligence Field,  Basic Concepts of Expert Systems,  Applications of Expert 
+Systems,  Structure of Expert Systems,  Knowledge Engineering,  Development of Expert Systems  
+ 
+Module  – 5 8 Hours  
+Neural Networks and Analytics Applications  
+Basic Concepts of Neural Networks,  Developing Neural Network -Based Systems,  Illuminating the 
+Black Box of ANN with Sensitivity,  Support Vector Machines,  A Process -Based Approach to the 
+Use of SVM,  Nearest Neighbor Method for Prediction,  Sentiment Analysis Overvi ew, Sentiment 
+Analysis Applications,  Sentiment Analysis Process,  Speech Analytics  
+Course  Outcomes:  
+At the  end of  the course  the student will be able to:  
+1. Explain the concepts and architecture of decision support systems and their integration with 
+business intelligence tools.  
+2. Analyze the phases of the decision -making process and apply decision models under certainty, 
+uncertainty, and risk.  
+3. Apply mathematical and spreadsheet -based models to solve business problems using optimization 
+and multi -criteria decisio n methods.  
+4. Demonstrate understanding of expert systems and the role of artificial intelligence in supporting 
+automated decisions.  
+5. Implement basic machine learning techniques such as neural networks, SVM, and sentiment 
+analysis in decision support scenarios . 
+ 
+Text Books:  
+1. Turban, Sharda, Delen & King – Business Intelligence: A Managerial Perspective on Analytics , 
+Pearson Education  
+ 
+Reference Books:  
+ 
+1. Efraim Turban & Jay E. Aronson – Decision Support and Business Intelligence Systems , Pearson 
+Education  
+2. Galit Sh mueli, Peter C. Bruce, Nitin R. Patel – Data Mining for Business Analytics: Concepts, 
+Techniques, and Applications , Wiley  
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+38  BCA - Semester: VI   
+Professional Electives Group -A 
+Course  Title: Data Management in Cloud  
+Course  Code:  25BC L653 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 3:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+Course  objectives:  
+1. To understand cloud architecture and its impact on data management.  
+2. To gain proficiency in data storage, retrieval, and processing in cloud environments.  
+3. To explore database services offered by major cloud providers.  
+4. To learn about security, privacy, and regu latory considerations in cloud data 
+management.  
+5. To learn Design scalable cloud data solutions.  
+Module  – 1 10 Hours  
+Introduction to Cloud Computing and Data Management  
+Overview of Cloud Computing (IaaS, PaaS, SaaS) , Cloud Deployment Models (Public, Private,  
+Hybrid, Community) , Data Lifecycle in the Cloud , Benefits and Challenges of Cloud Data 
+Management , Cloud Data Management vs. Traditional Data Management .                       
+ 
+Module  - 2 10 Hours  
+Cloud Data Storage and Models  
+Cloud Storage Architectures  (Block, Object, File), Data Storage Services (Amazon S3, Azure Blob, 
+Google Cloud Storage), Cloud Databases: RDS, NoSQL, New SQL, Data Lake vs. Data Warehouse on 
+Cloud, Backup, Archiving, and Disaster Recovery in Cloud  
+ 
+Module  – 3 10 Hours  
+Cloud Database  Technologies  
+Relational Databases in the Cloud (Amazon RDS, Azure SQL) , NoSQL Databases (MongoDB 
+Atlas, Amazon DynamoDB, Google Firestore) , Distributed Databases and Sharding ,  
+Database as a Service (DBaaS) , Performance Tuning and Query Optimization  
+ 
+Mod ule – 4 10 Hours  
+Data Processing and Analytics in the Cloud  
+Big Data in the Cloud (Hadoop, Spark on AWS/Azure/GCP) , ETL Pipelines in the Cloud , Data 
+Warehousing (Amazon Redshift, Google BigQuery, Snowflake) , Data Visualization and BI Tools 
+(Tableau, Power BI, Google Data Studio) , Real-time Analytics (Kafka, Kinesis, Pub/Sub)  
+ 
+Module  – 5 10 Hours  
+Security, Privacy & Compliance : Cloud Security Principles (CIA Triad) , Identity & Access 
+Management (IAM) , Encryption at Rest and in Transit , Compliance Standards (GDPR, HIPAA, 
+ISO/IEC 27001) , Data Governance and Auditing  
+39  Course  Outcomes:  
+At the  end of  the course  the student will be able to:  
+1. Understand the architecture of cloud -based data systems.  
+2. Manage structured and unstructured data on the cloud.  
+3. Use cloud platforms for data storage and analytics.  
+4. Apply security and governance principles to cloud data.  
+5. Design scalable cloud data solutions.  
+ 
+Text Books:  
+1. Cloud Computing: Concepts, Technology & Architecture  – Thomas Erl  
+ 
+Reference Books:  
+1. Designing Data -Intensiv e Applications  – Martin Kleppmann  
+2. AWS Certified Data Analytics Study Guide  – Asif Abbasi  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+40  BCA - Semester: VI   
+Professional Electives Group -B 
+Course  Title: Generative AI  
+Course  Code:  25BC L661 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 3:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+ 
+Course  Objectives:  
+1. Understand  and apply  the fundamentals  of Generative  AI and large  language  models.  
+2. Implement  GPT  architecture  for text generation  and dialogue  systems.  
+3. Implement  and optimize  GANs  and VAEs  for image  generation,  including  training,  fine-tuning,  
+and advanced techniques.  
+4. Master  text generation  techniques  using  LSTM  and Transformer  models,  with a focus  on fine-
+tuning  language models for various applications.  
+5. Explore  music  generation  through  different  models  like LSTM  and Transformer,  evaluating  and 
+fine-tuning compositions for diverse music appli cations  
+ 
+Module  – 1 10 Hours  
+Introduction to Large Language Models :  
+Overview of Generative AI and Large Language Models. Basics of attention mechanisms and 
+Transformer architecture. Pre -training techniques and transfer learning strategies . 
+ 
+Module  - 2 10 Hours  
+GPT Models and Applications:  
+Study of GPT architecture and variants. Applications of GPT models in text generation and dialogue  
+systems.  Case  study  based  implementation  of GPT -based  tasks.  GPT -based  chatbot enhances E -Shop's 
+customer support service.  
+ 
+ 
+Module  – 3 10 Hours  
+Image Generation with Generative AI:  
+Introduction to Image Generation, Implementing GANs for Image Generation  
+Training and Fine -Tuning GANs , Generating Images with VAEs, Advanced Techniques in Image 
+Generation, and Image an d Video Generation Applications.  
+ 
+Module  – 4 10 Hours  
+Music Generation with Generative AI:  
+Introduction to Music Generation, Music Representation, and LSTM -based Music Generation. 
+Transformer -based Music Generation, Evaluation and Fine -Tuning, Music Composition 
+Applications.  
+ 
+ 
+ 
+41  Module  – 5 8 Hours  
+Advanced Techniques and Applications  
+Transfer learning in music generation , Fine -tuning generative models for specific music genres or 
+styles , Ethical considerations in AI -generated music, Future directions and emerging trends in  
+AI-driven music composition.  
+ 
+Course Outcomes:  
+After learning the course, the students should be able to:  
+1. Understand large language models' architecture and pre -training techniques.  
+2. Apply the GPT model for natural language processing tasks.  
+3.     Understand the evolution of AI and the significance of Deep Learning.  
+4.  Apply various Neural Network architectures for tasks like im age recognition and sequence   
+modeling.  
+5.  Analyzing the performance and limitations o f large language models  
+ 
+Text Books : 
+1. Generative AI for Everyone: Understanding the Essentials and Applications of This 
+Breakthrough Technology". Altaf Rehmani .  
+2. "Deep Learning" by Ian Goodfellow, Yoshua Bengio, and Aaron Courville.  
+3. "Neural Network s and Deep Learning: A Textbook" by Charu C. Aggarwal.  
+ 
+Reference  Books:  
+1. "Generative  Adversarial  Networks  Cookbook:  Over  100 recipes  to build  generative  models  
+using  Python, TensorFlow, and Keras" by Josh Kalin.  
+2. “Generative  AI in Software  Development:  Beyond  the Limitations  of Traditional  Coding”  Jesse  
+Sprinter,  2024.  
+E-sources:  
+1. https://elearn.nptel.ac.in/shop/iit -workshops/completed/leveraging -generative -ai-for-teaching -
+programming -course  s/?v=c86ee0d9d7ed  
+2. https://elearn.nptel.ac.in/shop/iit -workshops/completed/introduction -to-language -
+models/?v=c86ee0d9d7ed  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+42  BCA - Semester: VI   
+Professional Electives Group -B 
+Course  Title: Predictive Analytics  
+Course  Code:  25BCL 662 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 3:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+ 
+Course  Objectives:  
+1. To introduce students to the principles and applications of predictive analytics.  
+ 
+2. To equip students with the tools and techniques used in data modeling and prediction.  
+ 
+3. To build competency in using software tools like R or Python for predictiv e modeling.  
+ 
+4. To enable interpretation and communication of predictive results for decision -making.  
+ 
+5. To Apply models in real -world domains like marketing, finance, and healthcare.  
+ 
+Module  – 1 10 Hours  
+Introduction to Predictive Analytics  
+Introduction to Data Science & Analytics , Overview of Predictive Analytics , Types of Predictive 
+Models , Applications in Business, Healthcare, Education, etc.  
+Tools: Excel, R, Python, SAS  
+ 
+Module  - 2 10 Hours  
+Data Preprocessing and Exploration  
+Data Collection & Sources, Data Cleaning (missing values, outliers), Data Transformation & 
+Normalization,  Feature Selection & Feature Engineering  
+EDA (Exploratory Data Analysis)  
+ 
+Module  – 3 10 Hours  
+Statistical Techniques for Prediction  
+Correlation and Regression Analysis , Multiple Linear Regression , Logistic Regression  
+Time Series Analysis (ARIMA)  
+Evaluation Metrics (RMSE, MAE, AUC, etc.)  
+ 
+Module  – 4 10 Hours  
+Machine Learning for Prediction  
+Decision Trees and Random Forest , K-Nearest Neighbors (KNN) , Support Vector Machines 
+(SVM) , Naïve Bayes Classifier . 
+Neural Networks (Intro)  
+ 
+ 
+ 
+43  Module  – 5 8 Hours  
+Model Evaluation and Deployment  
+Overfitting and Underfitting, Cross -validation techniques, Model selection and tuning (Grid 
+Search, Random Search), Deployment of Predictive Models, Ethics in Predictive Analytics (Bias, 
+Fairness ) 
+ 
+ 
+Course Outcomes:  
+After learning the course, the students should be able to:  
+ 
+1. Understand and apply predictive modeling techniques.  
+ 
+2. Use statistical methods and machine learning for forecasting.  
+ 
+3. Perform data preprocessing and feature engineering.  
+ 
+4. Build and evaluate models using Python/R.  
+ 
+5. Apply models in real -world domains like marketing, finance, and healthcare.  
+ 
+Text Books : 
+1. Predictive Analytics: The Future of Data Science by Eric Siegel.  
+ 
+ 
+Reference  Books:  
+1. An Intro duction to Statistical Learning by Gareth James et al.  
+2. Hands -On Machine Learning with S cikit -Learn, Keras & TensorFlow by Aurélien Géron  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+44  BCA - Semester: VI   
+Professional Electives Group -B 
+Course  Title: DevOps  
+Course  Code:  25BC L663 CIE Marks  50 
+Course  Type  
+(Theory  / Practical  / Integrated)  Integrated  SEE Marks  50 
+Total  Marks  100 
+Teaching  Hours/Week  (L:T:P:  S) 3:0:0:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy  50 Credits  3 
+ 
+ 
+Pre-requisites:  
+Student should have the knowledge in the following areas:  
+ Basic Knowledge of Operating Systems and Computer Networks  
+ UNIX Commands with shell scripting  
+ Knowledge of Programming languages such as Python, Java  
+ Familiarity with SQL and NoSQL databases  
+ 
+Course objectives:  
+1. Grasp the core principles of DevOps, including the culture, collaboration, and practices that support 
+continuous integration, delivery, and deployment.  
+2. Learn how to set up CI pipelines, in tegrate automated testing, and use version control systems  
+3. Develop the skills to automate the release process, manage environments, and deploy applications efficiently 
+using CD/CD pipelines.  
+4. Understand and apply configuration management tools and IaC  tools to automate infrastructure provisioning 
+and management.  
+ 
+Module  – 1 10 Hours  
+Introduction:  
+Introduction, Agile development model, DevOps, and ITIL. DevOps process and Continuous Delivery, 
+Release management, Scrum, Kanban, delivery pipeline, bottlen ecks, examples  
+ 
+Module  - 2 10 Hours  
+Software development models and DevOps:  
+DevOps Lifecycle for Business Agility, DevOps, and Continuous Testing. DevOps influence on 
+Architecture: Introducing software architecture, The monolithic scenario, Architecture rules of thumb, The 
+separation of concerns, Handling database migrations, Micro services, and the data tier, DevOps, 
+architecture, and resilience.  
+ 
+Module  – 3 10 Hours  
+Introduction to project management:  
+The need for source code control, The history of so urce code management, Roles and code, source code 
+management system and migrations, Shared authentication, Hosted Git servers, Different Git server 
+implementations, Docker intermission, Gerrit, The pull request model, Git Lab.  
+ 
+ 
+ 
+ 
+ 
+45  Module  – 4 10 Hours  
+Integrating the system:  
+Build systems, Jenkins build server, managing build dependencies, Jenkins plugins, and file system layout, 
+The host server, Build slaves, Software on the host, Triggers, Job chaining and build pipelines, Build 
+servers and infrastruc ture as code, Building by dependency order, Build phases, Alternative build servers, 
+Collating quality measures.  
+ 
+ 
+Module  – 5 10 Hours  
+Testing Tools and automation:  
+Various types of testing, Automation of testing Pros and cons, Selenium - Introduction, Selenium features, 
+JavaScript testing, Testing backend integration points, Test -driven development, REPL -driven 
+development Deployment of the system: Deployment systems, Virtualization stacks, code execution at the 
+client, Puppet master and agents, Ansible , Deployment tools: Chef, Salt Stack and Docker  
+ 
+ 
+Course Outcomes:  
+After learning the course, the students should be able to:  
+1. Comprehend the core principles of DevOps and its role in the software development lifecycle.  
+2. Set up and configure CI pipelines using tools like Jenkins, Travis CI, or Git Lab CI.  
+3. Design and implement CD pipelines to automate the deployment of applications to different environments.  
+4. Manage infrastructure changes using version control and automated workflows.  
+5. Conf igure Kubernetes clusters, including Pods, Services, Deployments, and Stateful Sets.  
+ 
+ 
+Text Books : 
+1 Practical Devops  Joakim Verona  PACKT Open Publisher  2016  
+2 DevOps Tools from Practitioner's 
+Viewpoint  Deepak Gaikwad, Viral 
+Thakkar  Wiley publications   
+ 
+ 
+Reference  Books:  
+ 
+1 Building a DevOps culture  Mandi Walls  O’ Reilly Publications  1st Edition, 2013  
+2 DevOps: A Software Architect's 
+Perspective  Len Bass, Ingo Weber, 
+Liming Zhu  Addison Wesley  2015  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  3 2 2 1 2 
+PO2  3 3 2 - 2 
+PO3  1 1 2 1 1 
+PO4  2 1 2 2 2 
+PO5  2 2 2 3 3 
+PO6  - - - - - 
+PO7  1 1 1 2 2 
+PO8  2 2 2 2 2 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  1 1 2 2 2 
+PSO1  3 3 3 3 3 
+PSO2  1 2 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+46  BCA - Semester: VI   
+Course  Title: Major Project Phase -2 
+Course  Code:  23MPW67 0 CIE Marks  100 
+Course  Type  
+(Theory  / Practical  / Integrated)   Project  SEE Marks  100 
+Total  Marks  200 
+Teaching  Hours/Week  (L:T:P:  S) 0:0:8:0  Exam  Hours  3 Hours  
+Total  Hours  of Pedagogy   Credits  4 
+ 
+ 
+ 
+Project Work Phase -2:  
+   Students in consultation with the guide, shall continue to work of Project Work phase -1 to complete the 
+Project work. Each student / batch of students shall prepare project document, and present a seminar.  CIE marks 
+shall be awarded by a Guide along with project coordinator and a senior faculty of the concerned depa rtment.   
+The CIE marks awarded for project work phase -1, shall be based on the evaluation of Project Report, Project 
+Presentation skill, and pe rformance in the Question and Answer session in the ratio of 50:25:25. SEE shall be at 
+the end of VI semester.  
+ Project work evaluation and Viva -Voce examination (SEE), after satisfying the as per the University norms.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

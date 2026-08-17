@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ uid }} Chat History — KU MCA CHATBOT Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0f2456; --gold:#c8a227; --bg:#f4f6fb; --white:#fff; --border:#e4e8f0; --text:#1a1a2e; --muted:#666; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--text); }
+  .header { background:var(--navy); color:#fff; padding:0 32px; height:60px; display:flex; align-items:center; justify-content:space-between; }
+  .header a { color:#fff; text-decoration:none; font-size:.85rem; opacity:.7; }
+  .header a:hover { opacity:1; }
+  .container { max-width:860px; margin:32px auto; padding:0 24px; }
+  .info-card { background:var(--white); border-radius:14px; padding:20px 24px; border:1px solid var(--border); margin-bottom:24px; display:flex; align-items:center; justify-content:space-between; }
+  .info-card h2 { font-size:1.1rem; font-weight:600; color:var(--navy); }
+  .info-card p { font-size:.82rem; color:var(--muted); margin-top:3px; }
+  .badge { background:#e8f5e9; color:#2e7d32; padding:4px 12px; border-radius:12px; font-size:.78rem; font-weight:500; }
+
+  .messages { display:flex; flex-direction:column; gap:12px; }
+  .msg-row { display:flex; gap:10px; max-width:760px; }
+  .msg-row.user { align-self:flex-end; flex-direction:row-reverse; }
+  .msg-row.bot  { align-self:flex-start; }
+  .msg-avatar { width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:.75rem; font-weight:600; flex-shrink:0; align-self:flex-end; }
+  .user .msg-avatar { background:var(--navy); color:#fff; }
+  .bot  .msg-avatar { background:var(--gold); color:var(--navy); }
+  .bubble { padding:11px 15px; border-radius:14px; font-size:.88rem; line-height:1.6; white-space:pre-wrap; word-break:break-word; }
+  .user .bubble { background:var(--navy); color:#fff; border-bottom-right-radius:4px; }
+  .bot .bubble  { background:var(--white); color:var(--text); border:1px solid var(--border); border-bottom-left-radius:4px; }
+  .msg-time { font-size:.67rem; color:var(--muted); margin-top:4px; padding:0 4px; }
+  .empty { text-align:center; padding:60px; color:var(--muted); }
+  .back-btn { background:var(--navy); color:#fff; padding:8px 18px; border-radius:8px; text-decoration:none; font-size:.84rem; }
+</style>
+</head>
+<body>
+<div class="header">
+  <strong style="font-size:1rem">🦁 KU MCA CHATBOT — Admin</strong>
+  <a href="/admin">← Back to Dashboard</a>
+</div>
+<div class="container">
+  <div class="info-card">
+    <div>
+      <h2>{{ info.name }} · {{ uid }}</h2>
+      <p>Batch {{ info.batch }} · {{ history|length }} messages</p>
+    </div>
+    <span class="badge">{% if history %}Active{% else %}No Activity{% endif %}</span>
+  </div>
+
+  {% if history %}
+  <div class="messages">
+    {% for msg in history %}
+    <div class="msg-row {{ msg.role }}">
+      <div class="msg-avatar">{% if msg.role == 'user' %}{{ info.name[:2].upper() }}{% else %}KU{% endif %}</div>
+      <div>
+        <div class="bubble">{{ msg.content }}</div>
+        <div class="msg-time">{{ msg.timestamp[:16].replace('T',' ') }}</div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="empty">
+    <p style="font-size:2rem">💬</p>
+    <p style="margin-top:10px">This student hasn't started chatting yet.</p>
+  </div>
+  {% endif %}
+</div>
+</body>
+</html>

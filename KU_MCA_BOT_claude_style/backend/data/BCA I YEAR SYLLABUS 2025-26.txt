@@ -1,0 +1,3501 @@
+SCHEME OF TEACHING 
+AND EVALUATION   
+BCA – I & II  SEMESTER   
+ 
+FACULTY  OF ENGINEERING  & TECHNOLOGY  
+2025 SCHEME  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MISSION  
+ 
+ 
+VALUES   
+ 
+- To develop  an ethical  and a competent  global  workforce  with an inquisitive  mind.  
+ 
+- To equip  the students  with professional  skills,  ethical  values  and competency.  
+- To offer  state of the art programs  by collaborating  with industry,  academia  and 
+society.  
+- To undertake  collaborative  & inter disciplinary  research for  overall  development.  
+- To develop  leaders  and entrepreneurs  for the real and sustainable  world  
+ 
+ 
+ 
+ 
+ 
+ 
+   
+EQUITY  
+The University will ensure  the 
+education  imparted  will be fair 
+and impartial.  EMPATHY  
+The University will imbibe a 
+culture  to understand  and share 
+the feelings of another.  EXCELLENCE  
+The University in its true spirit 
+will deliver  quality  education  and 
+chase perfection.  
+ 
+ 
+  
+EXPEDITIOUS  
+The University  will carry  out the day-to-day work 
+with speed  and efficiency  and adapt  quickly  to the 
+changes.  ETHICS  
+The University  will govern  and instill  stakeholders 
+with moral principles.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 
+VISION  
+ 
+BACHELOR OF COMPUTER APPLICATIONS (BCA)  
+ 
+Vision:  
+To be a leading source for globally competent professionals through strong teaching, 
+research and collaboration with industry and society  
+ 
+Mission:  
+1. To impart technical knowledge through innovative teaching and practical 
+applications.  
+ 
+2.  To adopt dynamic needs of industry through continuous curriculum development.  
+ 
+3.  To produce competent graduates with professional ethics and life skills . 
+ 
+Program Educational Objectives  
+PEO 1: The graduates are expected to work on cutting edge technolog ies in the IT 
+Industry.  
+ 
+PEO 2: The graduates are expected to acquire leadership skills.  
+ 
+PEO 3: The graduates acquire fundamental knowledge to take up higher education.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Program  Outcomes  
+PO1: Engineering Knowledge: Apply principles of mathematics, natural sciences, computing, 
+engineering fundamentals, and specialized engineering knowledge to develop solutions for 
+complex engineering problems.  
+ 
+PO2: Problem Analysis:  Identify, formulate, and analyse complex engineering problems by 
+reviewing  research  literature  and drawing well -founded  conclusions,  while  considering 
+sustainable development.  
+ 
+PO3: Design/Development of Solutions: Design innovative solutions for complex engineering 
+problems and develop systems, components, or processes that address ident ified needs,  
+considering public health and safety, whole -life cost, net -zero carbon goals, culture, society, and 
+environmental impact.  
+ 
+PO4: Conduct Investigations of Complex Problems: Utilize research -based knowledge to 
+investigate complex engineering problems, incorporating experiment design, modelling, data 
+analysis, and interpretation to derive valid conclusions.  
+ 
+PO5:  Engineering Tool Usage: Develop,  select,  and apply  appropriate  techniques,  resources,  and 
+modern engineering and IT tools, including prediction and modelling, while recognizing their 
+limitations in solving complex engineering problems.  
+ 
+PO6: The Engineer and the World: Assess and evaluate societal and environmental factors when 
+addressing  complex  engineering  problems,  considering  their impact  on sustainability  in relation  to 
+the economy,  health,  safety,  legal  frameworks,  culture,  and the environment.  
+ 
+PO7: Ethics : Uphold ethical principles, demonstrate commitment to professional integrity, respect 
+human  values,  and promote  diversity  and inclusion  while  adhering  to national  and international 
+laws.  
+ 
+PO8:  Individual and Team  Collaboration: Work  effectively  both independently  and as a member 
+or leader in diverse, multidisciplinary teams.  
+ 
+PO9: Communication: Communicate clearly and inclusively within the engineering community 
+and society, demonstrating the ability to write effective reports, develop design documentation,  
+and deliver  impactful  presentations  while  considering  cultural,  language,  and learning  differences.  
+ 
+PO10:  Project  Management and Finance: Apply  engineering  management  principles  and 
+economic decision -making  to one’s work, effectively  managing  projects  and contributing  as both  a 
+team member and leader in multidisciplinary environments.  
+ 
+PO11:  Life -Long  Learning:  Acknowledge  the importance  of continuous  learning  and cultivate  the 
+skills necessary for:  
+i) Independent  and sustained  self-improvement,  
+ii) Adaptability  to evolving  and emerging  technologies,  and 
+iii) Critical  thinking  in the broader  landscape  of technological  advancements  
+ 
+ 
+3 
+Program Specific Outcomes (PSOs)  
+PSO 1:  
+Apply the concepts of Data Structures and programming in the Design and Development of Software 
+products.  
+ 
+PSO 2:  
+Apply the concepts of Web technologies, Databases and AI to build Software Systems  
+ 
+ 
+ 
+ 
+ 
+Student’s Induction Program: Motivating (Inspiring) Activities under the Induction program – 
+The main aim of the induction program is to provide newly admitted students a broad 
+understanding of society, relationships, and values. Alo ng with the knowledge and skill of his/her 
+study, students’ character needs to be nurtured as an essential quality by which he/she would 
+understand and fulfil the responsibility as an engineer. The following activities are to be covered 
+in 21 days. Physica l Activity, Creative Arts, Universal Human Values, Literary, Proficiency 
+Modules, Lectures by Eminent People, Visits to Local areas, Familiarization with 
+Department/Branch and Innovation, etc. at the beginning of the 1st semester.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DEPARTMENT OF BACHELOR OF COMPUTER APPLICATIONS  
+Distribution of Courses in Undergraduate Program as  per Choice Based Credit System (CBCS) Proposed for UG 
+(BCA) Programs  
+FIRST YEAR; SEMESTER -I 
+Objective: Foundation, Understanding, Exploration & Ability to solve well defined problems  
+Course 
+Type  Course 
+Code  Title of the Course  Marks  Teaching  
+Hours/ week  
+ 
+Credit  Duration 
+of exams 
+(Hours)  
+            CIE 
+SEE  Total  L T  
+   P SL  Theory                  
+Practical  
+PC(IC)  25BCA110  Problem solving using C  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA120  Web Technologies  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA130  Mathematical Foundation for 
+Computer Applications  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA140   Fundamentals of Computers 
+and Information Technology  50 25 50 125 3 - 2 3 4 3 
+MC 25ENG160   Foundational  English  50 - 50 100 2 - - 1 2 2 
+MC 25KVK170 
+25KAK170  Vyavaharika Kannada / 
+Adalitha Kannada  100 - -- 100 1 - - 1 1 -- 
+MC 25CLS180   Computing and Life Skills for 
+an Engineer  50 - 50 100 1 - - 1 1 1 
+Total Marks  800 Semester  
+Credits     20 
+ 
+ 
+FIRST YEAR; SEMESTER -II 
+Objective: Foundation, Understanding, Exploration & Ability to solve well defined problems  
+Course 
+Type  Course 
+Code  Title  of the Course  Marks  Teaching  
+Hours/ week  
+ 
+Credit  Duration 
+of exams 
+(Hours)  
+            CIE 
+SEE  Total  L T  
+   P SL  Theory                  
+Practical  
+PC(IC)  25BCA210  Data Structures using C  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA220   Object Oriented Programming 
+using  JAVA  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA230  Discrete Mathematical 
+Structures  50 25 50 125 3 - 2 3 4 3 
+PC(IC)  25BCA240   Foundation Course in Trending 
+Technologies  50 25 50 125 3 - 2 3 4 3 
+MC 25HWS250  Health, Wellness, and Safety 
+Education.  50 - 50 100 1 - - 1 1 1 
+MC 25PWS260   Professional Writing Skills In 
+English  50 - 50 100 2 - - 1 2 2 
+MC 25ICO270  Indian Constitution  50 - 50 100 1 - - 1 1 1 
+Total Marks  750 Semester  
+Credits     20 
+ 
+ 
+ 
+ 
+ 
+Internal  (CIE) &  External  Evaluation  (SEE)  Scheme  
+ 
+For an integrated (IPCC) course with an L -T-P-SL marks distribution, the total marks are 125. These are 
+distributed as follows: 50 marks for Internal Assessment, 25 marks for Practical (Internal), and 50 m arks for 
+the External Examination (SEE). Two Internal Assessment (IA) tests will be conducted during the mid - 
+semester  and at the end of the semester . Each  test will carry  25 marks,  and the average  of the two tests will 
+be considered. The remaining 25 marks under Internal Assessment will be allocated based on additional 
+evaluations. A minimum of THREE assessments must be chosen from the options provided.  
+ 
+Exam  External 
+(SEE)  CIE Theory  (50) CIE Practical  (25) Total  
+Assessments   IA TEST  AAT1  AAT2  AAT3  Regul  Conduct  Viva - Lab  
+ (Two  tests 
+are scheduled  
+to be ***   arity*  ion & 
+Record*  Voce*  Exam**  
+ conducted)         
+ Average  of        
+ Two tests.         
+Max  Marks  50 25 15 5 5 5 5 5 10 125 
+Minimum  17.5 (18) 20 (40%)  12.5(13)  (50%)  50 
+Marks  (35%)     
+NOTE:  
+Student  required  to score  minimum  of 20 marks  in CIE theory  and 12.5(13)  marks  in CIE practical  to be eligible  to write  the SEE.  
+* Regularity,  conduction  & record  need  to be evaluated  for every  experiment.  
+** One or two Lab exams  need  to be conducted.  
+*** For IPPC  Courses  AAT1  always  refers  to Project -Based  Learning  (PBL).  Involving  Student  Presentation  on the following.  
+i. Motivation  of the Project  
+ii. Objective  of the Project  
+iii. Outcome  of the Project  
+ 
+ASSESSMENT  TOOLS:  
+1) Assignments  (Individual  and/or  Group)  
+2) Seminars  
+3) Oral/Online  Quizzes  
+4) Group Discussions  
+5) Case  Studies/Case  Lets 
+6) Practical  orientation  on Design  Thinking,  Creativity  & Innovation  
+7) Participatory  & Industry -integrated  Learning  
+8) Practical  Activitie s 
+9) Class Presentations  
+10) Analysis  of Industry/Technical/Business  Reports  
+11) Reports  on Guest  Lectures  / Webinars  / Industrial  Visits  
+12) Industrial  / Social  / Rural projects  
+13) Participation  in Seminars  
+14) Project -Based  Learning  
+15) Problem  Solving  Exercises  
+16) Simulation  Tasks  
+17) Technical  Presentation  
+ 
+ 
+ 
+ 
+8 
+Course  Name:  Problem Solving using C  
+Course  Code  25BCA11 0 CIE Marks (Theory)  50 
+  CIE Marks(Practical)  25 
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3 SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45 ) Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basic Computer Literacy  
+2. Logical Thinking and Problem -Solving Skills  
+3. Fundamental Mathematical Knowledge  
+4. Introduction to Programming Concepts  
+Course  objectives:  
+1. To learn the fundamentals of computers.  
+2. To understand the various steps in Program development.  
+3. To learn the syntax and semantics of C Programming Language.  
+4. To learn the usage of structured programming approach in solving problems.  
+Module -1 
+ Page No.  From: 1 to 50  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic  Problem Solving: Algorithm, characteristics of algorithm; Flowchart: 
+understand the different symbols  used to  design flowcharts. Draw flowchart 
+for the  problem.  
+Introduction to  C Programming:  Overview  of C;  History and Features of 
+C; Structure of a C Program  with Examples;  Creating  and Executing  a C 
+Program; Compilation  process  in C.  
+C Programming  Basic Concepts:  C Character Set;  C tokens - keywords, 
+identifiers, constants, and  variables;  Data  types;  Declaration  & initialization of  
+variables;  Symbolic  constants.  
+Practical  1. Write  algorithms for  basic  problems such  as finding  the 
+largest  of three  numbers,  calculating  the factorial  of a number,  
+and generating Fibonacci series.  
+2. Draw  flowcharts  for the above  algorithms  using  standard 
+symbols.  
+3. Write  a program  to add two numbers  and display  the result. 
+Discuss the structure  of the  C program (including headers, 
+main function, and return statement).  
+4. Write  a program  to demonstrate  the use of keywords, 
+identifiers, constants, and variables and symbolic 
+constants.  
+5. Write  a program  to declare  and initialize  variables  of different data 
+types (int, float, char, and double).  
+ 
+Team work and 
+self -learning   
+Assignment  
+ 1. What i s an algorithm? Explain any five characteristics of 
+an algorithm. And also write an algorithm for factorial of 
+number.  
+2. Discuss various symbols used in flowchart.  
+3. Explain basic structure of C program with example.  
+4. Write a short note on identifiers and data types.  
+Seminar  1. Importance and characteristics of C language  
+2.  C Tokens  
+Self-reading  1. Usage of C Tokens in C programs.  
+2. Symbolic constants.  
+Module -2 
+ Page No.  From: 51 to 85  
+Number of 
+hours of L T P SL  Total  
+9 0 6 9    24 
+engagement  
+ 
+Topic  Input and output with C: Formatted I/O functions - printf and scanf, 
+control  stings and escape sequences, output specifications with printf 
+functions; Unformatted I/O functions to read and display single  character and  
+a string - getchar, putchar, gets and  puts functions.  
+C Operators & Expressions: Arithmetic operators; Relational operators; 
+Logical operators; Assignment operators; Increment & Decrement operators; 
+Bitwise operators; Conditional operator;  Special operators; Expressions, 
+Types of Expressions, Operator Precedence and  
+Associativity,  Evaluation  of arithmetic  expressions;  Type  conversion,  
+Mathematical  functions.  
+Practical  1. Write  a program  to read and display  an integer,  a float,  and a character 
+using printf and scanf.  
+2. Write a  program  to demonstrate  the use of  different control 
+strings  and escape  sequences in printf  and scanf.  
+3. Write a C program to demonstrate unformatted I/O functions.  
+4. Write a C program to perform arithmetic operations.  
+5. Write a C program to demonstrate the use of relational and logic al 
+operators.  
+6. Write a  program  to demonstrate  the use of bitwise and 
+conditional operators.  
+ 
+Team work and 
+self-learning   
+Assignment  
+ 1. Explain the formatted I/O statements with example.  
+2. Explain the Unformatted I/O statements with example.  
+3. Write a short note  on Type conversion and Mathematical 
+functions.  
+4. Explain the following operators with example.  
+a. Arithmetic operators.  
+b. Relational operators  
+c. Logical operators.  
+Seminar  Expression and it’s evaluation  
+Self-reading  Basics of I/O statements ,Operators and Expressions  
+Module -3 
+ Page No.  From: 86 to 120  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9    24 
+Topic  Control Structures: Decision making Statements - Simple_if, if_else, 
+nested if_else,  else_if ladder,  Switch  Case,  goto.  Looping  Statements  - Entry  
+controlled  and exit controlled  statements, while, do -while, for loops, Nested 
+loops, break &  continue  statements;  
+Arrays: Arrays: One Dimensional arrays - Declaration, Initialization and 
+Memory representation; Two Dimensional arrays - Declaration, Initialization 
+and Memory representation, Processing Arrays.  
+Practical  1. Write  a program  to find the largest  of three  numbers using if -else 
+statements.  
+2. Write a  program  to classify  a student's grade based on 
+marks using  nested if -else and  else-if ladder.  
+3. Write  a program  to print  the day of the week  using  switch -
+case statements.  
+4. Write  a program  to print  the first 10 natural  numbers  using  
+a while loop.  
+5. Write  a program  to generate  the Fibonacci  series  using  a for loop.  
+6. Write a  program  to print a  multiplication table  using  nested 
+loops.  
+7.    A. Write  a program  to read and display  elements  of a one -
+dimensional array.  
+   B. Write  a program  to read and display  elements  of a two -
+dimensional array.  
+      8. Write  a program  to find the sum and average  of elements in an 
+array.  
+ 
+ 
+Team work and 
+self-learning   
+Assignment  
+ 1. Explain Simple if, If..else and switch case with syntax and 
+example.  
+2. Explain while, do -while and for loop with syntax and 
+example.  
+3. Define array. Write declaration and initialization of 1 -D 
+array with example.  
+4. Write declaration and initialization of 2 -D array with 
+example.  
+Seminar  Control Structures and Arrays  
+Self-reading  1. Importance of control structures in C  
+2. Why use Arrays.  
+Module -4 
+ Page No.  From: 121 to 150  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9    24 
+ 
+Topic  Strings:  Declaring  & Initializing  string  variables;  String  handling  functions  
+- strlen,  strcmp,  
+strcpy  and strcat.  
+User Defined Functions: Need for user defined functions; Format of C user 
+defined functions; Components  of user defined  functions  - return  type,  name,  
+parameter  list, function  body,  return statement  and function  call; Categories  of 
+user defined  functions  - With  and without  parameters and return type.  
+ 
+Practical  1. Write  a program  to demonstrate the  use of string handling 
+functions (strlen, strcmp, strcpy, strcat).  
+2. Write  a program  to find the square  of a number  using  a user -defined 
+function.  
+3. Write  a program  to calculate  the sum of two numbers using a function 
+with parameters and return  type.  
+4. Write  a program  to display a  message using  a function without 
+parameters and return type.  
+Team work and 
+self-learning   
+Assignment  
+ 1. Define string. Explain string handling functions with 
+example.  
+2. Explain components of user defined functions.  
+3. Explain Categories of user defined functions with 
+example.  
+Seminar  1. Strings in C – Fundamentals, Challenges, and Real -
+world Applications.  
+2. Advantages and disadvantages of user defined 
+functions.  
+Self-reading  1. Basics of strings and user defined functions.  
+Module -5 
+ Page No.  From: 151 to 180  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic  User  defined  data  types:  Structures  - Structure  Definition,  Advantages  of 
+Structure, declaring  structure variables, accessing structure members, 
+Structure members initialization, comparing structure variables, Array of 
+Structures, Embedded structures; Unions - Union definition, defining a 
+union, declaring union variables, accessing union members, u nion members 
+initialization; difference between Structures and Unions.  
+Pointers  in C: Understanding  pointers  - Declaring  and initializing  pointers,  
+accessing  address  
+and value  of variables  using  pointers;  Pointers  and Arrays;  Pointer  Arithmetic;  
+Advantages  and disadvantages of using pointers  
+Practical  
+1. Write  a program  to define  a structure  for a  student  (roll 
+number,  name,  marks)  and demonstrate  initialization  and 
+access  of structure members.  
+2. Write  a program  to create  an array  of structures  for students and  
+display their details.  
+3. Write  a program  to demonstrate  embedded  structures 
+(structure within a structure).  
+4. Write  a program  to define  a union  for different  data types  (int, 
+float,  char)  and demonstrate initialization and access of  
+union members.  
+5. Write a  program  to show  the memory usage difference between 
+structures and  unions.  
+6. Write a  program  to declare  and initialize pointers and  access the value 
+and address of variables using pointers.  
+7. Write  a program  to perform  pointer  arithmetic 
+(increment, decrement,  addition, subtraction).  
+8. Write  a program  to demonstrate  the relationship between pointers and 
+arrays.  
+Team work and 
+self-learning   
+Assignment  
+ 1. Differentiate between structure and union.  
+2. What is pointer? What are advantages and disadvantages of 
+pointer in C. 
+Seminar  1. Structures and Unions in C – Organizing Data 
+Efficiently.  
+2. Usage of pointers in memory.  
+ 
+Self-reading  Understanding the importance of Pointers and UDT’s in C.  
+ 
+ 
+Course Outcomes:  
+Course  Outcomes:  After  completing  this course  satisfactorily,  a student  will be able to: 
+   CO-1: Write  algorithms,  flowcharts  for given  problems  
+   CO-2: Read, understand and trace  the execution of programs written in C Language    and Write    
+the C code for a given problem  
+  CO-03: Implement  different  programming  constructs  and decomposition  of problems  into 
+functions.  
+   CO-04: Use  and implement data  structures  like arrays and  structures  to obtain  solutions.  
+ CO-05: Define  and use of pointers  with simple programs.  
+Text Book :  
+1. Balaguruswarny:  Programming  in ANSI  C, Tata McGraw -Hill. 
+Reference  Books:  
+2. Brian  W. Kernighan  and Dennis  M. Ritchie:  The C Programming  Language,  PHI 
+3. V. Rajaraman:  Fundamentals  of Computers,  PHI(EEE).  
+4. Kamthane,  Programming  with ANSI  and Turbo  C. Pearson  Education,  Asia.  
+5. Herbert  Schildt:  C. The complete  reference,  4th edition.  
+6. Yeshwant  Kanetkar:  Let us C, BPB  Publications.  
+7. Rajesh  Hongal  Computer  Concepts  and C Programming.  
+E-References:  
+1. https://nptel.ac.in/courses/106105085   NPTEL Online course  
+2. https://www.w3schools.com/c/   W3Schools – C Programming Tutorial  
+3. https://www.programiz.com/c -programming  Programiz – Learn C Programm ing 
+ 
+ 
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+                Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+Course Name: Web Technologies  
+Course  Code  25BCA120  CIE Marks(Theory)  50 
+  CIE Marks(Practical)  25 
+Teaching  
+Hours/Week  
+(L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of 
+Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Understanding of How the Internet Works  
+2. Problem -Solving & Logic  
+Course  objectives:  
+CO1 . To introduce students to the structure and syntax of HTML, enabling them to create and                            
+design basic web pages with properly formatted content, links, images, tables, and forms.  
+CO2.  Identify tags, attributes and the styles among them needed for a finding the solution to        
+specific problem.  
+CO3.  Demonstrates how to create web applications  with XHTML, CSS, and JavaScript.  
+CO4 . Demonstrate understanding and use of JavaScript, different Event handling mechanisms for 
+faster and efficient application development.  
+CO5.  Identify and describe common user interface components to design GUI using XHTML, CSS, 
+and JavaScript  
+Module -1 
+ Page No.1  From: 80 
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic :  Fundamentals:  Internet, WWW, Web Browsers and Web Servers, URLs, MIME, 
+HTTP, Security, the Web Programmers Toolbox. Introduction to html, XHTML: Basic 
+syntax, Standard structure, Basic text mark -up, Images, Hypertext Links, Lists, Tables, 
+Forms, Frames  
+Practical  1. Write an XHTML Program to demonstrate basic html tags.  
+2. Write an XHTML Program to demonstrate different types of lists.  
+3. Write an XHTML Program to demonstrate image tag and its attribute.  
+4. Write an XHTML Program to create user login form.  
+ 
+ 
+Team wor k and 
+self -learning   
+Assignment  
+ Design and Develop the website for your family using XHTML, 
+html5 tags.  
+Seminar  Present the web technologies tools and its importance  
+Self-reading  1. Web Terminologies and understanding client -server 
+architecture.  
+2. Difference between html, Xhtml and html5.  
+Module -2 
+ Page No. 95 From: 126 
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+ Cascading Style Sheet (CSS):  Introduction, Levels of style sheets, Style specification 
+formats, Selector forms, Property value forms, Font properties, List properties, Color, 
+Alignment of text, The box model, Background images, The and tags, Conflict 
+resolution.  
+Practical  1. Write an XHTML Program to demonstrate image as Link and apply inline 
+styles.  
+2. Write an XHTML Program to create Time Table and apply internal style.  
+3. Write an XHTML Program to demonstrate the anchor tag <a> and apply 
+external styles.  
+ 
+Team work and 
+self-learningP1 -
+4  
+Assignment  
+ 1. Identify the difference between different levels of style sheets 
+and it scenario to apply.  
+Seminar  1. Presentation on different selector forms  
+ 
+Self-reading  1. CSS3 importance and it applications in web development.  
+ 
+Module -3 
+ Page No. 133 From: 181 
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+ The Basics of JavaScript:  Overview of JavaScript, Object orientation and JavaScript, 
+Syntactic characteristics, Primitives, operations, and expressions, Screen output and 
+keyboard input, Control statements, Object creation and modification, Arrays, 
+Functions, Constructors, Pattern  matching using regular expressions, Errors in scripts, 
+Example  
+Practical  1. Write a Java Script Program to create application form and apply validations.  
+2. Write a Java Script Program print the Fibonacci series up to N using java script  
+3. Write a Java Script Program to perform the math operations using java script.  
+ 
+Team work and 
+self-learning   
+Assignment  
+ 1. Write about JavaScript features and applications  
+2. Explain the JavaScript Control statements.  
+ 
+Seminar  1. Presentation on different validations in JavaScript.  
+2. Object orientation JavaScript.  
+Self-reading  1. Develop the commercial website using the combination of 
+html5, CSS and JavaScript.  
+Module -4 
+ Page No. 189 From: 225 
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+  
+  JavaScript and  HTML Documents:  The JavaScript execution environment, 
+The Document Object Model, Element access in JavaScript, Events and event 
+handling, handling events from the Body elements, Button elements, Text box 
+and Password elements, The DOM 2 event model, the n avigator object, DOM 
+tree traversal and modification  
+Practical  1. Write a Java Script Program to find reverse of given number using external java 
+script using button events.  
+2. Write a JavaScript program to find the factorial of given number using keyboard 
+events.  
+3. Write a JavaScript program to validate the password management rule.  
+Team work and 
+self-learning   
+Assignment  1. Write about the JavaScript events and events handlers.  
+2. Draw DOM tree for family website.  
+Seminar  1.presentation on Mouse events workings  
+Self-reading  1. How to add dynamic documents to the websites . 
+ 
+Module -5 
+ Page No. 229 From: 260 
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+  
+  Dynamic documents with JavaScript:  Introduction, positioning elements, Moving 
+elements, Element visibility, Changing colors and fonts, Dynamic content, Stacking 
+elements, locating the mouse cursor, Reacting to a mouse click, slow movement of 
+elements, Dragging and dropping elements.  
+Practical  1. Write a Java Script Program to demonstrate Event Handling - Background Color 
+Change  
+2. Write a JavaScript Program to demonstrate the stacking of elements.  
+3. Write a JavaScript Program to demonstrate the locating mouse cursors.  
+Team work and 
+self-learning  
+Assignment  
+ 1. Applications of JavaScript in terms of Dynamic nature.  
+2. Dragging and dropping working style and its merits  
+Seminar  1. Presentation on dynamic login page life cycle.  
+2. Presentation on web content management.  
+Self-reading  1. Understanding the Dynamic Web documents.  
+ 
+Course Outcomes:  
+CO-1: Be familiar with different web design theories and terminology.  
+CO-2:  Analyze a web page and identify its elements and attributes  
+CO-3: Create web pages using XHTML and Cascading Style She ets. 
+CO-4: Design Web pages and performing events using JavaScript  
+CO-5: Build dynamic web pages using JavaScript (Client side programming)  
+Text Books  
+Robert W. Sebesta: Programming the World Wide Web, 4th Edition, Pearson Education, 2008.  
+ 
+References:  
+1. M. Deitel, P.J. Deitel, A. B. Goldberg: Internet & World Wide Web How to Program, 4th 
+Edition, Pearson Education, 2004.  
+2. Chris Bates: Web Programming Building Internet Applications, 3rd Edition, Wiley India,2007.  
+3. Xue Bai et al: The web Warrior Guide to Web Programming, Cengage Learning, 2003.  
+4. M Srinivasan: Web Technology Theory and Practice, Pearson Education,  2012.  
+E-References: https://nptel.ac.in/courses/106106156  
+https://spoken -tutorial.org/  
+https://onlinecourses.swayam2.ac.in/nou24_cs09/preview  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Name:  Mathematical  Foundations  for Computer  Applications  
+Course  Code  25BCA130  CIE Marks  50 
+Teaching  Hours/Week(L:T:P:SL)  3:1:2:3  SEE Marks  50 
+Total Hours of Pedagogy 
+(L:T:P:SL)  120 
+(42:14:28:36)  Total  Marks  100 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basics  of Linear  Algebra  
+2. Basics  of Statistical  Methods  
+3. Basics  Numerical  Methods  
+Course  objectives:  
+1. Understand  the rank of a matrix  
+2. Represent the graphical representation of data 
+3.Understand the Differentiation of Algebraic 
+Functions  
+4. Solve  the problems  of complex  numbers  
+5. To justify  the Lagrange’s  and Newton’s  Divided  Difference  Method  
+Module -1 
+ Page  No. From:60 -85 (Shanthi  Narayana,  S.chand  publishing  
+N.Delhi)  
+Number of hours 
+of engagement  L T P SL Total  
+8 2 6 8 24 
+Topic: 
+Linear  Algebra  Rank  of a matrix,  Eigen  values  and Eigen  vectors,  Cayley  Hamilton  
+Theorem, Finding Inverse using Cayley Hamilton Theorem.  
+Practical  1. Write  Python  Program  on Finding  Rank  of Matrix.  
+2. Program  on finding  the eigenvalues  and eigenvectors  of a Matrix.  
+ 
+ 
+Team  work  and 
+self –
+learning   
+Assignment  1. Solving  problems  in rank of a matrix  
+2. Solving Problems related to Inverse using 
+Cayley Hamilton Theorem  
+Seminar  Applications  Eigen  values  and Eigen  vectors  
+Self -learning  1. Methods  of finding  Eigen  Values  and Eigen  vectors  
+2. Proof  of Cayley  Hamilton  Theorem  
+Module -2 
+ Page  No. From:  85-120 (V.K kapoor  and S.C Gupta  ,Sultan  
+New 
+Delhi)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+8 2 6 8 24 
+Topic:  
+Statistical  Methods  Introduction,  Definition  and scope  of Statistics,  Measures  of Mean,  
+Median, Mode,   Measures   of  dispersion   (Standard   deviation,   Mean   
+deviation   and 
+ Variance),  Analysis  of Frequency  Distributions,  graphical  representation  of 
+data, 
+Bar graph,  pie chart  and ogives.  
+ 
+Practical  1. Program on Measures of Central Tendency 
+(Calculating Mean, Median, and  Mode in 
+Python)  
+2. Program  on Measures  of Dispersion  
+(Calculating  Variance,  Standard  Deviation,  and Mean  Deviation  in 
+Python)  
+ 
+ 
+Team  work  
+and self-
+learning   
+Assignment  1. Presentation of tabular and graphical data 
+including ogives  
+2. Analysis  of Frequency  distribution  
+Seminar  Applications  of Statistics  
+Self-learning  1. Study  graphical  representation  of data 
+2. Solving  problems  on Equivalence  Relation  
+Module -3 
+ Page  No. From:101 -150 (Shanthi  Narayana,  S.Chand&  Co. 
+1998)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+8 4 6 6 24 
+Topic: 
+Differential 
+Calculus  Functions  and limits,  Continuity  of a function,  Differentiability  – 
+Simple Differentiation   of  Algebraic   Functions,   product   rule  and  
+quotient   rule– 
+Evaluation of First and Second order derivatives. Successive Differentiation 
+and Leibniz’s theorem (without proof) and related problems.  
+ 
+Practical  1. Program on Functions and 
+Limits (Evaluating Limits 
+Using SymPy)  
+2. Program  on Continuity  of a Function  
+(Checking  Continuity  of a Function  at a Point)  
+ 
+Team  work  
+and self-
+learning  Assignment  1. Create  a Continuity  of a function  
+2. Differentiability  – Simple  Differentiation  of 
+Algebraic  
+Seminar  Applications  on Continuity  and Differentiability  
+Self-learning  1. Simple  Differentiation  of Algebraic  Functions  
+2. Evaluation  of First and Second  order  derivatives  
+Module -4 
+ Page  No. From:  1 to 55 (3rd edition  ,E.B Staff  A D Snidar)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+10 2 6 6 24 
+ 
+Topic: 
+Complex Numbers  Addition and multiplication of complex numbers, Modulus, amplitude 
+form and conjugate of a complex number, real and imaginary parts. 
+Geometric representation  of the sum,  difference,  product  and quotient  
+of two complex  numbers as well as of the modulus, De -Moivre’s  
+theorem (without proof), roots of unity.  
+Practical  1.  Program  on Addition  and Multiplication  
+ 
+ 
+ 
+ 
+Team  work  
+and self-
+learning   
+Assignment  1. Proof  of product  and quotient  of two complex  
+numbers  
+2. Solve Geometric representation of the sum 
+and difference  
+ 
+Seminar  1. Write problems on  Complex number Addition 
+and Multiplication  
+2. Solve problems on Geometrical representation of 
+Sum and difference  
+ 
+Self-reading  1. Modulus, amplitude and conjugate of a 
+Complex Numbers  
+2. Practicing  De-Moivre’s  theorem,  roots  of unity.  
+Module -5 
+ Page  No. From: 139 -181. (Dr.P. Kandaswamy S Chand 
+publishing N.Delhi)  
+Number of 
+hours of 
+engagement  L T P SL Total  
+8 4 4 8 24 
+Topic:  
+Numerical  Methods  Isolation   of  roots,   Regula -Falsi   Method   and  Newton -Raphson   
+Method,  
+Interpolations:, Newton’s forward and backward interpolation , Lagrange’s 
+and Newton’s Divided Difference Method. (All formulas without proof)  
+ 
+Practical  1. Program  on Regula  Falsi  Method  
+2. Program  on Newton  Raphson  Method  
+3. Program  on Interpolation  
+ 
+Team  work  
+and self-
+learning  Assignment  Applications  of Interpolations  
+Seminar  Newton’s  forward  and backward  interpolation  
+Self-learning  Solving  problems  on Lagrange’s  and Newton’s  
+Divided Difference Method  
+Course  Outcomes:  
+CO1: - Apply  the Matrix  Methods  to solve  problems.  
+CO2 :- Understand  the basic  knowledge  and elaborative  concepts  of statistical  analysis.  
+CO3 :- Learning  the Fundamental  Concept  of Differential  calculus  
+CO:- Apply  and Analyze  the problems  related  to Complex  numbers  
+CO5 :- Apply  the basic  Concepts  of numerical  Methods.  
+Text  Books  and References:  
+1. Shanthi  Narayana,  A text book  of matrices.  S. Chand  publishing  N.Delhi  
+2. Fundamental  of Mathematical  Statistics -V.K kapoor  and S.C Gupta,  Sultan  New  Delhi.  
+3. Shanti  Narayan,  Differential  Calculus,  S. Chand  & Co. 1998.  
+4. Fundamentals  of Complex  Analysis  with Applications,  3rd edition  ,E.B Staff  A D Snidar  
+5. Dr. P. Kandaswamy  .Numerical  Methods  .S Chand  publishing  N.Delhi  
+ 
+E-References:  
+1. https://youtu.be/HItonQ_FekE?si=ZykTz16Gl6yrqhuc  – Linear  Algebra  
+2. https://youtu.be/1XlT3Y2oyAU?si=dkfdRaWaC1MrvZJe  – Statistical  Methods  
+3. https://youtu.be/u_bHtFatZQQ?si=tyA1v3hFaPohAThU  –Differential  Calculus  
+4. https://youtu.be/SP -YJe7Vldo?si=Rs9nKFZpCgPXJ5UM - Complex  Numbers  
+5. https://youtu.be/rWyTk9eubKM?si=2buxuba0fwdGI5zI - Numerical  Methods  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Name:  Fundamentals of Computers and Information 
+Technology  
+ 
+Course  Code  25BCA140  CIE Marks(Theory)  50 
+  CIE 
+Marks(Practical)  25 
+Teaching  Hours/Week  
+(L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of 
+Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  3 hrs  
+Pre-requisites:  
+1. Should have basic knowledge on computer.  
+2. Good knowledge to identify software & hardware.  
+3. Ability to operate the computer system.  
+Course  objectives:  
+CO1. Student will be able to design and develop MS -Word documents with formatting.  
+CO2. Student will be able to design and develop MS -Excel Applications  
+CO3.Student will be able to design  MS-Power point presentations,  
+CO4.Student will be able to design MS -Access database and its operations.  
+CO5: Students will gain a knowledge on Networking concepts.  
+ 
+Module -1 
+ Page No.  From:  
+Number of hours 
+of engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic :  Fundamentals of Computers:  Introduction to Computers - Computer 
+Definition, Characteristics of Computers, Evolution and History of 
+Computers, Types of Computers, Basic Organization of a Digital 
+Computer.  
+Input &  Output devices: Keyboard, Mouse, Joystick, Touch screen, 
+Scanner, Barcode reader. Biometric devices, CRT, LCD, LED monitors 
+Printer & its types.  
+Storage Devices: Primary & secondary memory: RAM, ROM, Hard disk, 
+CD-ROM, USB drive.  
+Practical  W  Design and Develop the Experiments as per syllabus alignments.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Explain the characteristics of a computer  in detail.  
+Discuss the Evolution of Computers.  
+Draw and explain the Basic Organization of a 
+Digital Co mputer  using a block diagram.  
+Seminar  Biometric Devices and Their Applications in Modern 
+Technology.  
+Self-reading  1. Future of Computing: Quantum and Edge 
+Computing  
+Module -2 
+ Page No.  From:  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic  
+ Software Concepts:  – Types of Software -System Software and Utility 
+Software; Computer Languages - Machine Level, Assembly Level & 
+High Level Languages, Program Translator –Assembler, Interpreter and 
+Compiler; Problem solving technique - Algorithm, Flowchart with 
+Examples.  
+Practical  W  Design and Develop the Experiments as per syllabus alignments.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ Types of Software  
+Program Translators  
+List advantages and disadvantages of interpreters  vs 
+compilers.  
+Seminar  Programming Languages  
+Self-reading  Softwares, Programing Languages,  algorithms, etc  
+Module -3 
+ Page No.  From:  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+ Data Representation:  
+Decimal, Binary, Octal, Hexadecimal number system, conversion from 
+one number system to another;  
+Computer Codes – BCD, Gray Code, ASCII and Unicode.  
+Memory unit : Bits, Bytes, Kilobytes, Giga bytes &Terabytes  
+Practical  W  Design and Develop the Experiments as per syllabus  alignments.  
+ 
+Team work 
+and self-
+learning  Assignment  Numbers conversions  
+Seminar  Discuss on Computer coding  
+Self reading  Memory systems.  
+Module -4 
+ Page No.  From:  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+  
+ Networking  & Internet concepts :  Need of Computer networks,  
+Types of  computer Networks LAN,WAN,MAN,PAN, Networks 
+Topologies, Protocols TCP/IP,FTP,SMTP,UDP. Internet vs Intranet, 
+IP Address, DNS, Web browsers & search engines, E -Mail: steps to 
+create E -Mail, advantages & disadvantages.  
+Practical  Design and Develop the Experiments as per syllabus alignments.  
+Team work 
+and self-
+learning   
+Assignment  
+ 1.Types of networks with neat diagrams  
+2. Discuss the Protocols.  
+Seminar  1Internet Vs Intranet  
+Self-reading  Email advantages, disadvantages  
+Module -5 
+ Page No.  From:  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic:  
+  
+ MS Office Tools:  Design a document with different formatting tools 
+using MS -Word and Mail -Merge concept in MS -Word application.  
+Design a presentation with various features available in MS -Power point 
+application.  
+Practical  Design and Develop the Experiments as per syllabus alignments.  
+Team work 
+and self-
+learning   
+Assignment  
+ MS Word: Document Design and Mail Merge  
+MS PowerPoint: Presentation Design  
+ 
+Seminar  MS Word – Formatting Tools  
+Self-reading  MS PowerPoint – Key Features  
+Course Outcomes:  
+CO-1 Be familiar with different MS Word Applications  
+CO-2 Analyze and ability to create mail merge application  
+CO-3 Create spread sheet applications for real world problems  
+CO-4 Design power point presentations for demonstrating the subject topics  
+CO-5 Create, insert, upda te the databases and tables.  
+Text Books  
+MS-Office Training Guide by S. Jain  
+ References:   
+1.   Fundamentals of Computers by Rajaraman V  
+2. Computer Fundamentals Paperback, by P. K. Sinha  
+3. Microsoft Office Access The Complete Reference.  
+4. MS-Office by Mr. Kalpesh Patel  
+5.   Computer Fundamentals by D.P. Nagpal  
+ 
+ 
+E-References:  
+1. https://www.tutorialspoint.com/word/index.html  
+2. https://www.w3schools.com/excel/  
+3. https://unacademy.com/content/bank -exam/study -material/computer -
+knowledge/ms -powerpoint/  
+4. https://www.netcomlearning.com/blog/what -is-microsoft -access -a-
+complete -guide  
+5. https://www.geeksforgeeks.org/introductio n-to-internet/  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1  2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3  3 3 
+PO6  - -- - 1 2 
+PO7  2   2 2 
+PO8  1 1  3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+FOUNDATIONAL  ENGLISH  
+ 
+Course  Code  25ENG160  CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  30:0:0:30  SEE Marks  50 
+Total  Hours  of 
+Pedagogy  60 Total  Marks  100 
+Credits  02 Exam  Hours  02 
+Course  Objective:  
+By the end of the course,  students will be able to: 
+COB -1: Understand the foundational rules and structure of English grammar. 
+COB -2: Apply  grammatical  concepts to  construct  clear  and effective  sentences. 
+COB -3: Identify  and correct  grammatical errors in  written and spoken  English.  
+COB -4: Develop  grammar skills  relevant  to academic and  technical communication.  
+COB -5: Build confidence in using  standard  English  in professional scenarios . 
+Module -1 
+ Number of 
+hours of 
+engagement  L T P SL Total  
+6 0 0 6 12 
+ 
+ 
+Topic  Noun,  Pronoun,  Adjective,  Verb,  Adverb,  Prepositions,  Conjunctions, 
+Interjections.  
+Sentence  types:  Declarative,  Interrogative,  Imperative,  Exclamatory. 
+Subject -Verb Agreement.  
+ 
+ 
+Practical  Sentence  building  exercises.  
+Identifying  parts  of speech  in paragraphs. 
+Group  storytelling  using  target  grammar.  
+Pair work: Transforming sentences  by changing  parts of  speech.  
+ 
+ 
+ 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning   
+ 
+Assignment  Grammar  app practice:  
+(e.g., Grammarly, British Council) 
+Worksheet  exercises  with answer  keys. 
+Online quizzes and flashcard apps.  
+Writing  a paragraph using all  8 parts of speech.  
+Seminar  “The Power of Word Choice: Exploring the 
+Impact of Parts of Speech” Demonstrate how 
+different parts of speech can influence the strength 
+and tone of a message.  
+Self-reading  Online Grammar Portal (Grammarly Blog) 
+Topics  like "Understanding  Sentence  Fragments 
+and Run -Ons" or "Parts  of Speech Overview" are 
+excellent for independent learning.  
+ 
+ 
+   
+Module -2 
+ Number of 
+hours of 
+engagement  L T P SL Total  
+6 0 0 6 12 
+ 
+Topic  Tenses:  Present,  Past,  Future,  Perfect,  and Continuous  Tenses. 
+Tense consistency in writing and speech.  
+Usage  of auxiliary  verbs.  
+Practical  Identify  and correct  the tense  inconsistency  in the given  paragraph. 
+Rewrite a dialogue maintaining tense consistency throughout.  
+ 
+ 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning   
+ 
+ 
+Assignment  Understand  the correct  usage  of present,  past, and 
+future tenses.  
+Distinguish  between  simple,  perfect,  and continuous 
+forms.  
+Apply  tense  consistency  in writing  and speech.  
+Use auxiliary  verbs  accurately  in various  tense  
+constructions.  
+Seminar  Common tense inconsistencies in student writing and 
+how to avoid them.  
+Tense  consistency  in academic vs.  creative writing.  
+Self-reading  Read  an editorial or blog post and note how tense is  
+maintained throughout.  
+Study  examples  of correct  and incorrect  tense  usage 
+and analyse why they work or don’t.  
+Module -3 
+ Number of 
+hours of 
+engagement  L T P SL Total  
+6 0 0 6 12 
+ 
+ 
+Topic  Simple,  Compound,  and Complex  Sentences. 
+Question formation (WH -questions, yes/no). 
+Active and Passive Voice.  
+Direct  and Indirect  Speech.  
+ 
+Practical  Question -answer interviews. 
+Group sentence formation games. 
+Active -to-passive rewriting tasks. 
+Script  reading  and transformation.  
+Team  work 
+and self - 
+learning  Assignment  Identify and label 10 sentences as simple, 
+compound, or complex. Rewrite each in another 
+form (e.g., change a simple sentence to complex).  
+Combine the following simple sentences to form 
+compound and complex ones without changing the 
+meaning.  
+Write  a 150-word  paragraph  using  at least  2 of each 
+type: simple, compound, and complex sentences  
+ 
+ Seminar  How does sentence structure affect clarity and style 
+in writing?  
+Why  is variety  in sentence  types  important  in 
+academic or creative writing?  
+What  are the common  mistakes  students  make  when 
+constructing compound or complex sentences?  
+Self-reading  Recording  and transcribing  own speech. 
+Sentence puzzle worksheets.  
+Peer correction  via online  platforms  (forums). 
+Grammar YouTube tutorials with exercises.  
+Module -4 
+ Number of 
+hours of 
+engagement  L T P SL Total  
+6 0 0 6 12 
+ 
+ 
+Topic  Adjective  and Adverb:  Degrees  and positioning. 
+Relative Clauses (who, which, that, etc.).  
+Conjunctions:  Coordinating,  Subordinating,  Correlative. 
+Prepositions and Prepositional Phrases.  
+ 
+Practical  Descriptive paragraph writing. 
+Linking  ideas  in group  discussions.  
+Clause connection challenge (sentence chaining). 
+Real-life simulation:  Giving  directions,  instructions.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning  Assignment  Identify  all adjectives  and adverbs  in the given  passage. 
+Classify them by degree (positive, comparative, 
+superlative) and explain their positioning.  
+Rewrite the sentences using the correct degrees of 
+comparison  (e.g.,  “good  → better  → best”)  and proper 
+positioning of modifiers.  
+Write 10 original sentences using a mix of adjectives 
+and adverbs in different degrees and positions. 
+Highlight e ach modifier used.  
+Seminar  How  does the positioning  of adjectives  and adverbs 
+affect sentence meaning and clarity?  
+What is the difference between “who,” “which,” and 
+“that” in relative clauses?  
+What  challenges  do learners  face in mastering 
+prepositions in English?  
+Self-reading  Reading  and annotating  texts  (focus  on connectors). 
+Word ladder activities with modifiers.  
+Self-quizzing  using apps  or books.  
+Blog commenting using  correct connectors.  
+ 
+ 
+   
+Module -5 
+ Number of 
+hours of 
+engagement  L T P SL Total  
+6 0 0 6 12 
+ 
+Topic  Articles  (a, an,  the). 
+Common  grammar  mistakes  (subject -verb,  pronouns,  punctuation). 
+Idiomatic expressions and phrasal verbs.  
+Capitalization Rules.  
+ 
+ 
+Practical  Grammar correction races (in teams). 
+Writing  and peer editing  formal  letters. 
+Presenting prepared speeches.  
+Grammar  scavenger  hunt (error spotting).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning  Assignment  Fill in the blanks  in the following  sentences  using  a, an, 
+or the. Explain your choices.  
+Identify  and correct  article  errors  in the given  
+paragraph.  
+Write a short descriptive paragraph (100 words) about 
+a place  or object  using  at least 5 correct  uses of articles.  
+Seminar  Why  is article  usage  challenging  for learners  from  non- 
+article languages?  
+When  is it appropriate  to omit articles  in English  
+writing?  
+What are the most common grammar errors in student 
+writing and how can they be avoided?  
+Self-reading  Editing  sample  essays  or emails.  
+Creating  a grammar  log of mistakes  and corrections. 
+Practicing with English writing forums.  
+Watching  English  interviews and  analyzing usage.  
+Course  Outcomes  (COs):  
+On successful  completion of  this course,  students  will be  able to: 
+CO-1: Analyze  and apply  correct grammatical structures in writing and  speech.  
+CO-2: Demonstrate appropriate use  of tenses, voice, and sentence  types.  
+CO-3: Construct  grammatically accurate and  coherent academic and technical documents.  
+CO-4: Identify  common errors and  effectively revise  written communication.  
+CO-5: knowledge  to improve  performance in interviews,  emails, and presentations . 
+Text Books  
+1. Raymond  Murthy - English  Grammar  in Use 
+2. Wren  &Martin -High  School  English  and Grammar  and Composition  
+References:  
+3. Purdue  Online  Writing  Lab (OWL) -https://owl.purdue.edu  
+4. Cambridge  Dictionary  Grammar  Guide -https://dictionary.cambridge.org  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+COMPUTING AND LIFE SKILLS  
+ 
+Course  Code  25CLS 180 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  1:0:0:1  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  30 
+(15:0:0:15)  Total  Marks  100 
+Credits  01 Exam  Hours  01 
+The course  will enable the  students,  
+COB1:  To equip  students  with essential  computing  skills  required  for engineering 
+applications.  
+COB2:  To develop  digital  literacy  skills  for effective  document  creation,  data analysis, 
+presentations, and professional communication.  
+COB3:  To provide  foundational  knowledge  of banking,  digital  transactions,  financial 
+planning, and taxation for effective personal finance management.  
+COB4:  To enhance  communication,  time management,  teamwork,  career  readiness,  and 
+entrepreneurial skills for professional success.  
+COB5:  To enhance  students'  ability  to adapt  to technological  advancements  and workplace 
+dynamics.  
+Module -1 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Fundamental 
+s of 
+Computing  Basics of Computer Hardware and Software. Operating Systems 
+(Windows/Linux). Overview Introduction to Cloud Computing and 
+Storage. Basics of Programming Logic (Flowcharts, Algorithms, 
+Pseudocode). Introduction to Typing skills with Type Racer . 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning   
+ 
+ 
+Self - 
+learning  Identify  and differentiate  between  basic  computer 
+hardware and software components  
+Understand  the role and types  of operating systems  
+Get a basic  introduction  to cloud  computing  and storage 
+services  
+Learn  the fundamentals  of programming  logic  using 
+flowcharts, algorithms, and pseudocode  
+Module -2 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Productivity 
+and Digital 
+Tools  Word Processing (MS Word/Google Docs). Spreadsheet Applications (MS 
+Excel/Google Sheets). Presentation Software (MS PowerPoint/Google   
+Slides).   Email   Etiquette   and  Professional  
+ 
+ 
+ Communication.  
+ Word 
+Processing 
+(MS Word  / 
+Google Docs)  Features  of a word processor  
+Basic  formatting:  headings,  bold,  italics,  bullet  points, 
+line spacing  
+  Page  setup,  inserting  images,  tables,  and hyperlinks  
+  Watch  
+Video  tutorial:  “Beginner’s  Guide  to Google  Docs  or MS 
+Word”  
+  Practice  Task  
+Team  work 
+and self - 
+learning   Create a  one-page resume  or assignment cover  page 
+Include:  heading,  name,  paragraph  text, bulleted  list, 
+image/logo, and footer  
+ Spreadsheet 
+s & 
+Presentation 
+Tools  Spreadsheet basics: cells, rows, columns, formulas 
+(SUM,  AVERAGE).  Simple charts  and sorting  data 
+Practice  Task  
+  Create  a student  marks table  
+  Calculate  total and average  marks  
+  Insert  a bar or  pie chart  of the marks  
+  Part B: Presentation  Tools  (30 mins)  
+  Read  
+  Creating  effective  slides:  titles,  bullet  points,  visuals, 
+transitions  
+  Do’s  and Don’ts of presenting  
+ Email 
+Etiquette & 
+Professional 
+Communicat 
+ion Read:  
+Structure of a professional email 
+Do’s  and Don’ts  of email  writing  
+Importance  of subject  lines,  greetings,  clarity,  tone,  and 
+signature  
+Watch  : 
+Video:  “How  to Write  a Professional  Email” 
+Practice Task:  
+Draft  an email  to a professor  requesting  an extension  for 
+an assignment  
+Subject  line 
+Greeting  
+Body  with reason  and polite  tone 
+Closing and signature.  
+Spring  Board Certification . 
+ 
+ 
+   
+Module -3 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Basics of Introduction  to Banking,  Digital  Banking  and Transactions,  Basics  of 
+Banking and Financial  Planning,  Budgeting,  Income,  Expenses,  and Savings.  
+Personal  Importance  of Emergency  Funds.  Introduction  to Tax Basics  (GST,  
+Finance.  Income  Tax Overview). Cyber  frauds and  its Prevention.  
+  Understand how  banking systems  work  and what  digital  
+  banking involves  
+Team  work 
+and self - 
+learning  Self- 
+learning  Learn  the essentials  of budgeting,  saving , and financial 
+planning  
+  Recognize  the importance  of emergency funds in 
+  personal  finance  
+  Gain  a basic understanding of  tax systems  like GST  and 
+  Income  Tax. 
+  Spring  Board Certification . 
+Module -4 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Life Skills  Effective  Communication  Skills  (Verbal  & Written).  Time  Management  
+and and Goal  Setting.  Critical  Thinking  and Decision -Making.  Teamwork,  
+Professional  Collaboration,  and Leadership.  
+Development   
+Team  work 
+and self - 
+learning  Self- 
+learning  Understand  the key components  of verbal  and written 
+communication  
+Learn  strategies  for managing  time  and setting 
+meaningful goals  
+Develop  basic  critical  thinking and decision -making  
+abilities  
+Explore  the values  of teamwork,  collaboration,  and 
+leadership.  
+Infosys  Spring  Board  Certification  course  on Time 
+management is Mandatory.  
+Module -5 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Career  Resume  Writing  and Interview  Skills.  Corporate  Culture  and Workplace  
+ 
+ 
+Readiness  and 
+Workplace 
+Etiquette  Behavior. Networking and Personal Branding. Entrepreneurship and 
+Innovation in Engineering. Create and personalize a LinkedIn profile to 
+enhance professional exposure.  
+Team  work 
+and self - 
+learning  Self- 
+Learning  Learn  to craft a professional  resume  tailored  to specific 
+roles  
+Prepare  for interviews  with confidence  and clarity 
+Understand workplace behaviour and corporate 
+professionalism  
+Explore  networking , personal branding , and 
+entrepreneurship  mindset  
+Recognize  the value  of innovation  in engineering 
+careers.  
+CO1:  Demonstrate  proficiency  in basic  computing  and digital  tools  used in engineering. 
+CO2: Apply logical thinking and problem -solving techniques to real -world engineering 
+challenges.  
+CO3:  Students  will manage  banking,  digital  payments,  budgeting,  savings,  and basic 
+taxation effectively.  
+CO4:  Students  will enhance  communication,  time management,  critical  thinking,  and 
+leadership skills for effective teamwork and decision -making.  
+CO5:  Develop  career -oriented  skills  such as resume  writing,  interview  preparation,  and 
+workplace etiquette.  
+Text Books:  
+Fundamentals  of Computers – E. Balagurusamy  
+Computing  Essentials  – Timothy  J. O'Leary  & Linda  I. O'Leary 
+Soft Skills: Enhancing Employability – M. S. Rao 
+Fundamentals  of Financial  Management  – Prasanna  Chandra  
+Reference  Books:  
+Digital  Literacy for  Dummies  – Faithe Wempen  
+Financial Literacy by SEBI:  www.sebi.gov.in  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+COMPUTING AND LIFE SKILLS  
+ 
+ 
+Course  Code  25CLS 180 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  1:0:0:1  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  30 
+(15:0:0:15)  Total  Marks  100 
+Credits  01 Exam  Hours  01 
+The course  will enable the  students,  
+COB1:  To equip  students  with essential  computing  skills  required  for engineering 
+applications.  
+COB2:  To develop  digital  literacy  skills  for effective  document  creation,  data analysis, 
+presentations, and professional communication.  
+COB3 : To provide  foundational  knowledge  of banking,  digital  transactions,  financial 
+planning, and taxation for effective personal finance management.  
+COB4:  To enhance  communication,  time management,  teamwork,  career  readiness,  and 
+entrepreneurial skills for professional success.  
+COB5:  To enhance  students'  ability  to adapt  to technological  advancements  and workplace 
+dynamics.  
+Module -1 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Fundamental 
+s of 
+Computing  Basics of Computer Hardware and Software. Operating Systems 
+(Windows/Linux). Overview Introduction to Cloud Computing and 
+Storage. Basics of Programming Logic (Flowcharts, Algorithms, 
+Pseudocode). Introduction to Typing skills with Type Racer . 
+ 
+ 
+ 
+Team  work 
+and self - 
+learning   
+ 
+ 
+Self - 
+learning  Identify  and differentiate  between  basic  computer 
+hardware and software components  
+Understand  the role and types  of operating systems  
+Get a basic  introduction  to cloud  computing  and storage 
+services  
+Learn  the fundamentals  of programming  logic  using 
+flowcharts, algorithms, and pseudocode  
+Module -2 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Productivity 
+and Digital 
+Tools  Word Processing (MS Word/Google Docs). Spreadsheet Applications (MS 
+Excel/Google Sheets). Presentation Software (MS PowerPoint/ Google  
+Slides).   Email   Etiquette   and  Professional  
+ 
+ 
+ Communication.  
+ Word 
+Processing 
+(MS Word  / 
+Google Docs)  Features  of a word processor  
+Basic  formatting:  headings,  bold,  italics,  bullet  points, 
+line spacing  
+  Page  setup,  inserting  images,  tables,  and hyperlinks  
+  Watch  
+Video  tutorial:  “Beginner’s  Guide  to Google  Docs  or MS 
+Word”  
+  Practice  Task  
+Team  work 
+and self - 
+learning   Create a  one-page resume  or assignment cover  page 
+Include:  heading,  name,  paragraph  text, bulleted  list, 
+image/logo, and footer  
+ Spreadsheet 
+s & 
+Presentation 
+Tools  Spreadsheet basics: cells, rows, columns, formulas 
+(SUM,  AVERAGE).  Simple charts  and sorting  data 
+Practice  Task  
+  Create  a student  marks table  
+  Calculate  total and average  marks  
+  Insert  a bar or  pie chart  of the marks  
+  Part B: Presentation  Tools  (30 mins)  
+  Read  
+  Creating  effective  slides:  titles,  bullet  points,  visuals, 
+transitions  
+  Do’s  and Don’ts of presenting  
+ Email 
+Etiquette & 
+Professional 
+Communicat 
+ion Read:  
+Structure of a professional email 
+Do’s  and Don’ts  of email  writing  
+Importance  of subject  lines,  greetings,  clarity,  tone,  and 
+signature  
+Watch  : 
+Video:  “How  to Write  a Professional  Email” 
+Practice Task:  
+Draft  an email  to a professor  requesting  an extension  for 
+an assignment  
+Subject  line 
+Greeting  
+Body  with reason  and polite  tone 
+Closing and signature.  
+Spring  Board Certification . 
+ 
+ 
+   
+Module -3 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Basics of Introduction  to Banking,  Digital  Banking  and Transactions,  Basics  of 
+Banking and Financial  Planning,  Budgeting,  Income,  Expenses,  and Savings.  
+Personal  Importance  of Emergency  Funds.  Introduction  to Tax Basics  (GST,  
+Finance.  Income  Tax Overview). Cyber  frauds and  its Prevention.  
+  Understand how  banking systems  work  and what  digital  
+  banking involves  
+Team  work 
+and self - 
+learning  Self- 
+learning  Learn  the essentials  of budgeting,  saving , and financial 
+planning  
+  Recognize  the importance  of emergency funds in 
+  personal  finance  
+  Gain  a basic understanding of  tax systems  like GST  and 
+  Income  Tax. 
+  Spring  Board Certification . 
+Module -4 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Life Skills  Effective  Communication  Skills  (Verbal  & Written).  Time  Management  
+and and Goal  Setting.  Critical  Thinking  and Decision -Making.  Teamwork,  
+Professional  Collaboration,  and Leadership.  
+Development   
+Team  work 
+and self - 
+learning  Self- 
+learning  Understand  the key components  of verbal  and written 
+communication  
+Learn  strategies  for managing  time  and setting 
+meaningful goals  
+Develop  basic  critical  thinking and decision -making  
+abilities  
+Explore  the values  of teamwork,  collaboration,  and 
+leadership.  
+Infosys  Spring  Board  Certification  course  on Time 
+management is Mandatory.  
+Module -5 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Career  Resume  Writing  and Interview  Skills.  Corporate  Culture  and Workplace  
+ 
+ 
+Readiness  and 
+Workplace 
+Etiquette  Behavior. Networking and Personal Branding. Entrepreneurship and 
+Innovation in Engineering. Create and personalize a LinkedIn profile to 
+enhance professional exposure.  
+Team  work 
+and self - 
+learning  Self- 
+Learning  Learn  to craft a professional  resume  tailored  to specific 
+roles  
+Prepare  for interviews  with confidence  and clarity 
+Understand workplace behaviour and corporate 
+professionalism  
+Explore  networking , personal branding , and 
+entrepreneurship  mindset  
+Recognize  the value  of innovation  in engineering 
+careers.  
+CO1:  Demonstrate  proficiency  in basic  computing  and digital  tools  used in engineering. 
+CO2:  Apply logical thinking and problem -solving techniques to real -world engineering 
+challenges.  
+CO3:  Students  will manage  banking,  digital  payments,  budgeting,  savings,  and basic 
+taxation effectively.  
+CO4:  Students  will enhance  communication,  time management,  critical  thinking,  and 
+leadership skills for effective teamwork and decision -making.  
+CO5:  Develop  career -oriented  skills  such as resume  writing,  interview  preparation,  and 
+workplace etiquette . 
+Text Books:  
+Fundamentals  of Computers – E. Balagurusamy  
+Computing  Essentials  – Timothy  J. O'Leary  & Linda  I. O'Leary 
+Soft Skills: Enhancing Employability – M. S. Rao 
+Fundamentals  of Financial  Management  – Prasanna  Chandra  
+Reference  Books:  
+Digital  Literacy for  Dummies  – Faithe Wempen  
+Financial Literacy by SEBI:  www.sebi.gov.in  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Name:  DATA STRUCTURES USING C  
+Course  Code  25BCA210  CIE Marks(Theory)  50 
+  CIE Marks(Practical)  25 
+Teaching  Hours/Week  (L:T:P:SL)  3:0:2:3  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  120 
+(45:0:30:45)  Total  Marks  125 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Programming fundamentals.  
+2. Mathematical background  
+3. Problem solving and logical thinking  
+4. Knowledge on pointers and dynamic memory allocation.  
+Course  objectives:  
+1. To impart  the basic  concepts  of data structures  and algorithms  
+2. To understand  concepts  about  searching and  sorting  techniques  
+3. To understand  basic  concepts  about  stacks, queues,  lists, trees and  graphs.  
+4. To understanding about writing algorithms and systematic approach in solving 
+problems  with the help of fundamental data structures.  
+5. To understand  concepts  about  trees and  graphs.  
+Module -1 
+ Page No.  From: 1 to 50  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic  Introduction to Data structures: Definition; Types of data 
+structures - Primitive & Non - primitive, Linear and Non -linear; 
+Operations on data structures. Algorithm Specification, 
+Performance Analysis, Performance Measurement  
+Recursion:  Definition;  Types  of recursions;  Recursion  Technique  
+Examples  - Fibonacci  numbers, GCD,  Factorial, Comparison 
+between iterative  and recursive  functions.  
+Practical  1. Write  a recursive  function  to compute  the Fibonacci  sequence  up 
+to n terms.  
+2. Write  a recursive  function  to find the GCD  of two numbers.  
+3. Write  a recursive  function  to compute  the factorial  of a given  
+number.  
+ 
+ 
+Team work 
+and self –
+learning   
+Assignment  
+ 1. What is Data Structure? Explain the 
+classification of data structures with a neat 
+diagram.  
+2. Discuss Asymptotic Notations.  
+3. Define Recursion. Explain different types of 
+recursion with example.  
+4. Explain the following with example.  
+a. GCD  
+b. Factorial  
+c. Fibonacci  
+Seminar  Classification of Data structures, recursion and its 
+examples.  
+Self-reading  1. Operations on  Data Structures  
+2. Recursion and its examples.  
+Module -2 
+ Page No.  From: 51 to 85  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic  Arrays: Basic Concepts, Definition, Declaration, Initialization, 
+Operations on arrays; Types of arrays; Arrays as abstract data 
+types (ADT); Representation of Linear Arrays in memory; 
+Traversing line arrays; Inserting and deleting elements; Sorting : 
+Selection sort, Bubble sort, Quick sort, Merge sort, Insertion sort; 
+Sear ching : Sequential Search, Binary search; Iterative and  
+Recursive  searching;  multidimensional  Arrays,  representation  of 
+multidimensional  Arrays,  
+Sparse  matrices.  
+Practical  1. Write  a program  to perform  insertion,  deletion,  
+and traversal  of elements  in a one-dimensional 
+array.  
+2. Write  a program  to implement  and test various  
+array operations  (traversing, searching, 
+insertion, deletion) on a two -dimensional 
+array.  
+3. Implement  Selection  Sort and analyze  its time 
+complexity.  
+4. Implement  Bubble  Sort and analyze  its time complexity.  
+5. Implement  Quick  Sort and analyze  its time complexity.  
+6. Implement  Insertion  Sort and analyze  its time 
+complexity.  
+7. Implement  Merge  Sort and analyze  its time complexity.  
+8. Implement  Sequential  Search  and analyze  its 
+performance.  
+9. Implement  Binary  Search  and compare  its 
+performance  with Sequential Search.  
+10. Write  a program  to represent  and perform  
+operations  on a sparse  matrix  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain memory representation of linear 
+array.  
+2. Explain Linear and Binary search with 
+example.  
+3. Explore about Sparse matrix.  
+4. Explain the following sorting techniques 
+with example.  
+d. Bubble sort  
+e. Selection sort  
+f. Quicksort  
+Seminar  Arrays, Sorting and Searching techniques  
+Self-reading  Focus on applications of arrays ,sorting and 
+searching.  
+Module -3 
+ Page No.  From: 86 to 120  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+ 
+Topic  Stacks: Basic Concepts, Definition and Representation of stacks; 
+Operations on stacks; Applications of stacks; Infix, postfix and 
+prefix notations; Conversion from infix to postfix using stack; 
+Evaluation of postfix expression, Tower of Hanoi.  
+Queues: Basic Concep ts, Definition and Representation of 
+queues; Types of queues - Simple queues, Circular  queues, 
+Double ended  queues, Priority  queues; Operations on  Simple  
+queues;  
+Practical   1.  Implement  a stack  using  arrays  and perform  
+operations  like push,  pop, and display.  
+2.  Write  a program  to convert  an infix  expression  to a 
+postfix  expression -using  stack.  
+3. Write  a program  to evaluate  a postfix  expression -using  stack.  
+4. Implement  the Tower  of Hanoi  problem  using  recursion.  
+5. Implement  a simple  queue  using  arrays  and perform  
+operations  like enqueue, dequeue, and display.  
+ 
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. What is stack? Explain push, pop and 
+display operations with example.  
+2. Write any five applications of stack.  
+3. Explain Tower of Hanoi with example.  
+4. What is Queue? Explain different types of 
+queue with example.  
+Seminar  Importance of stacks and Queues in real world 
+applications  
+Self-reading  Focus on applications of Stacks and Queues.  
+Module -4 
+ Page No.  From: 121 to 150  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic  Dynamic  memory  allocation:  Static  & Dynamic  memory  
+allocation;  Memory  allocation and  de- allocation functions - 
+malloc, calloc, realloc and free.  
+Linked list: Basic Concepts, Definition and Representation  of 
+linked list, Types of linked lists - Singly linked list, doubly liked 
+list, Header liked list, Circular linked list; Representation of 
+single Linked list in Memory; Operations on  Singly linked lists – 
+Traversing, Searching, Insertion,  Deletion;  Memory  allocation;  
+Garbage  collection.  
+Practical  1. Write a program to dynamically allocate memory for 
+an array and perform operations on it using malloc, 
+calloc, realloc, and  free. 
+ 
+2. Implement  a singly  linked  list and perform  operations  
+like insertion,  deletion, and traversal.  
+ 
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. What is DMA? Explain DMA functions 
+with examples.  
+2. Define Linked list. Mention different types 
+of linked list.  
+3. Write a short note on Header Linked List.  
+Seminar  Advantages of DMA functions and how linked list 
+helpful in real world applications.  
+Self-reading  Discuss on different types of linked list  
+Module -5 
+ Page No.  From: 151 to 180  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9     24 
+Topic  Trees: Definition; Tree terminologies –node, root node, parent 
+node, ancestors of a node, siblings,  terminal  & non-terminal  
+nodes,  degree  of a node,  level,  edge,  path, depth;  Binary  tree: 
+Type of binary trees - strict binary tree, complete binary tree, 
+binary search tree and  heap tree; Array representation of  binary  
+tree. Traversal  of binary tree; pre order, in order and  Post order  
+traversal;  Reconstruction  of a binary  tree when  any two of the 
+traversals  are given.  
+Practical  1. Write  a program  to implement  a binary  tree and 
+perform  pre-order,  in-order, and post -order traversals.  
+2. Implement a binary search tree (BST) and perform 
+operations like insertion, deletion, and searching.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 1. What is Binary tree? Explain different types 
+of binary tree with example.  
+2. Write an algorithm for Inorder, Preorder 
+and Postorder traversal.  
+3. Explain the following with example.  
+a. BST 
+       b. Heap Data Structure  
+Seminar  Binary Tree and its traversals , applications of BST  
+Self-reading  How data is organized in trees and operations on 
+trees.  
+Course Outcomes:  After  completing  this course  satisfactorily,  a student  will be able 
+to: 
+    CO-01:Describe  how arrays,  linked  structures,  stacks,  queues,  trees  are 
+represented  in memory and used by algorithms  
+    CO-02:Describe  common  applications  for arrays,  linked  structures,  stacks,  queues,  
+trees 
+    CO-03:Write  programs  that use arrays,  linked  structures,  stacks,  queues,  trees,  
+    CO-04:Compare  alternative  implementations  of data structures  with respect  to 
+performance  
+    CO-05: Describe  the concept  of recursion;  give examples  of its use. 
+  CO-06: Discuss  the computational  efficiency  of the principal  algorithms  for 
+sorting, searching.  
+. 
+Text Books and References:  
+Text  Books:  
+1. Kamthane:  Introduction  to Data  Structure  in C, Pearson  Education  2005.  
+2. Langsam,  Ausenstein  Maoshe  & M. Tanenbaum  Aaron,  Data  Structure  
+using C  and C++ Pearson Education.  
+References:  
+      1.  Weiss:  Data  Structure  and Algorithm  Analysis  in C, IInd Edition,  Pearson  
+Education.  
+      2. Lipschutz:  Schaum's  outline  series  Data  Structures,  Tata McGraw  Hill. 
+      3. Tenenbaum:  Data  Structures  using  C, Pearson  Education  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Name:  Object Oriented Programming Using Java  
+ 
+Course  Code   25BCA220  CIE Marks(Theory)  50 
+   CIEMarks(Practical)  25 
+Teaching  
+Hours/Week  
+(L:T:P:SL)   3:0:2:3  SEE Marks  50 
+Total  Hours  of 
+Pedagogy  
+(L:T:P:SL)   120 
+(45:0:30:45)  Total  Marks  125 
+Credits   04 Exam  Hours  03 
+1. Basic knowledge of programming skills to design & develop . 
+2. Familiarity with any one high -level programming language like C / C++ . 
+Course  objectives:  
+1. Students will gain the skills & knowledge on fundamentals of Java programming.  
+2. Students will learn to implement OOP’s concepts with Java  
+3. Students will be able to learn techniques to solve real -world s cenario.  
+4. Students will be able to design GUI applications.  
+5. Students will demonstrate advanced features such as multithreading, collections framework, 
+and Swing features  
+ Module -1 
+  Page No.  From: 1 to 141  
+ Number of 
+hours of 
+engagement  L T P SL  Total  
+ 9 0 6 9     27 
+ 
+Topic :   Introduction to Java:  Basics of Java programming (History, Features, 
+advantages, JDK & JVM architecture ,Structure of Java Program &  
+OOP’s concepts), Data types, Variables, Operators, Control structures 
+including selection, Looping, Java methods, Overloading, Math class, 
+Arrays in java.  
+Practical   1. Program to find largest of  3 numbers using ‘if -else’ statement  
+2. Program to find factorial of a given positive number using loop  
+3. Program to find sum of two integers & two float numbers 
+using function overloading.  
+4. To find the area and circumference of the circle using Math 
+function by accepting the radius from the user.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Team work 
+and self -
+learning   Assignment  
+ 1. Demonstrate on JVM architecture with a 
+neat diagram  
+2. List and explain on OOPs concepts in Java  
+3. Write a note on Arrays with their syntax of 
+declaration.  
+ Seminar  1.  Demonstrate on Structure of Java Program, 
+Method Overloading in java.  
+2. Use of Math class with an example  
+ Self-reading  1. Study History of Java, Java tokens.  
+2. Control structures including selection & looping.  
+ Module -2 
+  Page No.  From: 142 to 167  
+ Number of 
+hours of 
+engagement  L T P SL  Total  
+ 9 0 6 9     24 
+Topic:  
+  Objects and Classes:  Basics of objects and classes in java, Constructors, 
+Finalizer, Visibility modifiers, Methods and objects, Inbuilt classes like 
+String, Character, String Buffer, File, this reference, wrapper classes.  
+Practical   1.Program  demonstrating object initialization through a constructor.  
+2.Program to demonstrate on string and string functions  
+3.Program, to convert objects into the primitive types.  
+4.Program to illustrate on visibility modifiers.  
+ 
+ 
+ 
+Team work 
+and self -
+learning    
+Assignment  
+ 1.Illustrate on different access specifiers  with an 
+example.  
+2.What is constructor? Explain on different types of 
+constructors.  
+3.Use of this keyword with  example.  
+ 
+ Seminar  1.Develop a code on strings & string functions in  
+java.  
+2.Wrapper  classes  
+ Self-reading  1.Study on types of constructors with examples  
+2.Use of visibility modifiers in code  
+ 
+ Module -3 
+  Page No.  From: 195 to 217  
+ Number of 
+hours of 
+engagement  L T P SL  Total  
+ 9 0 6 9     24 
+Topic:  
+  Inheritance and Polymorphism:  Inheritance in java, Super and sub 
+class, Overriding, Object class, Polymorphism, Dynamic binding, 
+Generic programming, Casting objects, Instance of operator, Abstract 
+class, Interface in java, Package in java, UTIL package.  
+Practical   1.program to perform mathematical operations. Create a class called 
+AddSub with methods to add and subtract. Create another class called 
+MulDiv that extends from Add, Sub class to use the member data of the 
+super class. MulDiv should have methods to multip ly and divide A main 
+function should access the methods and perform the mathematical 
+operations.  
+2.Create a package student. Fulltime BCA in your current working 
+directory a. Create a default class student in the above package with the 
+following attributes : Name, age, sex. b. Have methods for storing as well 
+as displaying.  
+3. Program to demonstrate interface implementation.  
+4.Program to demonstrate on Typecasting.  
+ 
+Team work 
+and self 
+learning    
+Assignment  
+   1. Brief out on 2 types  of polymorphism  
+2. Differentiate on Abstract class & Interface  
+3. Write the steps to create user -defined 
+Package with an example.  
+ Seminar  1 .Explore  on use of built -in-packages with 
+example.  
+2.Use of Typecasting in java  
+ 
+ Self reading  1.Study on Inheritance & its types  
+2.Study on 2 types Typecasting along with their 
+syntax  
+ Module -4 
+  Page No.  From: 249 to 289  
+ Number of 
+hours of 
+engagement  L T P SL  Total  
+ 9 0 6 9     24 
+Topic:  
+  
+   Event and GUI Programming:  Event handling in java, Event types, 
+Mouse and key events, GUI Basics, Panels, Frames, Layout Managers: 
+Flow Layout, Border Layout, Grid Layout, GUI components like 
+Buttons, Check Boxes, Radio Buttons, Labels, Text Fields, Text Areas, 
+Combo Boxes, Lists, Scroll Bars, Sliders, Windows, Menus, Dialog Box, 
+Applet and its life cycle, Introduction to swing.  
+Practical   1. Program to draw several shapes in the created window using Applet  
+2. Program to create an applet and draw gridlines  
+3.  Program which creates  a frame with two buttons father and mother. 
+When we click the father button the name of the father, his age and 
+designation must appear. When we click mother similar details of 
+mother also appear.  
+4. Demonstrate the various mouse handling events using sui table 
+example.  
+5.  Program to create menu bar and pull -down menus.  
+Team work 
+and self 
+learning    
+Assignment  
+ 1.Illustrate on types of Events.  
+2.Brief note on awt & Swing  hierarchy.  
+3.Describe on types Layout Managers.  
+ 
+ Seminar  1.Demonstrate  on GUI components with real -world 
+example.  
+2.Swing hierarchy.  
+ Self reading  1.Study on Event Handling  various Layout 
+Managers  
+2.Study on Applet life cycle  
+ Module -5 
+  Page No.  From: 216 -264,280 -429 
+ Number of 
+hours of 
+engagement  L T P SL  Total  
+ 9 0 6 9     21 
+Topic:  
+  
+  Multithreading & I/O Programming:  Thread life cycle and methods, 
+Runnable interface, Thread synchronization, Exception handling with 
+try catch -finally, Collections in java Text and Binary I/O, Binary I/O 
+classes,  Introduction to JavaBeans and Network Programming.  
+Practical   1.Program  to catch Negative Array Size Exception. This exception is 
+caused when the array is initialized to negative values.  
+2.Program to handle NullPointerException and use the “finally” method 
+to display a message to the user  
+3.Program to illustrate on Runnable i nterface using Thread.  
+Team  work 
+and self 
+learning    
+Assignment  
+ 1. Briefly explain on Thread priorities with 
+example.  
+2.  Write the use of  Exception handling with 
+their keywords.  
+ Seminar  1.Demonstrate on Exception Life cycle with an 
+example.  
+2.Use  of Java Beans with their advantages and 
+disadvantages.  
+ Self-reading  1.Study on Thread life cycle  
+2.  I/O streams  
+ Course Outcomes :  
+CO1  Implement Object Oriented programming concept using basic syntaxes of 
+control Structures  
+CO2  Identify classes, objects, members of a class and the relationships among 
+them needed for a finding the solution to specific problem  
+CO3  Demonstrates how to achieve reusability using inheritance  
+CO4  Demonstrate understanding and use of interfaces, packages, different  
+exception handling mechanisms and concept of multithreading for robust  
+faster and efficient application development  
+CO5  Identify and describe common user interface components to design GUI in 
+Java using Applet & AWT along with response to events  
+  
+ 
+ Text Books and References:  
+1.  E. Balaguruswamy , Programming with Java :MC Graw Hill 6th edition,2022 . 
+2. Bruce Eckel , Thinking in Java , 4th Edition, Prentice Hall, 2006  
+ 
+ E-References:  
+1. https://docs.oracle.com/javase/tutorial/  – Official Java Tutorials from Oracle  
+2. https://www.javatpoint.com/java -tutorial/   – Java Programming Guide  
+3. https://www.geeksforgeeks.org/java/   – Java Concepts, Examples, and Practice 
+Problems  
+4. https://www.w3schools.com/java/  – Java Basics and Interactive Examples  
+ 
+ 
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2   1 2 1 2 
+PO3  1 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  1 3 3 3 3 
+PSO2  2 3 3  3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+Course: Discrete  Mathematics  Structures  
+Course  Code  25BCA23 0 CIE Marks  50 
+Teaching Hours/Week 
+(L:T:P:SL)  3:1:2:3  SEE Marks  50 
+Total Hours of Pedagogy 
+(L:T:P:SL)  120 
+(42:14:28:36)  Total  Marks  100 
+Credits  04 Exam  Hours  03 
+Pre-requisites:  
+1. Basics  of counting  techniques  
+2. Basics  of set theory,  Relations  and Functions  
+3. Basics  of Graphs  
+Course  objectives:  
+1. To justify  whether  the arguments  are valid  or invalid.  
+2. Represent  the relations  as a matrix.  
+3. Understand  the counting  techniques  of permutations  and combinations  
+4. Solve  the problems  of linear  recurrence  relations  
+5. To justify  the graphs  are Euler  and Hamiltonian.  
+Module -1 
+ Page  No. From:  
+Number of 
+hours of 
+engagemen
+t L T P SL Total  
+8 2 6 8 24 
+Topic: 
+Mathematica
+l Logic  Logic and proofs : Propositional Logic, Applications of 
+Propositional Logic, Propositional Equivalences, Predicates and 
+Quantifiers, Nested Quantifiers, Rules of Inference.  
+ 
+Practical  1. Write  Matlab  Program  on Rules  of Inference  
+2. Write Matlab  Program to test whether the given 
+compound statement is Tautology.  
+ 
+ 
+Team  work  and 
+self –learning   
+Assignment  1. Foundations  of propositional  Logic  
+2. solving Problems related to 
+propositional Equivalence.  
+Seminar  Applications  of mathematical  logic  in logic  gates  
+Self - 
+learning  1. Methods  of proof.  
+Module -2 
+ Page  No. From:  
+Number of 
+hours of 
+engagemen
+t L T P SL Total  
+8 2 6 8 24 
+Topic:  
+Set theory  and 
+Relations  Set theory, Operations on sets, Definition of relation, Properties of 
+relation, Composition of relation, Equivalence relation, 
+Representing relation as a matrix.  
+Practical  1. Write  Matlab  Program  on Set of Operations  (4 Programs)  
+2. Write  Matlab  Program  on Equivalence  Relations  
+ 
+Team  work  
+and self-
+learning  Assignment  1. Write  Properties  and Composition  of relation  
+2. Use Equivalence  relation  and partition  
+Seminar   
+Self- 
+learning  1. Study  Properties  of Relation  
+Solving  problems  on Equivalence  Relation  
+Module -3 
+ Page  No. From:  
+Number of 
+hours of 
+engagemen
+t L T P SL Total  
+10 2 6 6 24 
+Topic: 
+Functions, 
+Permutation
+s and 
+Combinations  Functions, Types of functions, Composition of functions, 
+Permutation function, Inverse function, Pigeonhole principle, 
+Permutations and combinations.  
+Practical  1. Write  Matlab  Program  on pigeon  hole principle  
+2. Write  Matlab  Program  on Permutations  and Combinations  
+ 
+ 
+ 
+Team  work  
+and self-
+learning   
+Assignment  Solving problems of permutations and 
+combinations.  
+Seminar  Importance   of  permutations   and  combinations   
+in 
+counting.  
+Self- 
+learning  Generating  functions  
+Module -4 
+ Page  No. From:  
+Number of 
+hours of 
+engagemen
+t L T P SL Total  
+8 4 6 6 24 
+Topic:  
+Mathematical 
+Induction  Mathematical  Induction,  Recurrence  relations,
+ Solving homogeneous and nonhomogeneous 
+linear recurrence relations.  
+Practical  1. Write  Matlab  Program  on Mathematical  Induction  
+2. Write  Matlab  Program  on Recurrence  Relations  
+ 
+Team  work  
+and self-
+learning  Assignment   Induction  and Recursion  Method  
+ Recursive  Algorithms  and program  
+Correlations  
+Seminar  Applications  on Program  correlations  techniques.  
+Self- 
+reading   Practice  Mathematical  induction  steps  
+ Solving  Induction  program  algorithms  
+Module -5 
+ Page  No. From:  
+Number of 
+hours of 
+engagemen
+t L T P SL Total  
+8 4 4 8 24 
+Topic: 
+Introduction 
+to Graph 
+theory  Graph  definition,  Graph  Terminologies,  Representing  Graph  as a 
+matrix, Graph Isomorphism, Connectivity, Euler and Hamilton 
+Paths, Planar Graphs, Graph Coloring.  
+Practical  1.  Write  Matlab  Program  to test graph  connectivity  using  
+Adjacency  
+Matrix.  
+ 2. Write  Matlab  Program  on Graph  Isomorphism  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Team  work  
+and self-
+learning  Assignment  Applications  of graph  theory  in different  disciplines.  
+Seminar  Konigsberg  Bridge  Problem  
+Self- 
+learning  Travelling  Salesman  Problem  
+Course  Outcomes:  
+CO1: - Apply  the rules  of inference  to check  the arguments  are valid  or invalid.  
+CO2: - Understand  the basics  of relations.  
+CO3: - Apply  the counting  techniques  in problems  existing  in different  disciplines  
+CO4: - Apply  the roots  method  to solve  linear  recurrence  relations  
+CO5: - Apply  the basics  of graph  theory  in graph  coloring.  
+Text  Books  and References:  
+ 
+1. Discrete  Mathematics  and Its Applications,  Kenneth  H. Rosen:  Seventh8Edition,  
+ 
+2. Discrete  Mathematical  Structure,  Bernard  Kolman,  Robert  C, Busby,  2003.  
+ 
+3. Graph  Theory  with Applications  to Engg  and Comp.  Sci: Narsingh  Deo-PHI 1986  
+4. Discrete and Combinatorial Mathematics Ralph P. Grimaldi, B. V. 
+Ramatta Pearson,Education, 5th Edition  
+E-References:  
+ 
+1. https://youtube.com/playlist?list/  - Mathematical 
+Foundations 2. https://youtube.com/Counting techniques / - 
+Counting techniques  
+3. https://youtube.com/playlist?list=  Recursion  Methods  
+ 
+4. https://youtu.be/CtJs -TE18Tc?si=nST6PwcTpm0sn_Uv -Venn -diagram  
+5. https://youtu.be/HipVU5vz3Q8?si=8poZX0lOHOBAQ_RH -Graph  
+Theory , isomorphism, Hamiltonian path, Planar graph.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Course  Name:  Foundations in Trending Technologies  
+Course  Code  25BCA240  CIE Marks(Theory)  50 
+  CIE Marks(Practical)  25 
+Teaching  Hours/Week  (L:T:P:SL)   SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  3:0:2:3  Total  Marks  125 
+Credits  4 Exam  Hours  02 
+Pre-requisites:  
+1. Students should have computer knowledge.  
+2. Students should have Basic idea about Internet, AI, Cloud Computing  
+Course  objectives:  
+1. To provide students understanding of the fundamental concepts, applications of 
+Artificial Intelligence, enabling them to design intelligent agents capable of 
+solving real -world problems.  
+2. To introduce students to the fundamental concepts, technologies, and 
+applications of the Internet of Things (IoT), enabling them to understand IoT 
+architecture s. 
+3. To help students understand what Big Data is, how to store and process it, and 
+how it is used in real -life applications.  
+4. To introduce students to cloud computing concepts, technologies, and services, 
+and help them  understand how cloud platforms work, their benefits, challenges, 
+and real -world applications.  
+5. To introduce students to the fundamentals of cyber security, including the 
+architecture of cyberspace, internet technologies, and the challenges involved in 
+securing digital systems and information.  
+Module -1 
+ Page No.  From: 1 to 51  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+ 
+Topic  Introduction - What is Artificial Intelligence, Foundations of AI, 
+History, Applications of AI,  Intelligent Agents - Environments - 
+Specifying the task environment, Properties of task environments, 
+Types of agents - Simple reflex agents, Model -based reflex agents, 
+Goal -based agents; and Utility -based agents.   
+ 
+Team work 
+and self –
+learning   
+Assignment  
+ 1. Explain History of AI.  
+2. Discuss the concept of AI Agents.  
+Seminar  1. "The Role of Artificial Intelligence in 
+Healthcare: Opportunities, Challenges, and 
+Future Trends"  
+Self-reading  1. The Role of Intelligent Agents in Solving 
+Complex Problems: From Reflex to Utility -
+Based Agents  
+Module -2 
+ Page No.  From: 1 to 67  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+ Internet of Things: What is The Internet of Things? Overview and 
+Motivations, Examples of Applications, Areas of Development and 
+Standardization, Scope of the Present Investigation. Internet of 
+Things  
+Definitions and frameworks -IoT Definitions, IoT  Frameworks, 
+Basic Nodal Capabilities. Internet of Things Application Examples -
+Overview, Smart Metering/Advanced Metering Infrastructure, E -
+Health/Body Area Networks, City Automation, Automotive 
+Applications, Home Automation.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 3. Discuss the role of IoT in transforming 
+urban areas into smart cities.  
+4. Describe the various IoT frameworks and 
+explain the basic nodal capabilities 
+required for IoT systems to function 
+effectively.  
+Seminar  1. The Future of IoT: Transforming Ind ustries 
+through Smart Applications  
+Self-reading  1. IoT Frameworks and Standards: Enabling 
+Interoperability and Scalability  
+Module -3 
+ Page No.  From: 1 to 50  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+ Need Of Big Data, Big Data Definition, Big Data Characteristics, 
+Big Data Types, Data Sources, Data Quality, Data Preprocessing, 
+Data Storing and Analysis, Big Data Handling Techniques, Big Data 
+Analytics and its applications.  
+ 
+Team work 
+and self -
+learning   
+Assignment  
+ 5. Discuss the three primary characteristics of Big 
+Data  
+6. Discuss Big Data Handling Techniques  
+Seminar  1. The Role of Big Data in Transforming 
+Healthcare: Opportunities and Challenges.  
+Self-reading  1. Big Data Pre -processing Techniques: 
+Cleaning, Transformation, and Integration  
+Module -4 
+ Page No.  From: 1 to 22  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+ Introduction: Different Computing Paradigms Parallel 
+Computing, Distributed Computing, Cluster Computing, Grid 
+Computing, Cloud Computing etc., Comparison of various 
+Computing Technologies; Cloud Computing Fundamentals: 
+Defining Cloud Computing: NIST Definition of Cloud 
+Computing, Cloud Computing is a service, Cloud Computing is 
+platform; 5 -4-3 principles of Cloud Computing, Cloud Eco 
+System , Requirements of Cloud Services, Cloud Application, 
+Benefits and Drawbacks  
+Team work 
+and self -
+learning   
+Assignment  
+ 7. Comparison of Cloud Computing and 
+Traditional Computing Paradigms  
+8. Discuss the NIST Definition of Cloud 
+Computing  and explain the three main  service 
+models.  
+Seminar  1. Cloud Computing: Revolutionizing Business 
+Operations through Scalability and Flexibility  
+Self-reading  1. Principles and Frameworks of Cloud 
+Computing: The 5 -4-3 Rule and Ecosystem  
+Module -5 
+ Page No.  From:  
+Number of 
+hours of 
+engagement  L T P SL  Total  
+9 0 6 9 24 
+Topic:  
+ Introduction to Cyber security: Defining Cyberspace and Overview 
+of Computer and Web -technology, Architecture of cyberspace, 
+Communication and web technology, Internet, World wide web, 
+Advent of internet, Internet infrastructure for data transfer and 
+governance, Internet society, Regulation of cyberspace, Concept of 
+cyber security, Issues and challenges of cyber security  
+Team work 
+and self -
+learning   
+Assignment  
+ 1. Explain the architecture of cyberspace, 
+detailing the key components that facilitate 
+communication and data transfer over the 
+internet.  
+2. Identify and analyze three major cyber 
+security threats in the modern digital world  
+Seminar  1. The Role of Artificial Intelligence in 
+Enhancing Cybe rsecurity: Opportunities and 
+Risks.  
+Self-reading  1. The Evolution of Internet Governance: 
+Challenges and Strategies for Regulation in 
+Cyberspace  
+Course Outcomes:  
+CO-1: Students will explain about AI History and AI Agents.  
+CO-2: Students will discuss about IOT and applications of IOT.  
+CO-3: Students will be familiar about Big Data analytics.  
+CO-4: Students will have basic idea about Cloud Computing Fundamentals.  
+CO-5: Have an intelligent conversation on the key concepts and appli cations 
+Cybersecurity.  
+Text Books and References:  
+1. Stuart Russel, Peter Norvig: Artificial Intelligence A Modern Approach, 2nd 
+Edition, Pearson Education, 2003  
+2. Building the Internet of Things with IPv6 and MIPv6:The Evolving World of 
+M2M Communications  
+3. Big Data Analytics by Raj kamal and Preeti Saxena  
+4. K Chandrashekaran: “Essentials of Cloud Computing”, CRC Press, 2015.  
+5. Cyber Crime Impact in the New Millennium, by R. C Mishra, Auther Press. 
+Edition 2010  
+ 
+PO & CO Mapping:  
+ CO1  CO2  CO3  CO4  CO5  
+PO 1  - - - - - 
+PO2  1 1 2 2 2 
+PO3  2 2 2 3 3 
+PO4  1 2 2 3 3 
+PO5  3 3 3 3 3 
+PO6  - -- - 1 2 
+PO7  2 2 2 2 2 
+PO8  1 1 2 3 3 
+PO9  - - - - - 
+PO10  - - - - - 
+PO11  - 1 1 1 2 
+PSO1  2 3 3 3 3 
+PSO2  2 3 3 3 3 
+Note:  Mapping  with correlation  levels:  1: Low  2: Medium  3: High  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HEALTH,  WELLNESS,  AND  SAFETY EDUCATION  
+ 
+Course  Code  25HWS2 50 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  1:0:0:1  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  30 
+(15:0:0:15)  Total  Marks  100 
+Credits  01 Exam  Hours  01 
+Course  Objectives:  
+COB -1: To provide  students  with fundamental  knowledge  of health,  wellness,  and fitness,  
+enabling them to adopt a balanced lifestyle through proper nutrition, physical activity, and 
+mental well - being strategies.  
+COB -2: To equip  students  with knowledge  and strateg ies to manage  stress,  maintain  
+mental  and emotional well -being, prevent  lifestyle diseases, and understand  the 
+importance of public  health policies and emergency response.  
+COB -3: To create awareness about road safety principles, traffic regulations, and the 
+role of engineers in designing safe road infrastructure while promoting responsible 
+driving habits.  
+ COB -4: To educate  students  on the common  causes  of road accidents,  the importance  of 
+first aid and emergency care, and the role of technology in accide nt prevention.  
+COB -5: To create  awareness  about  the effects  of drug abuse  on health,  society,  and 
+workplace safety while educating students on prevention strategies, rehabilitation 
+programs, and legal frameworks.  
+Module -1 
+Page No. From:  
+Number  of hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Introduction 
+to Health & 
+Wellness, 
+Nutrition & 
+Diet and 
+Physical 
+Fitness & 
+Exercise  Definition  and dimensions  of health  (physical,  mental,  emotional,  social, 
+spiritual).  
+Concept  of wellness,  personal  Hygine  and its importance  in life. 
+Relationship between health and engineering profession.  
+Basics  of nutrition  – Macronutrients  and Micronutrients.  Balanced  diet 
+and its significance. Diet planning for a healthy lifestyle. Common 
+nutritional deficiencies and their prevention.  
+Importance of physical activity and exercise . Types of exercise 
+(Aerobic, Anaerobic, Strength Training, Yoga). Basics of cardiovascular 
+fitness and muscular  strength.  Role  of Yoga  and Meditation  in well-
+being.  Walk  Minimum  
+5000  Steps  and show  the record.  
+ 
+ 
+ 
+Team work 
+and self -
+learning   
+ 
+ 
+Self -
+learning  Explore  WHO  resources  to understand  health  dimensions  
+and wellness through official reports and infographics.  
+Watch educational videos on YouTube about nutrition, 
+balanced  diets,  and exercise  types  from  trusted  health  
+channels. Use fitness  apps  to track  diet, physical  activity,  
+and learn  yoga or meditation techniques for practical 
+engagement.  
+Read articles and blogs from reputable sources like Mayo 
+Clinic  or Harvard  Health  to stay informed  about  wellness  
+and prevention of deficiencies.  
+Reflect  on personal  habits  and create  a simple  health  
+journal  to plan diet, track workouts, and observe mental and 
+emotional  
+Well -being . 
+ 
+ 
+ 
+ 
+Module -2 
+Stress 
+Managemen
+t, Mental  
+Health, 
+Lifestyle 
+Diseases, 
+Preventive 
+Measures 
+and 
+Health  
+Policies & 
+First Aid . Page No. From:  
+Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Introduction to stress and its impact on health . Techniques to manage 
+stress (Time Management,  Relaxation  Techniques).  Importance  of mental  
+health  and emotional  well- being. Sleep hygiene and its role in health.  
+Introduction  to lifestyle  diseases  (Obesity,  Diabetes,  Hypertension,  
+Heart  Disease). Role of lifestyle modifications in prevention. Importance 
+of prev entive healthcare.  
+ 
+ 
+ 
+ 
+ 
+ 
+Team work 
+and self-
+learning   
+ 
+ 
+ 
+ 
+ 
+ 
+Self-
+learning  Learn  about  stress  and its effects  on the body  and mind 
+through short articles or educational videos from health 
+organizations.  
+Practice  stress  management  techniques  like time 
+management, deep breathing, and guided relaxation using 
+free mobile apps or online resources.  
+Explore mental health awareness through podcasts, TED 
+Talks,  or reading  stories  that highlight  emotional  well-
+being  and resilience.  
+Understand  the importance  of sleep  by researching  sleep 
+hygiene habits and tracking your own sleep patterns for 
+improvement.  
+Study  lifestyle  diseases  and how simple  habits  like regular 
+exercise, healthy eating, and routine check -ups can help in 
+prevention and long -term health.  
+Module -3 
+ Page No. From:  
+Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Introduction 
+to Road 
+Safety, 
+Traffic  Rules 
+and 
+Regulations  Importance  of road  safety  in daily  life. Road  accidents:  Causes,  
+consequences, and  statistics.  Role  of engineers  in designing  safe road 
+infrastructure.  Awareness campaigns and global road safety initiatives.  
+Basic traffic rules and signs. Motor Vehicle Act and penalties for 
+violations. Role of government bodies in traffic management (RTO, 
+Police, NHAI). Saf e driving habits and importance of defensive driving.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Team work 
+and self-
+learning   
+Self-learning  Understand the importance of road safety by exploring real -
+life case  studies  and accident  statistics  to see its impact  on 
+daily  life. Learn basic traffic rules and signs using digital 
+quizzes or road safety apps to reinforce recognition and 
+understanding.  
+Explore  the role of engineers  in creating  safer  roads  
+through documentaries or articles on infrastructure design 
+and innovation.  
+Study  the Motor  Vehicle  Act and related  penalties  through 
+official government websites or summarized guides.  
+Watch road safety campaigns and practice safe driving 
+habits like  defensive  driving  through  simulations  and 
+driving  tutorials.  
+Module -4 
+ Page No. From:  
+Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Road 
+Accidents  
+and 
+Emergency  
+Response  Common causes of road accidents (Human error, Mechanical failure, 
+Environmental factors). First aid and emergency care for accident 
+victims. Role of technology  in accident  prevention  (CCTV, GPS,  Smart 
+Traffic  Signals). Case  
+studies  on major  road accidents  and lessons  learned.  
+ 
+ 
+ 
+Team work 
+and self-
+learning   
+ 
+ 
+Self-learning  Study  the common  causes  of road  accidents  such as 
+human error, vehicle issues, and weather through safety 
+reports and educational videos.  
+Learn  basic  first aid and emergency  response  techniques  
+using online courses or tutorials focused on accident 
+scenarios.  
+Explore  how technology  helps  prevent  accidents  with 
+resources on smart traffic s ystems, GPS tracking, and 
+surveillance tools.  
+Analyze case studies of major road accidents to 
+understand what  went  wrong  and what  safety  measures  
+were  implemented afterward.  
+Practice  emergency  preparedness  by simulating  accident 
+response steps and knowing key helpline  
+Module -5 
+ Page No. From:  
+Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Drug Abuse, 
+Its Impact, 
+Prevention 
+and 
+Rehabilitatio
+n Types  of drugs  and their  effects  on health . Psychological,  physical,  and 
+social consequences of drug abuse. Influence of drugs on driving and 
+workplace safety. Myths and facts about drug addiction.  
+Strategies to prevent substance abuse. Role of family, educational 
+institutions, and  society  in drug prevention.  Rehabilitation  programs  and 
+support  for affected individuals.  Government  laws and policies  against  
+drug abuse  (NDPS  Act).  
+(Workshop  on Traffic,  drugs  and betting  issues)  
+ 
+Team work 
+and self-
+learning   
+Self- 
+Learning  Learn  about  different  types  of drugs  and their harmful  
+effects  on the body and mind through verified health portals 
+and videos.  
+Understand the consequences of drug abuse —
+psychological, physical,  and social —by reading  real-life 
+stories  or interviews.  
+Explore  how drugs  impair  driving  and work  safety  using 
+awareness campaigns and expert  talks.  
+  Debunk  myths  about  addiction  by comparing  facts  from 
+scientific sources and government health websites.  
+Study  prevention  strategies  and the role of families,  
+schools, and laws like the NDPS Act in fighting 
+substance abuse, including rehab and support systems.  
+Course  Outcomes:  
+CO-1: Students will be  able to understand  and apply  the principles  of health  and wellness  in 
+daily life, make informed nutritional choices, engage in regular physical activity, and 
+manage stress effectively for overall well-being.  
+CO-2: Students will be able to apply stress management techniques, adopt a healthy 
+lifestyle to prevent  diseases,  understand  public  health  policies,  and respond  effectively  to 
+medical  emergencies with basic first aid knowledge.  
+CO-3: To create  awareness  about  road safety  principles,  traffic  regulations,  and the role of 
+engineers  in designing  safe road infrastructure  while  promoting  responsible  driving  habits.  
+CO-4: To educate  students  on the common  causes  of road accidents,  the importance  of first 
+aid and emergency care, and the role of technology in accident prevention.  
+CO-5: Students  will be able to understand  the impact  of drug abuse,  identify  preventive  
+measures, promote  a drug-free lifestyle,  and gain knowledge  of rehabilitation  support  and 
+legal  policies  like 
+the NDPS  Act. 
+Textbooks:  
+Primary  Textbooks:  
+Health and Wellness – Charles B. Corbin & Gregory J. Welk 
+Fitness  & Wellness  – Werner  W.K.  Hoeger  & Sharon  A. 
+Hoeger The Essentials of Health and Wellness – James L. 
+Summitt  
+Road  Safety  and Traffic  Management  – R.K.  Sharma  
+Drug  Abuse  and Prevention: A  Practical  Guide  – S.K. Chaturvedi  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PRO F E S S I O N A L  W R I T I N G  SKILL  IN ENGLISH  
+ 
+Course  code 25PWS 260 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  2:0:0:2  SEE Marks  50 
+Total  Hours  of 
+Pedagogy  
+(L:T:P:SL)  30:0:0:30  Total  Marks  100 
+Credits  02 Exam  Hours  02 
+Pre-requisites:  
+1. Basic  understanding  of English  grammar  and vocabulary.  
+2. Familiarity  with digital  tools  (e-Mail,  Word,  PPT).  
+3. Willingness  to engage  in group  and practical  activities.  
+Course  objectives:  
+1. To develop  students’  ability  to write  clearly,  concisely,  and professionally.  
+2. To enhance  the ability  to identify  and avoid  common  grammar  errors  in 
+writing.  
+3. To improve  students’  skills  in writing  professional  and digital  letters.  
+4. To develop  the ability  to write  effective  technical  project  proposals  and 
+reports.  
+5. To enhance  Strategies  for self-editing  and peer review . 
+Module -1 
+ Page No. From:  277 - 283 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+ 
+Fundamentals  of 
+Professional 
+Writing  Importance of professional writing in engineering and business 
+Characteristics  of effective  writing  (clarity,  conciseness,  correctness)  
+Practice  Practice  on different  kinds  of effective  professional  writings.  
+ 
+ 
+ 
+ 
+ 
+Team  work  and 
+self -learning  Assignment  Describe how clarity, conciseness, and correctness 
+contribute  to effective  professional  writing.  Include 
+examples.  
+Seminar  Seminar on importance of professional writing and 
+its usages.  
+ 
+ 
+Self-reading  What are the primary goals of professional writing in 
+engineering?  
+Citing  sources  and references. 
+Writing project proposals.  
+Problem statement and objectives. 
+Feasibility  and expected  outcomes.  
+25 
+ 
+Module -2 
+ Page No. From:  229 - 273 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Common  errors 
+in writing  Common  errors  in grammar  (Verb -Tenses,  Subject  verb agreement, 
+Prepositions, Articles).  
+Common  errors in  punctuation and  Common errors  in Sentence  structure.  
+Practice  Write  all rules  of subject  verb agreement.  
+ 
+ 
+Team  work  and 
+self-learning.  Assignment  Write  all types  of sentences  with examples.  
+Write  a paragraph  while  using  different punctuation 
+marks.  
+Seminar  Seminar  on Articles - Usage  and omission  of 
+articles.  
+Self-reading  Identifying  common  errors  in grammar.  
+Module -3 
+ Page No. From:  177 - 196 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Professional 
+letters, Email 
+and Digital 
+Communication  Formal email writing (structure, tone, subject line, etiquette). 
+Writing  professional  letters  (Structure  of letters,  leave  letters,  cover 
+letters, complaint letters, inquiries).  
+Use of abbreviations, salutations, and  closings.  
+Practice  Kinds of professional letters  (Leave  letter, Email writing,  etc.).  
+ 
+ 
+ 
+ 
+Team  work  and 
+self-learning  Assignment  List 10 commonly  used abbreviations  in professional 
+correspondence (e.g., FYI, ASAP) and explain their 
+usage. Compare formal and informal salutations. 
+Provide suitable  examples  for different  professional  
+scenarios.  
+Seminar  Writing  professional letters,  Emails, and Business  
+Etiquette.  
+Self-reading  On professional  letters,  abbreviations,  salutations,  and 
+closings.  
+Module -4 
+ Page No. From:  205 -214 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Technical, 
+Project  Report  Types  and structure of  technical reports  
+ 
+26 
+ 
+Writing  and 
+Research 
+Proposal  Elements:  Abstract,  Introduction,  Methodology,  Results,  Conclusion 
+Use of visuals, tables, and charts , Citing sources and references. 
+Writing project proposals Problem statement and objectives  
+Feasibility  and expected  outcomes  
+Activity  Prepare  a mini technical  report  (2–3 pages)  on a topic of  your choice.  
+ 
+ 
+ 
+Team  work  and 
+self-learning  Assignment  Define a technical report . Explain its importance in 
+engineering and scientific fields.  
+Write  a short technical  report  (200–250 words)  on a 
+recent laboratory experiment or industrial visit.  
+Seminar  Technical Reporting and Project Proposals: Skills for 
+Engineers and Innovators".  
+Self-reading  What  is the difference  between  a technical  report  and 
+a project proposal ? 
+How  can charts  and tables  make  your report  more 
+effective?  
+Module -5 
+ Page No. From:  347 -380 
+Number of 
+hours of 
+engagement  L T P SL Total  
+06 00 00 06 12 
+Editing & 
+Proofreading  Strategies  for self-editing  and peer review  
+Tools  for grammar  checking  (Grammarly,  Hemingway  Editor) 
+Tools for plagiarism checking (Trunitin, DrillBit)  
+ 
+ 
+ 
+Practice  Self-Editing  Practice:  
+Take  a paragraph  you wrote  earlier  (from  an essay  or report). 
+Highlight grammar, spelling, and punctuation errors.  
+Revise  the paragraph for  clarity,  tone, and  sentence  structure.  
+Peer  Review  Activity:  
+Exchange  a written piece with a classmate.  
+Provide  constructive  feedback  on structure,  grammar,  and clarity  using  a 
+checklist.  
+ 
+ 
+ 
+ 
+Team  work  and 
+self-learning  Assignment  1. Define  self-editing.  Why  is it an essential  skill in 
+academic and professional writing?  
+2. List and explain  five strategies  for effective  self- 
+editing.  
+Seminar  On usage  of Trunitin  and DrillBit.  
+Self-reading  1. What  features  does Grammarly  offer  besides 
+grammar checking?  
+2. How  does the Hemingway  Editor  help in 
+improving sentence clarity?  
+Course  Outcomes:  
+ 
+Text Books:  
+1.English  for Technical  Communication  – S.V. Gajendra  Singh  
+2.Communication  Skills  by Sanjay Kumar  & Pushp Lata 
+CO-1: Apply  active  listening strategies for  academic, professional, and  cross -cultural  understanding.  
+CO-2: Read, interpret, and  analyze  texts  using  appropriate strategies and critical  thinking.  
+CO-3: Apply  grammatical rules  and sentence  structures in  written  and spoken  English.  
+CO-4: Produce  clear,  coherent academic,  technical, and  professional  writing.  
+CO-5: Create  effective  job application  documents  and demonstrate  essential  communication skills.  
+ 
+INDIAN  CONSTITUTION  
+Course  Code  25ICO 270 CIE Marks  50 
+Teaching  Hours/Week  
+(L:T:P:SL)  1:0:0:1  SEE Marks  50 
+Total  Hours  of Pedagogy  
+(L:T:P:SL)  30 
+(15:0:0:15)  Total  Marks  100 
+Credits  01 Exam  Hours  01 
+Course  Objectives:  
+The course  Indian  Constitution  will enable  the students,  
+1. To know  about  the basic  structure  of the Indian  Constitution.  
+2. To know  the Fundamental  Rights  (FRs),  DPSP  and Fundamental  Duties  (FDs)  
+of our constitution.  
+3. To know  about our  Union  Government,  political  structure  &codes  and procedures.  
+4. To know  the State  Executive  and elections  system  of India.  
+5. To learn the Amendments and Emergency Provisions, other important provisions given 
+by the constitution.  
+Module -1 
+ Page No. From:  
+Number of 
+hours of 
+engagement  L T P SL Total  
+3 0 0 3 6 
+Indian 
+Constitution  Necessity  of the Constitution,  Societies  before  and after the Constitution  
+adoption. Introduction to the Indian Constitution, Making of the 
+Constitution, Role of the Constituent Assembly.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Team work 
+and self -
+learning  Watch  Short  documentary  or explainer  video  on “What  is a 
+constitution?”  
+Read  Short notes on pre -constitutional societies 
+(tribal/customary  laws,  monarchy,  colonial  rule) 
+Post-constitutional changes (rule of law, rights, 
+institutions. Salient features: Preamble, Fundamental 
+Rights & Duties, Secularism, Federalism, Parliamentary 
+system.  Brief  on how the Constitution  affects  everyday  life 
+Final 
+Checkpoint  Encourage  students  to submit  a summary  sheet  or 
+presentation  of their learning.  This could  include:  
+5 key takeaways 
+Question  they still have  
+Real-life example  of constitutional  impact  
+Module -2 
+ Number  of L T P SL Total  
+ hours of 
+engagement  3 0 0 3 6 
+Salient  
+features  of 
+India  Preamble  of Indian  Constitution  & Key Concepts  of the Preamble.  
+Fundamental  
+Rights  (FR’s)  and its Restriction  and limitations  in different  Complex  
+Situations  building.  
+Team  work 
+and self - 
+learning  The 
+Preamble – 
+Meaning  and 
+Key 
+Concepts  Overview  of the 6 Fundamental  Rights : 
+Right to Equality  
+Right  to Freedom  
+Right against Exploitation  
+Right to Freedom of Religion 
+Cultural  and Educational  Rights  
+Right to Constitutional  Remedies  
+Read  & 
+Reflect  Understand  reasonable  restrictions  under  Article  19 and 
+limitations on rights during:  
+Emergency situations 
+National  security  concerns 
+Public order or morality  
+Write a 
+short  note “Why Fundamental Rights must be balanced with 
+responsibility”  Create  a poster:  “Preamble  values  in 
+action” (Justice, Equality, etc.) 
+Module -3 
+ Page No. From:  
+Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Directive 
+Principles  
+of State 
+Policy  Directive Principles of State Policy (DPSP’s) and its present relevance in 
+Indian society. Fundamental Duties  
+And its Scope  and significance  in Nation,  Union  Executive:  Parliamentary  
+System, Union Executive –President, Prime Minister, Union Cabinet.  
+Team  work 
+and self - 
+learning  Directive 
+Principles  
+of State 
+Policy 
+(DPSPs)  Origin  of DPSPs (inspired  by Irish Constitution)  
+Types  of DPSPs:  Socialist , Gandhian , and Liberal -
+intellectual  
+Difference  between  DPSPs  and Fundamental  Rights  
+Short  video  or explainer  on “Directive  Principles  
+Explained with Examples”  
+ Fundament
+al Duties of 
+Citizens  Overview  of Article  51A: List and meaning  of the 11 
+Fundamental Duties. Context of inclusion (42nd 
+Amendment).Relation between rights and duties  
+ Union  
+Executive  – Features of  Parliamentary  system  in India  
+ 
+ Structure  
+& 
+Functions  Roles  and powers  of: 
+President  (ceremonial  head,  emergency  powers)  
+Prime  Minister  (executive  head, policy  leader)  
+Union  Cabinet  (collective  responsibility, policymaking)  
+Module -4 
+ Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+Parliament - 
+LS and RS  Parliament -LS and RS, Parliamentary  Committees,  Important  
+Parliamentary  
+Terminologies.  Judicial  System  of India,  Supreme  Court  of India  and other  
+Courts, Judicial Reviews and Judicial Activism.  
+Team  work 
+and self - 
+learning  Self-Learning  Here’s a comprehensive 3 -hour self -learning module 
+focused on the Parliamentary system (Lok Sabha, Rajya  
+Sabha, Committees,  Terminologies)  and the Judicial  
+System  of India (Courts,  Judicial  Review,  Judicial  
+Activism) . It’s designed  for independent student learning 
+using a mix of watching, reading, reflecting, and small tasks 
+to reinforce understanding.  
+Module -5 
+ Number of 
+hours of 
+engageme
+nt L T P SL Total  
+3 0 0 3 6 
+State 
+Executiv
+e and 
+Governor  State  Executive  and Governor,  CM, State  Cabinet,  Legislature -VS & VP, 
+Election Commission, Elections & Electoral  
+Process.  Amendment  to Constitution,  and Important  Constitutional  
+Amendments till today. Emergency Provisions.  
+Team  work 
+and self - 
+learning  Self-Learning  The State Executive , Election Commission and 
+Elections , Constitutional Amendments , and Emergency 
+Provisions in India. The module is designed t o help 
+learners grasp key concepts  independently  through  
+multimedia,  structured  reading, and simple activities.  
+At the end  of the course the  student  will be able to: 
+CO1  Analyze  the basic  structure  of Indian  Constitution.  
+CO2  Remember  their Fundamental  Rights,  DPSP’s  and Fundamental  Duties  (FD’s)  
+of our constitution.  
+CO3  Know  about  our Union  Government,  political  structure  & codes,  procedures.  
+CO4  Understand  our State  Executive  & Elections  system  of India.  
+CO5  Remember  the Amendments  and Emergency  Provisions,  other  important  
+provisions  given by the constitution . 
+Text  Books:  
+1. “Constitution of India” (for Competitive Exams) - Published by Naidhruva Edutech 
+Learning Solutions, Bengaluru – 2022.  
+2. “Introduction  to the Constitution  of India”  (Students  Edition)  by Durga  Das Basu  (DD 
+Basu):  Prentice –Hall, 2008.  
+Reference  Books:  
+1. “The  Constitution  of India”  by Merunandan  KB: published  by Merugu  Publication,  
+Second Edition,  Bengaluru.  
+2. “Samvidhana  Odu”  for Students  & Youths  by Justice  H N Nagamohan  Dhas, Sahayana, kerekon  
+ 

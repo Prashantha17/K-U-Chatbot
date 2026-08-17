@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KU MCA CHATBOT — Login</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f2456;
+      --gold: #c8a227;
+      --cream: #fdf8ef;
+      --white: #ffffff;
+      --err: #e04040;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+      background: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Decorative bg circles */
+    body::before,
+    body::after {
+      content: '';
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    body::before {
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(200, 162, 39, .12), transparent 70%);
+      top: -200px;
+      right: -200px;
+    }
+
+    body::after {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(200, 162, 39, .08), transparent 70%);
+      bottom: -150px;
+      left: -100px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 48px 44px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 40px 80px rgba(0, 0, 0, .35);
+      position: relative;
+      z-index: 1;
+      animation: slideUp .6s cubic-bezier(.22, 1, .36, 1);
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .logo-area {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    .shield-img {
+      width: 90px;
+      height: auto;
+      margin: 0 auto 16px;
+      display: block;
+      filter: drop-shadow(0 8px 16px rgba(15, 36, 86, 0.25));
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem;
+      color: var(--navy);
+      letter-spacing: -.3px;
+    }
+
+    .subtitle {
+      font-size: .82rem;
+      color: #888;
+      margin-top: 4px;
+      letter-spacing: .4px;
+    }
+
+    .gold-line {
+      width: 40px;
+      height: 3px;
+      background: var(--gold);
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: .78rem;
+      font-weight: 500;
+      color: #555;
+      text-transform: uppercase;
+      letter-spacing: .6px;
+      margin-bottom: 7px;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 10px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: .95rem;
+      color: #222;
+      transition: border-color .2s, box-shadow .2s;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: var(--navy);
+      box-shadow: 0 0 0 3px rgba(15, 36, 86, .1);
+    }
+
+    .error-box {
+      background: #fff2f2;
+      border: 1px solid #f5c6c6;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-size: .84rem;
+      color: var(--err);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    button[type=submit] {
+      width: 100%;
+      padding: 14px;
+      background: var(--navy);
+      color: var(--white);
+      border: none;
+      border-radius: 10px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 500;
+      cursor: pointer;
+      letter-spacing: .3px;
+      transition: background .2s, transform .15s;
+      margin-top: 6px;
+    }
+
+    button[type=submit]:hover {
+      background: #162e6e;
+      transform: translateY(-1px);
+    }
+
+    button[type=submit]:active {
+      transform: translateY(0);
+    }
+
+    .hint {
+      margin-top: 22px;
+      padding: 14px;
+      background: var(--cream);
+      border-radius: 10px;
+      font-size: .8rem;
+      color: #666;
+      line-height: 1.6;
+      border-left: 3px solid var(--gold);
+    }
+
+    .hint strong {
+      color: var(--navy);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <div class="logo-area">
+      <img src="{{ url_for('static', filename='logo.png') }}" class="shield-img" alt="Kishkinda University Shield">
+      <h1>KU MCA CHATBOT</h1>
+      <p class="subtitle">Kishkinda University</p>
+      <div class="gold-line"></div>
+    </div>
+
+    {% if error %}
+    <div class="error-box">⚠ {{ error }}</div>
+    {% endif %}
+
+    {% if reset_success %}
+    <div
+      style="background:#f0fff4;border:1px solid #b2dfdb;border-radius:8px;padding:11px 14px;font-size:.84rem;color:#1a8a3c;margin-bottom:18px;display:flex;align-items:center;gap:8px;">
+      ✓ Password reset successfully! You can now log in with your new password.
+    </div>
+    {% endif %}
+
+    <form method="POST">
+      <div class="form-group">
+        <label>Student ID / Admin / Faculty</label>
+        <input type="text" name="username" placeholder="e.g. MCA-001 or admin or faculty" required autofocus>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter your password" required>
+      </div>
+      <button type="submit">Sign In →</button>
+      <a href="/forgot_password"
+        style="display:block;text-align:center;margin-top:14px;font-size:.82rem;color:#888;text-decoration:none;transition:color .2s;"
+        onmouseover="this.style.color='var(--navy)'" onmouseout="this.style.color='#888'">Forgot your password?</a>
+    </form>
+
+    <div class="hint">
+      <strong>Students:</strong> Register for a new account below.<br>
+      <strong>Faculty/Admin:</strong> Use your assigned credentials.
+    </div>
+    <a href="{{ url_for('register') }}"
+      style="display:block;text-align:center;margin-top:15px;color:var(--navy);text-decoration:none;font-weight:500;">New
+      Student? Register Here</a>
+  </div>
+</body>
+
+</html>

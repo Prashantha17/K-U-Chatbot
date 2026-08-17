@@ -1,0 +1,172 @@
+[
+  {
+    "role": "user",
+    "content": "fees",
+    "timestamp": "2026-06-23T02:25:33.769818"
+  },
+  {
+    "role": "assistant",
+    "content": "I know about the MCA & BCA & Hostel & Bus fees structures. Here are the details:\n\n## 🎓 BCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (3 Years) |\n| :--- | :--- | :--- |\n| **Merit Quota** | Rs 60,000 | Rs 1,80,000 |\n| **Management Quota** | Rs 1,00,000 | Rs 3,00,000 |\n\n## 💻 MCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (2 Years) |\n| :--- | :--- | :--- |\n| **KUSAT Quota (45% seats)** | Rs 1,25,000 | Rs 2,50,000 |\n| **Management Quota (15% seats)** | Rs 1,50,000 | Rs 3,00,000 |\n| **Lateral Entry (Direct 2nd Year)** | Rs 1,25,000 | Rs 1,25,000 |\n\n## 🏠 Hostel Fee Structure — Kishkinda University\n\n| Room Type | Fee Per Year |\n| :--- | :--- |\n| **Boys Hostel (4 Sharing)** | Rs 60,000 |\n| **Girls Hostel (4 Sharing)** | Rs 60,000 |\n| **Boys Hostel (2 Sharing)** | Rs 75,000 |\n| **Girls Hostel (2 Sharing)** | Rs 75,000 |\n\n## 🚌 Bus Fee Structure — Kishkinda University\n\n| Details | Fee Per Year |\n| :--- | :--- |\n| **Bus Fee (Academics only)** | Rs 15,000 |\n\n*Note: Bus fees Structure is 15000 rs/- 1 year Academics only After renewal it.*",
+    "timestamp": "2026-06-23T02:25:33.781173"
+  },
+  {
+    "role": "user",
+    "content": "BCA Fees Structure",
+    "timestamp": "2026-06-23T02:26:28.667623"
+  },
+  {
+    "role": "assistant",
+    "content": "## 🎓 BCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (3 Years) |\n| :--- | :--- | :--- |\n| **Merit Quota** | Rs 60,000 | Rs 1,80,000 |\n| **Management Quota** | Rs 1,00,000 | Rs 3,00,000 |\n\n## 🏠 Hostel Fee Structure — Kishkinda University\n\n| Room Type | Fee Per Year |\n| :--- | :--- |\n| **Boys Hostel (4 Sharing)** | Rs 60,000 |\n| **Girls Hostel (4 Sharing)** | Rs 60,000 |\n| **Boys Hostel (2 Sharing)** | Rs 75,000 |\n| **Girls Hostel (2 Sharing)** | Rs 75,000 |\n\n## 🚌 Bus Fee Structure — Kishkinda University\n\n| Details | Fee Per Year |\n| :--- | :--- |\n| **Bus Fee (Academics only)** | Rs 15,000 |\n\n*Note: Bus fees Structure is 15000 rs/- 1 year Academics only After renewal it.*",
+    "timestamp": "2026-06-23T02:26:28.672709"
+  },
+  {
+    "role": "user",
+    "content": "MCA Fees Structure",
+    "timestamp": "2026-06-23T02:26:42.284379"
+  },
+  {
+    "role": "assistant",
+    "content": "## 💻 MCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (2 Years) |\n| :--- | :--- | :--- |\n| **KUSAT Quota (45% seats)** | Rs 1,25,000 | Rs 2,50,000 |\n| **Management Quota (15% seats)** | Rs 1,50,000 | Rs 3,00,000 |\n| **Lateral Entry (Direct 2nd Year)** | Rs 1,25,000 | Rs 1,25,000 |\n\n## 🏠 Hostel Fee Structure — Kishkinda University\n\n| Room Type | Fee Per Year |\n| :--- | :--- |\n| **Boys Hostel (4 Sharing)** | Rs 60,000 |\n| **Girls Hostel (4 Sharing)** | Rs 60,000 |\n| **Boys Hostel (2 Sharing)** | Rs 75,000 |\n| **Girls Hostel (2 Sharing)** | Rs 75,000 |\n\n## 🚌 Bus Fee Structure — Kishkinda University\n\n| Details | Fee Per Year |\n| :--- | :--- |\n| **Bus Fee (Academics only)** | Rs 15,000 |\n\n*Note: Bus fees Structure is 15000 rs/- 1 year Academics only After renewal it.*",
+    "timestamp": "2026-06-23T02:26:42.290722"
+  },
+  {
+    "role": "user",
+    "content": "BCA 1st sem syllabus",
+    "timestamp": "2026-06-23T02:26:56.403197"
+  },
+  {
+    "role": "assistant",
+    "content": "# 📘 BCA — FIRST YEAR, SEMESTER I\n\n## 🔹 Core Subjects (PC)\n\n### 1. Problem Solving using C (25BCA110)\n\n**Module 1**\n- Algorithms and characteristics of algorithms\n- Flowcharts and symbols\n- Introduction to C Programming\n- Structure of C Program\n- Variables, constants, data types and tokens\n\n**Module 2**\n- Input and Output functions: printf() and scanf()\n- Operators and expressions\n- Type conversion and mathematical functions\n\n**Module 3**\n- Decision making statements: if, if-else, switch\n- Loops: while, do-while, for\n- Arrays and multidimensional arrays\n\n**Module 4**\n- Strings in C and string handling functions\n- User defined functions and function categories\n\n**Module 5**\n- Structures and unions\n- Pointers and pointer arithmetic\n- Arrays with pointers\n- Advantages of pointers\n\n**Practical Topics:** Algorithms & flowcharts | Programs using operators & loops | Arrays & strings | Functions & structures | Pointer programs\n\n**Course Outcomes:** Develop algorithms & flowcharts | Write C programs for problem solving | Use functions & arrays effectively | Implement structures & pointers\n\n---\n\n### 2. Web Technologies (25BCA120)\n\n**Module 1**\n- Internet and WWW fundamentals\n- Web browsers and web servers\n- Introduction to HTML/XHTML\n- Lists, tables, images and forms\n\n**Module 2**\n- Cascading Style Sheets (CSS)\n- Selectors and style sheets\n- Fonts, colors and layouts\n- Box model and backgrounds\n\n**Module 3**\n- Basics of JavaScript\n- Variables, expressions, arrays and functions\n- Control statements\n\n**Module 4**\n- Document Object Model (DOM)\n- JavaScript events and event handling\n- Form validation\n- DOM tree traversal\n\n**Module 5**\n- Dynamic documents with JavaScript\n- Mouse events and animations\n- Drag and drop functionality\n\n**Practical Topics:** HTML pages & forms | CSS styling | JavaScript validations | Event handling programs | Dynamic webpage development\n\n**Course Outcomes:** Design web pages using HTML & CSS | Develop interactive pages using JavaScript | Handle events & validations | Build dynamic web applications\n\n---\n\n### 3. Mathematical Foundations for Computer Applications (25BCA130)\n\n**Module 1 – Linear Algebra**\n- Rank of matrix, Eigen values and eigen vectors\n- Cayley Hamilton theorem, Matrix inverse\n\n**Module 2 – Statistical Methods**\n- Mean, median and mode\n- Standard deviation and variance\n- Frequency distribution and graphical representation\n\n**Module 3 – Differential Calculus**\n- Functions and limits, Continuity and differentiability\n- Product and quotient rule, Successive differentiation\n\n**Module 4 – Complex Numbers**\n- Complex number operations, Modulus and conjugates\n- Geometrical representation, De-Moivre's theorem\n\n**Module 5 – Numerical Methods**\n- Lagrange interpolation\n- Newton divided difference method\n\n**Practical Topics:** Python programs for matrices | Statistical calculations | Calculus applications | Complex number operations\n\n**Course Outcomes:** Solve matrix problems | Analyze statistical data | Apply differentiation techniques | Solve complex number problems | Use numerical methods\n\n---\n\n### 4. Fundamentals of Computers and Information Technology (25BCA140)\n\n**Topics Covered:**\n- Introduction to computers, history and generations\n- Input and output devices, Memory and storage\n- Number systems and binary arithmetic\n- Operating systems basics\n- Computer networks and internet\n- Software and programming languages\n- MS Office applications\n- Information technology fundamentals\n\n**Practical Topics:** MS Word | MS Excel | MS PowerPoint | Internet applications | File handling operations\n\n**Course Outcomes:** Understand computer fundamentals | Use office applications effectively | Understand networking basics | Apply IT tools in daily applications\n\n---\n\n## 🔹 Mandatory Courses (MC)\n\n### 5. Foundational English (25ENG160)\n- Grammar and communication\n- Sentence formation\n- Reading and writing skills\n- Vocabulary improvement\n\n### 6. Vyavaharika Kannada / Adalitha Kannada (25KVK170 / 25KAK170)\n- Kannada communication skills\n- Administrative Kannada\n- Official language usage\n\n### 7. Computing and Life Skills for an Engineer (25CLS180)\n- Computing awareness\n- Professional ethics\n- Communication and teamwork\n- Personal development skills",
+    "timestamp": "2026-06-23T02:26:56.411450"
+  },
+  {
+    "role": "user",
+    "content": "events",
+    "timestamp": "2026-06-23T02:27:40.652863"
+  },
+  {
+    "role": "assistant",
+    "content": "Common events include:\n\n* Hackathons\n* Coding Competitions\n* Technical Workshops\n* Seminars\n* Project Exhibitions\n* Guest Lectures\n* Industry Interaction Programs\n* Technical Fests",
+    "timestamp": "2026-06-23T02:27:40.656861"
+  },
+  {
+    "role": "user",
+    "content": "subjects of bca",
+    "timestamp": "2026-06-23T02:27:53.461156"
+  },
+  {
+    "role": "assistant",
+    "content": "BCA subjects across 6 semesters: Sem I — C Programming, Web Technologies, Mathematical Foundations, Fundamentals of Computers. Sem II — Data Structures, Java, Discrete Maths, Trending Technologies. Sem III — Python, DBMS, Maths, Principles of AI. Sem IV — C# & .NET, Advanced WEB, Operations Research, Computer Networks, Machine Learning, Mini Project. Sem V — Design & Analysis of Algorithms, R Programming, Software Engineering, Major Project Phase-1 + Electives. Sem VI — Web Content Management, Data Science, Internship, Major Project Phase-2 + Electives.",
+    "timestamp": "2026-06-23T02:27:53.464705"
+  },
+  {
+    "role": "user",
+    "content": "subjects of bca",
+    "timestamp": "2026-06-23T02:32:41.956678"
+  },
+  {
+    "role": "assistant",
+    "content": "BCA subjects across 6 semesters:\n\n* **Semester I:**\n  - C Programming\n  - Web Technologies\n  - Mathematical Foundations\n  - Fundamentals of Computers\n* **Semester II:**\n  - Data Structures\n  - Java\n  - Discrete Maths\n  - Trending Technologies\n* **Semester III:**\n  - Python\n  - DBMS\n  - Maths\n  - Principles of AI\n* **Semester IV:**\n  - C# & .NET\n  - Advanced WEB\n  - Operations Research\n  - Computer Networks\n  - Machine Learning\n  - Mini Project\n* **Semester V:**\n  - Design & Analysis of Algorithms\n  - R Programming\n  - Software Engineering\n  - Major Project Phase-1 + Electives\n* **Semester VI:**\n  - Web Content Management\n  - Data Science\n  - Internship\n  - Major Project Phase-2 + Electives.",
+    "timestamp": "2026-06-23T02:32:41.961220"
+  },
+  {
+    "role": "user",
+    "content": "BCA 1st sem syllabus",
+    "timestamp": "2026-06-23T02:37:18.979357"
+  },
+  {
+    "role": "assistant",
+    "content": "# 📘 BCA — FIRST YEAR, SEMESTER I\n\n## 🔹 Core Subjects (PC)\n\n### 1. Problem Solving using C (25BCA110)\n\n**Module 1**\n- Algorithms and characteristics of algorithms\n- Flowcharts and symbols\n- Introduction to C Programming\n- Structure of C Program\n- Variables, constants, data types and tokens\n\n**Module 2**\n- Input and Output functions: printf() and scanf()\n- Operators and expressions\n- Type conversion and mathematical functions\n\n**Module 3**\n- Decision making statements: if, if-else, switch\n- Loops: while, do-while, for\n- Arrays and multidimensional arrays\n\n**Module 4**\n- Strings in C and string handling functions\n- User defined functions and function categories\n\n**Module 5**\n- Structures and unions\n- Pointers and pointer arithmetic\n- Arrays with pointers\n- Advantages of pointers\n\n**Practical Topics:** Algorithms & flowcharts | Programs using operators & loops | Arrays & strings | Functions & structures | Pointer programs\n\n**Course Outcomes:** Develop algorithms & flowcharts | Write C programs for problem solving | Use functions & arrays effectively | Implement structures & pointers\n\n---\n\n### 2. Web Technologies (25BCA120)\n\n**Module 1**\n- Internet and WWW fundamentals\n- Web browsers and web servers\n- Introduction to HTML/XHTML\n- Lists, tables, images and forms\n\n**Module 2**\n- Cascading Style Sheets (CSS)\n- Selectors and style sheets\n- Fonts, colors and layouts\n- Box model and backgrounds\n\n**Module 3**\n- Basics of JavaScript\n- Variables, expressions, arrays and functions\n- Control statements\n\n**Module 4**\n- Document Object Model (DOM)\n- JavaScript events and event handling\n- Form validation\n- DOM tree traversal\n\n**Module 5**\n- Dynamic documents with JavaScript\n- Mouse events and animations\n- Drag and drop functionality\n\n**Practical Topics:** HTML pages & forms | CSS styling | JavaScript validations | Event handling programs | Dynamic webpage development\n\n**Course Outcomes:** Design web pages using HTML & CSS | Develop interactive pages using JavaScript | Handle events & validations | Build dynamic web applications\n\n---\n\n### 3. Mathematical Foundations for Computer Applications (25BCA130)\n\n**Module 1 – Linear Algebra**\n- Rank of matrix, Eigen values and eigen vectors\n- Cayley Hamilton theorem, Matrix inverse\n\n**Module 2 – Statistical Methods**\n- Mean, median and mode\n- Standard deviation and variance\n- Frequency distribution and graphical representation\n\n**Module 3 – Differential Calculus**\n- Functions and limits, Continuity and differentiability\n- Product and quotient rule, Successive differentiation\n\n**Module 4 – Complex Numbers**\n- Complex number operations, Modulus and conjugates\n- Geometrical representation, De-Moivre's theorem\n\n**Module 5 – Numerical Methods**\n- Lagrange interpolation\n- Newton divided difference method\n\n**Practical Topics:** Python programs for matrices | Statistical calculations | Calculus applications | Complex number operations\n\n**Course Outcomes:** Solve matrix problems | Analyze statistical data | Apply differentiation techniques | Solve complex number problems | Use numerical methods\n\n---\n\n### 4. Fundamentals of Computers and Information Technology (25BCA140)\n\n**Topics Covered:**\n- Introduction to computers, history and generations\n- Input and output devices, Memory and storage\n- Number systems and binary arithmetic\n- Operating systems basics\n- Computer networks and internet\n- Software and programming languages\n- MS Office applications\n- Information technology fundamentals\n\n**Practical Topics:** MS Word | MS Excel | MS PowerPoint | Internet applications | File handling operations\n\n**Course Outcomes:** Understand computer fundamentals | Use office applications effectively | Understand networking basics | Apply IT tools in daily applications\n\n---\n\n## 🔹 Mandatory Courses (MC)\n\n### 5. Foundational English (25ENG160)\n- Grammar and communication\n- Sentence formation\n- Reading and writing skills\n- Vocabulary improvement\n\n### 6. Vyavaharika Kannada / Adalitha Kannada (25KVK170 / 25KAK170)\n- Kannada communication skills\n- Administrative Kannada\n- Official language usage\n\n### 7. Computing and Life Skills for an Engineer (25CLS180)\n- Computing awareness\n- Professional ethics\n- Communication and teamwork\n- Personal development skills",
+    "timestamp": "2026-06-23T02:37:18.987538"
+  },
+  {
+    "role": "user",
+    "content": "2nd sem syllabus",
+    "timestamp": "2026-06-23T02:37:27.628878"
+  },
+  {
+    "role": "assistant",
+    "content": "Would you like to see the BCA or MCA & Bus & Hostel fees structure?\n\nPlease specify the program (for example, \"BCA \" or \"MCA \" or \"Hostel\" or \"Bus\" fees structure) so I can provide the correct course details.",
+    "timestamp": "2026-06-23T02:37:27.638619"
+  },
+  {
+    "role": "user",
+    "content": "BCA",
+    "timestamp": "2026-06-23T02:37:33.548991"
+  },
+  {
+    "role": "assistant",
+    "content": "# 📘 BCA — FIRST YEAR, SEMESTER II\n\n## 🔹 Core Subjects (PC)\n\n### 1. Data Structures using C (25BCA210)\n\n**Topics Covered:**\n- Arrays and linked lists\n- Stacks and queues\n- Trees and graphs\n- Searching and sorting techniques\n- Dynamic memory allocation\n\n**Practical Topics:** Stack implementation | Queue implementation | Sorting algorithms | Searching techniques | Linked list operations\n\n**Course Outcomes:** Implement data structures in C | Analyze searching & sorting methods | Develop efficient algorithms\n\n---\n\n### 2. Object Oriented Programming using JAVA (25BCA220)\n\n**Topics Covered:**\n- Basics of Java programming\n- Classes and objects\n- Constructors and methods\n- Inheritance and polymorphism\n- Exception handling\n- Packages and interfaces\n\n**Practical Topics:** Java class programs | Inheritance examples | Exception handling programs | GUI basics\n\n**Course Outcomes:** Develop Java applications | Apply object oriented concepts | Handle exceptions effectively\n\n---\n\n### 3. Discrete Mathematical Structures (25BCA230)\n\n**Topics Covered:**\n- Logic and propositions\n- Sets and relations\n- Functions and algebraic structures\n- Graph theory\n- Boolean algebra\n\n**Practical Topics:** Logic problem solving | Set operations | Graph representations\n\n**Course Outcomes:** Apply discrete mathematics in computing | Solve logical & graph problems | Understand Boolean algebra applications\n\n---\n\n### 4. Foundation Course in Trending Technologies (25BCA240)\n\n**Topics Covered:**\n- Artificial Intelligence basics\n- Cloud Computing\n- Data Science fundamentals\n- Cyber Security basics\n- Internet of Things (IoT)\n- Emerging technologies\n\n**Practical Topics:** Introduction to AI tools | Cloud platform demonstrations | Cyber security awareness\n\n**Course Outcomes:** Understand modern technologies | Explore industry trends | Apply technology concepts in projects\n\n---\n\n## 🔹 Mandatory Courses (MC)\n\n### 5. Health, Wellness and Safety Education (25HWS250)\n- Physical and mental health\n- Safety awareness\n- Wellness practices\n- Stress management\n\n### 6. Professional Writing Skills in English (25PWS260)\n- Professional communication\n- Report writing\n- Resume preparation\n- Technical writing\n\n### 7. Indian Constitution (25ICO270)\n- Fundamental rights and duties\n- Structure of government\n- Constitutional values\n- Legal awareness",
+    "timestamp": "2026-06-23T02:37:33.555579"
+  },
+  {
+    "role": "user",
+    "content": "3rd sem syllabus",
+    "timestamp": "2026-06-23T02:37:51.710074"
+  },
+  {
+    "role": "assistant",
+    "content": "Would you like to see the **BCA** or **MCA** syllabus?\n\nPlease specify the program (for example, *\"BCA 2nd sem syllabus\"* or *\"MCA syllabus\"*) so I can provide the correct course details.",
+    "timestamp": "2026-06-23T02:37:51.718392"
+  },
+  {
+    "role": "user",
+    "content": "MCA",
+    "timestamp": "2026-06-23T02:37:55.952671"
+  },
+  {
+    "role": "assistant",
+    "content": "# 🟦 MCA — SEMESTER III (Total Credits: 26)\n\n| Code | Subject |\n|---|---|\n| 25MCA310 | Design and Analysis of Algorithm |\n| 25MCA320 | Machine Learning |\n| 25MCA330 | Data Mining |\n| 25MCA340 | Research Methodology |\n| 25MCA35X | Professional Elective–2 |\n| 25MCA36X | Professional Elective–3 |\n| 25MCA370 | Internship / Mini Project |\n\n### Professional Elective – 2 (Choose One)\n| Code | Subject |\n|---|---|\n| 25MCA351 | Artificial Intelligence |\n| 25MCA352 | Cloud Computing |\n| 25MCA353 | Data Visualization using Python |\n\n### Professional Elective – 3 (Choose One)\n| Code | Subject |\n|---|---|\n| 25MCA361 | Distributed Computing System |\n| 25MCA362 | Big Data |\n| 25MCA363 | IoT (Internet of Things) |\n\n### Subject Details\n\n**1. Design and Analysis of Algorithm (25MCA310)**\n- Algorithm fundamentals and complexity\n- Asymptotic notations (Big O, Omega, Theta)\n- Divide and conquer: merge sort, quick sort\n- Greedy algorithms: Prim's, Kruskal's, Dijkstra's\n- Dynamic programming\n- Backtracking and branch & bound\n- NP-completeness\n\n**2. Machine Learning (25MCA320)**\n- ML basics and types of learning\n- Supervised learning: regression, classification\n- Decision trees and random forests\n- Support Vector Machines (SVM)\n- Unsupervised learning: K-Means, hierarchical clustering\n- Neural networks and deep learning basics\n- Model evaluation: cross-validation, confusion matrix\n\n**3. Data Mining (25MCA330)**\n- Data mining concepts and process\n- Data preprocessing and cleaning\n- Association rule mining: Apriori algorithm\n- Classification: Naive Bayes, ID3, C4.5\n- Clustering: K-Means, DBSCAN\n- Outlier detection\n\n**4. Research Methodology (25MCA340)**\n- Research process and types\n- Literature review and citation\n- Hypothesis formulation and testing\n- Data collection methods\n- Statistical tools for research\n- Research paper writing and ethics\n\n**5. Professional Elective – 2 Options:**\n- **Artificial Intelligence (25MCA351):** AI basics, search strategies (BFS, DFS, A*), propositional & first-order logic, Bayesian reasoning\n- **Cloud Computing (25MCA352):** Cloud architecture, SaaS/PaaS/IaaS, virtualization, cloud security, AWS/Azure/GCP\n- **Data Visualization using Python (25MCA353):** Matplotlib, Seaborn, Plotly, interactive dashboards, storytelling with data\n\n**6. Professional Elective – 3 Options:**\n- **Distributed Computing System (25MCA361):** Distributed system concepts, message passing, consistency, fault tolerance, MapReduce\n- **Big Data (25MCA362):** Hadoop, HDFS, MapReduce, YARN, Hive, Pig, Spark basics\n- **IoT (25MCA363):** IoT architecture, sensors & actuators, communication protocols, IoT platforms, smart applications\n\n**7. Internship / Mini Project (25MCA370)**\n- Industry internship or mini project\n- Real-world application development\n- Project report and presentation",
+    "timestamp": "2026-06-23T02:37:55.958228"
+  },
+  {
+    "role": "user",
+    "content": "ok",
+    "timestamp": "2026-06-23T02:38:07.102204"
+  },
+  {
+    "role": "assistant",
+    "content": "Great! Let me know if there is anything else you'd like to know about our BCA or MCA courses. I'm always here to help! 👍",
+    "timestamp": "2026-06-23T02:38:07.111062"
+  },
+  {
+    "role": "user",
+    "content": "done",
+    "timestamp": "2026-06-23T02:38:10.895703"
+  },
+  {
+    "role": "assistant",
+    "content": "I couldn't find a match for the word 'done' (did you mean 'dotnet'?). Please check your spelling and type the correct word.",
+    "timestamp": "2026-06-23T02:38:10.902484"
+  },
+  {
+    "role": "user",
+    "content": "done",
+    "timestamp": "2026-06-23T02:40:13.416718"
+  },
+  {
+    "role": "assistant",
+    "content": "Great! Let me know if there is anything else you'd like to know about our BCA or MCA courses. I'm always here to help! 👍",
+    "timestamp": "2026-06-23T02:40:13.423061"
+  },
+  {
+    "role": "user",
+    "content": "bye",
+    "timestamp": "2026-06-23T02:41:00.588702"
+  },
+  {
+    "role": "assistant",
+    "content": "Goodbye! Have a great day and best wishes for your studies.",
+    "timestamp": "2026-06-23T02:41:00.600835"
+  },
+  {
+    "role": "user",
+    "content": "good night",
+    "timestamp": "2026-06-23T02:41:11.492444"
+  },
+  {
+    "role": "assistant",
+    "content": "Good Night! 🌙 Have a peaceful night and sweet dreams. 😊",
+    "timestamp": "2026-06-23T02:41:11.500158"
+  }
+]

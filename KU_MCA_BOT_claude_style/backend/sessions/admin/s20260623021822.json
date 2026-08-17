@@ -1,0 +1,52 @@
+[
+  {
+    "role": "user",
+    "content": "good night",
+    "timestamp": "2026-06-23T02:18:31.983082"
+  },
+  {
+    "role": "assistant",
+    "content": "Good Night! 🌙 Have a peaceful night and sweet dreams. 😊",
+    "timestamp": "2026-06-23T02:18:31.993539"
+  },
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2026-06-23T02:18:35.101548"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi! I'm your KU MCA Academic Assistant. How may I help you?",
+    "timestamp": "2026-06-23T02:18:35.110001"
+  },
+  {
+    "role": "user",
+    "content": "hello",
+    "timestamp": "2026-06-23T02:18:38.343839"
+  },
+  {
+    "role": "assistant",
+    "content": "Good Night! 🌙 Welcome to KU MCA Chatbot. Feel free to ask any academic questions.",
+    "timestamp": "2026-06-23T02:18:38.357586"
+  },
+  {
+    "role": "user",
+    "content": "thanks u",
+    "timestamp": "2026-06-23T02:18:44.065607"
+  },
+  {
+    "role": "assistant",
+    "content": "You are most welcome! 😊 If you have any other questions about Kishkinda University's MCA program, feel free to ask!",
+    "timestamp": "2026-06-23T02:18:44.070536"
+  },
+  {
+    "role": "user",
+    "content": "BCA 1st sem Syllabus",
+    "timestamp": "2026-06-23T02:18:59.318547"
+  },
+  {
+    "role": "assistant",
+    "content": "I can provide the syllabus details for the **MCA** program.\n\nWould you like to see the complete MCA syllabus or a specific semester (e.g., *\"MCA 1st sem syllabus\"*)?",
+    "timestamp": "2026-06-23T02:18:59.327944"
+  }
+]

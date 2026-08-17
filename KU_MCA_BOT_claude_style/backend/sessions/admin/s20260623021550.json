@@ -1,0 +1,32 @@
+[
+  {
+    "role": "user",
+    "content": "help",
+    "timestamp": "2026-06-23T02:15:50.048837"
+  },
+  {
+    "role": "assistant",
+    "content": "Sure! You can ask me about:\n\nMCA syllabus\nExamination schedules\nFaculty details\nAcademic regulations\nDepartment information\nStudent support services",
+    "timestamp": "2026-06-23T02:15:50.053028"
+  },
+  {
+    "role": "user",
+    "content": "syllabus",
+    "timestamp": "2026-06-23T02:15:52.108259"
+  },
+  {
+    "role": "assistant",
+    "content": "I can provide the syllabus details for the **MCA** program.\n\nWould you like to see the complete MCA syllabus or a specific semester (e.g., *\"MCA 1st sem syllabus\"*)?",
+    "timestamp": "2026-06-23T02:15:52.113271"
+  },
+  {
+    "role": "user",
+    "content": "fees",
+    "timestamp": "2026-06-23T02:15:54.180289"
+  },
+  {
+    "role": "assistant",
+    "content": "I know about the MCA, Hostel, and Bus fees structures. Here are the details:\n\n## 💻 MCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (2 Years) |\n| :--- | :--- | :--- |\n| **KUSAT Quota (45% seats)** | Rs 1,25,000 | Rs 2,50,000 |\n| **Management Quota (15% seats)** | Rs 1,50,000 | Rs 3,00,000 |\n| **Lateral Entry (Direct 2nd Year)** | Rs 1,25,000 | Rs 1,25,000 |\n\n## 🏠 Hostel Fee Structure — Kishkinda University\n\n| Room Type | Fee Per Year |\n| :--- | :--- |\n| **Boys Hostel (4 Sharing)** | Rs 60,000 |\n| **Girls Hostel (4 Sharing)** | Rs 60,000 |\n| **Boys Hostel (2 Sharing)** | Rs 75,000 |\n| **Girls Hostel (2 Sharing)** | Rs 75,000 |\n\n## 🚌 Bus Fee Structure — Kishkinda University\n\n| Details | Fee Per Year |\n| :--- | :--- |\n| **Bus Fee (Academics only)** | Rs 15,000 |\n\n*Note: Bus fees Structure is 15000 rs/- 1 year Academics only After renewal it.*",
+    "timestamp": "2026-06-23T02:15:54.183641"
+  }
+]

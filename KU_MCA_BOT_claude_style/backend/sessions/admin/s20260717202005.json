@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "content": "What is the attendance requirement for BCA students?\"",
+    "timestamp": "2026-07-17T20:20:40.825327"
+  },
+  {
+    "role": "assistant",
+    "content": "After completing the BCA program, students have multiple opportunities for higher education and career growth in the Information Technology industry.\n\nHigher Education Options\n\nStudents can pursue:\n* MCA (Master of Computer Applications)\n* MBA (Master of Business Administration)\n* M.Sc. Computer Science\n* M.Sc. Data Science\n* M.Sc. Artificial Intelligence\n* Other postgraduate programs in computing and management\n\nAt Kishkinda University, BCA graduates are encouraged to pursue the MCA program to gain advanced technical knowledge and improve career opportunities.\n\nCareer Opportunities\n\nBCA graduates can work in various IT roles, including:\n* Software Developer\n* Web Developer\n* Full Stack Developer\n* Front-End Developer\n* Back-End Developer\n* Application Developer\n* Database Administrator\n* System Administrator\n* Network Administrator\n* System Analyst\n* Software Tester\n* Technical Support Engineer\n* Data Analyst\n* IT Executive\n* Cyber Security Associate\n* Cloud Support Associate\n\nPlacement Opportunities\n\nStudents can participate in campus placement drives and recruitment activities conducted by leading organizations from the IT and technology sectors. Placement training, aptitude preparation, soft skills training, and mock interviews help students prepare for employment opportunities.",
+    "timestamp": "2026-07-17T20:20:40.859553"
+  },
+  {
+    "role": "user",
+    "content": "\"What is the qualifying criteria to pass a course?",
+    "timestamp": "2026-07-17T20:22:02.167521"
+  },
+  {
+    "role": "assistant",
+    "content": "A student must secure a minimum grade of 5.0 on a 10-point scale (50 out of 100 marks total), including:\n- Attendance compliance (>=75%)\n- Minimum 50% in Formative Assessment (35 out of 70 marks)\n- Minimum 40% in Summative Assessment (12 out of 30 marks)",
+    "timestamp": "2026-07-17T20:22:02.182341"
+  },
+  {
+    "role": "user",
+    "content": "What is the pre-semester programme under R-2026?\"",
+    "timestamp": "2026-07-17T20:22:28.419418"
+  },
+  {
+    "role": "assistant",
+    "content": "Would you like to see the **BCA** or **MCA** syllabus?\n\nPlease specify the program (for example, *\"BCA 2nd sem syllabus\"* or *\"MCA syllabus\"*) so I can provide the correct course details.",
+    "timestamp": "2026-07-17T20:22:28.698292"
+  },
+  {
+    "role": "user",
+    "content": "bca",
+    "timestamp": "2026-07-17T20:22:36.636051"
+  },
+  {
+    "role": "assistant",
+    "content": "It is an integral 6-8 week programme held before the first semester to bridge knowledge gaps. It focuses on English, Mathematics, and IT Tools. It is activity-based, has 100% weightage for formative assessment, and has no summative assessment.",
+    "timestamp": "2026-07-17T20:22:36.650490"
+  }
+]

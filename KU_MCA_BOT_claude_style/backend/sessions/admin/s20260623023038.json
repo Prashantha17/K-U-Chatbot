@@ -1,0 +1,52 @@
+[
+  {
+    "role": "user",
+    "content": "help",
+    "timestamp": "2026-06-23T02:30:38.180339"
+  },
+  {
+    "role": "assistant",
+    "content": "Sure! You can ask me about:\n\nMCA & BCA syllabus\nExamination schedules\nFaculty details\nAcademic regulations\nDepartment information\nStudent support services",
+    "timestamp": "2026-06-23T02:30:38.185787"
+  },
+  {
+    "role": "user",
+    "content": "syllabus",
+    "timestamp": "2026-06-23T02:30:40.230548"
+  },
+  {
+    "role": "assistant",
+    "content": "Would you like to see the **BCA** or **MCA** syllabus?\n\nPlease specify the program (for example, *\"BCA 2nd sem syllabus\"* or *\"MCA syllabus\"*) so I can provide the correct course details.",
+    "timestamp": "2026-06-23T02:30:40.235487"
+  },
+  {
+    "role": "user",
+    "content": "fees",
+    "timestamp": "2026-06-23T02:30:42.287305"
+  },
+  {
+    "role": "assistant",
+    "content": "I know about the MCA & BCA & Hostel & Bus fees structures. Here are the details:\n\n## 🎓 BCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (3 Years) |\n| :--- | :--- | :--- |\n| **Merit Quota** | Rs 60,000 | Rs 1,80,000 |\n| **Management Quota** | Rs 1,00,000 | Rs 3,00,000 |\n\n## 💻 MCA Fee Structure — Kishkinda University\n\n| Quota | Fee Per Year | Total (2 Years) |\n| :--- | :--- | :--- |\n| **KUSAT Quota (45% seats)** | Rs 1,25,000 | Rs 2,50,000 |\n| **Management Quota (15% seats)** | Rs 1,50,000 | Rs 3,00,000 |\n| **Lateral Entry (Direct 2nd Year)** | Rs 1,25,000 | Rs 1,25,000 |\n\n## 🏠 Hostel Fee Structure — Kishkinda University\n\n| Room Type | Fee Per Year |\n| :--- | :--- |\n| **Boys Hostel (4 Sharing)** | Rs 60,000 |\n| **Girls Hostel (4 Sharing)** | Rs 60,000 |\n| **Boys Hostel (2 Sharing)** | Rs 75,000 |\n| **Girls Hostel (2 Sharing)** | Rs 75,000 |\n\n## 🚌 Bus Fee Structure — Kishkinda University\n\n| Details | Fee Per Year |\n| :--- | :--- |\n| **Bus Fee (Academics only)** | Rs 15,000 |\n\n*Note: Bus fees Structure is 15000 rs/- 1 year Academics only After renewal it.*",
+    "timestamp": "2026-06-23T02:30:42.293696"
+  },
+  {
+    "role": "user",
+    "content": "bca",
+    "timestamp": "2026-06-23T02:30:44.334674"
+  },
+  {
+    "role": "assistant",
+    "content": "## 🎓 BCA — Bachelor of Computer Applications\n\n**Kishkinda University, Ballari** offers a 3-year full-time BCA program designed to build a strong foundation in computer science, programming, and IT applications.\n\n### 📋 Key Highlights\n- **Duration:** 3 Years (6 Semesters)\n- **University:** Kishkinda University, Ballari, Karnataka\n- **Medium:** English\n\n### ✅ Eligibility\n- Passed 2-year Pre-University (10+2) in Science / Commerce / Arts (Karnataka or equivalent)\n- **OR** passed 3-year Diploma from Board of Technical Education, Karnataka (or equivalent)\n\n### 🏆 Selection Process\n- As per Government guidelines and reservation policy\n\n### 💰 Fees\n- **Merit Quota:** Rs 60,000 per year\n- **Management Quota:** Rs 1,00,000 per year\n\n### 💼 Career Opportunities\n- Software Developer\n- Database Administrator\n- Network Engineer\n- Mobile Application Developer\n- Web Developer\n- Test Engineer\n- Cyber Security Analyst\n- AI / Machine Learning Engineer\n- UI/UX Designer\n- System Analyst\n\n### 📞 Need More Info?\nAsk me about **BCA syllabus**, **faculty**, **admission dates**, or **career after BCA**!",
+    "timestamp": "2026-06-23T02:30:44.340457"
+  },
+  {
+    "role": "user",
+    "content": "subjects of bca",
+    "timestamp": "2026-06-23T02:30:46.600019"
+  },
+  {
+    "role": "assistant",
+    "content": "BCA subjects across 6 semesters:\n\n* **Semester I:**\n  - C Programming\n  - Web Technologies\n  - Mathematical Foundations\n  - Fundamentals of Computers\n* **Semester II:**\n  - Data Structures\n  - Java\n  - Discrete Maths\n  - Trending Technologies\n* **Semester III:**\n  - Python\n  - DBMS\n  - Maths\n  - Principles of AI\n* **Semester IV:**\n  - C# & .NET\n  - Advanced WEB\n  - Operations Research\n  - Computer Networks\n  - Machine Learning\n  - Mini Project\n* **Semester V:**\n  - Design & Analysis of Algorithms\n  - R Programming\n  - Software Engineering\n  - Major Project Phase-1 + Electives\n* **Semester VI:**\n  - Web Content Management\n  - Data Science\n  - Internship\n  - Major Project Phase-2 + Electives.",
+    "timestamp": "2026-06-23T02:30:46.607534"
+  }
+]

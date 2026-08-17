@@ -1,0 +1,32 @@
+[
+  {
+    "role": "user",
+    "content": "\"What is the qualifying criteria to pass a course",
+    "timestamp": "2026-07-17T20:16:47.722561"
+  },
+  {
+    "role": "assistant",
+    "content": "A student must secure a minimum grade of 5.0 on a 10-point scale (50 out of 100 marks total), including:\n- Attendance compliance (>=75%)\n- Minimum 50% in Formative Assessment (35 out of 70 marks)\n- Minimum 40% in Summative Assessment (12 out of 30 marks)",
+    "timestamp": "2026-07-17T20:16:47.735529"
+  },
+  {
+    "role": "user",
+    "content": "\"What is the attendance requirement for BCA students?",
+    "timestamp": "2026-07-17T20:17:11.651449"
+  },
+  {
+    "role": "assistant",
+    "content": "After completing the BCA program, students have multiple opportunities for higher education and career growth in the Information Technology industry.\n\nHigher Education Options\n\nStudents can pursue:\n* MCA (Master of Computer Applications)\n* MBA (Master of Business Administration)\n* M.Sc. Computer Science\n* M.Sc. Data Science\n* M.Sc. Artificial Intelligence\n* Other postgraduate programs in computing and management\n\nAt Kishkinda University, BCA graduates are encouraged to pursue the MCA program to gain advanced technical knowledge and improve career opportunities.\n\nCareer Opportunities\n\nBCA graduates can work in various IT roles, including:\n* Software Developer\n* Web Developer\n* Full Stack Developer\n* Front-End Developer\n* Back-End Developer\n* Application Developer\n* Database Administrator\n* System Administrator\n* Network Administrator\n* System Analyst\n* Software Tester\n* Technical Support Engineer\n* Data Analyst\n* IT Executive\n* Cyber Security Associate\n* Cloud Support Associate\n\nPlacement Opportunities\n\nStudents can participate in campus placement drives and recruitment activities conducted by leading organizations from the IT and technology sectors. Placement training, aptitude preparation, soft skills training, and mock interviews help students prepare for employment opportunities.",
+    "timestamp": "2026-07-17T20:17:11.667295"
+  },
+  {
+    "role": "user",
+    "content": "What is the attendance requirement for BCA students?",
+    "timestamp": "2026-07-17T20:22:59.558468"
+  },
+  {
+    "role": "assistant",
+    "content": "Kishkinda University expects 100% attendance, with a minimum requirement of 75% of the aggregate of all L, T, P sessions in each course. Up to 10% shortage can be condoned by a committee for ill-health or other valid grounds.",
+    "timestamp": "2026-07-17T20:22:59.567535"
+  }
+]
